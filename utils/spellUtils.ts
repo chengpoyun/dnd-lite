@@ -3,7 +3,7 @@ import {
   FULL_CASTER_CLASS_NAMES,
   HALF_CASTER_CLASS_NAMES,
   ARTIFICER_CLASS_NAME,
-  calculateCasterLevelForSpellSlots,
+  THIRD_CASTER_CLASS_SUBCLASS,
 } from './spellSlots';
 
 export const SPELL_SCHOOLS = {
@@ -114,43 +114,58 @@ export function isSpellcaster(classNames: string[]): boolean {
   return classNames.some(name => SPELLCASTER_CLASSES.includes(name as any));
 }
 
-/**
- * 計算角色可準備的法術數量
- * D&D 5E 規則：施法能力調整值 + 施法職業等級
- * 使用「最終」智力調整值（含能力加值、裝備等）與施法職業等級計算。
- *
- * @param intelligenceModifier 智力調整值（應使用 getFinalAbilityModifier(stats, 'int')）
- * @param spellcasterLevel 施法職業的等級
- * @returns 可準備法術數量（最少為 1）
- */
-export function calculateMaxPrepared(intelligenceModifier: number, spellcasterLevel: number): number {
-  return Math.max(1, intelligenceModifier + spellcasterLevel);
+// 5R（2024）職業表：索引 0 = 1 級。奇械師與兩個 1/3 施法子職業是社群站數字，其餘為官方免費規則
+const FULL_PREPARED = [4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 16, 17, 17, 18, 18, 19, 20, 21, 22];
+const HALF_PREPARED = [2, 3, 4, 5, 6, 6, 7, 7, 9, 9, 10, 10, 11, 11, 12, 12, 14, 14, 15, 15];
+const THIRD_PREPARED = [0, 0, 3, 4, 4, 4, 5, 6, 6, 7, 8, 8, 9, 10, 10, 11, 11, 11, 12, 13];
+
+const PREPARED_BY_CLASS: Record<string, readonly number[]> = {
+  '吟遊詩人': FULL_PREPARED,
+  '牧師': FULL_PREPARED,
+  '德魯伊': FULL_PREPARED,
+  '術士': [2, 4, 6, 7, 9, 10, 11, 12, 14, 15, 16, 16, 17, 17, 18, 18, 19, 20, 21, 22],
+  '法師': [4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 16, 17, 18, 19, 21, 22, 23, 24, 25],
+  '咒術師': [2, 3, 4, 5, 6, 7, 8, 9, 10, 10, 11, 11, 12, 12, 13, 13, 14, 14, 15, 15],
+  '聖騎士': HALF_PREPARED,
+  '遊俠': HALF_PREPARED,
+  '奇械師': HALF_PREPARED,
+  '奧術騎士': THIRD_PREPARED,
+  '奧術詭術師': THIRD_PREPARED,
+};
+
+/** [起始等級, 戲法數量]，取最後一個已達到的門檻 */
+const CANTRIPS_BY_CLASS: Record<string, readonly (readonly [number, number])[]> = {
+  '吟遊詩人': [[1, 2], [4, 3], [10, 4]],
+  '牧師': [[1, 3], [4, 4], [10, 5]],
+  '德魯伊': [[1, 2], [4, 3], [10, 4]],
+  '術士': [[1, 4], [4, 5], [10, 6]],
+  '法師': [[1, 3], [4, 4], [10, 5]],
+  '咒術師': [[1, 2], [4, 3], [10, 4]],
+  '奇械師': [[1, 2], [10, 3], [14, 4]],
+  '奧術騎士': [[3, 2], [10, 3]],
+  '奧術詭術師': [[3, 3], [10, 4]],
+};
+
+/** 查表用的鍵：1/3 施法者看子職業，其餘看職業 */
+function spellTableKey({ name, subclassName }: ClassInfo): string {
+  return subclassName && THIRD_CASTER_CLASS_SUBCLASS[name] === subclassName ? subclassName : name;
 }
 
 /**
- * 取得施法職業的合併等級（用於計算可準備數量）。
- * 直接委派給 spellSlots.ts 的 calculateCasterLevelForSpellSlots——D&D 5E 多職施法者
- * 規則是依全/半/1/3施法者分別加權後加總，不是「取最高等級」，兩邊各自實作一套
- * 容易互相矛盾（例如多職法師+牧師的合併施法等級應該是等級相加，不是取較高者）。
- * @param classes 角色的職業列表（需含 subclassName 才能正確判斷 1/3 施法者）
- * @returns 合併後的施法者等級
+ * 可準備法術數量：各職業依自己的等級查表後相加（5R 多職是各職業分開準備，
+ * 但本 app 的法術不記所屬職業，所以只管總數）。永遠準備的法術不佔這個數量。
  */
-export function getSpellcasterLevel(classes: ClassInfo[]): number {
-  return calculateCasterLevelForSpellSlots(classes);
+export function calculateMaxPrepared(classes: ClassInfo[]): number {
+  return classes.reduce((sum, cls) => {
+    const table = PREPARED_BY_CLASS[spellTableKey(cls)];
+    return sum + (table?.[Math.min(cls.level, 20) - 1] ?? 0);
+  }, 0);
 }
 
-/**
- * 計算法師可準備的戲法數量
- * 1-3等: 3個
- * 4-9等: 4個
- * 10等+: 5個
- * 
- * @param wizardLevel 法師等級
- * @returns 可準備戲法數量
- */
-export function calculateMaxCantrips(wizardLevel: number): number {
-  if (wizardLevel === 0) return 0;
-  if (wizardLevel <= 3) return 3;
-  if (wizardLevel <= 9) return 4;
-  return 5;
+/** 可準備戲法數量：同樣各職業查表後相加 */
+export function calculateMaxCantrips(classes: ClassInfo[]): number {
+  return classes.reduce((sum, cls) => {
+    const steps = CANTRIPS_BY_CLASS[spellTableKey(cls)] ?? [];
+    return sum + steps.reduce((count, [from, value]) => (cls.level >= from ? value : count), 0);
+  }, 0);
 }

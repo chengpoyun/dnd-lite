@@ -25,7 +25,7 @@ const AboutPage = lazy(() => import('./components/AboutPage'));
 
 import { CharacterStats } from './types';
 import { getClassHitDie } from './utils/classUtils';
-import { getFinalAbilityModifier, getCombatStatBonus } from './utils/characterAttributes';
+import { getCombatStatBonus } from './utils/characterAttributes';
 import { ABILITY_STR_TO_FULL } from './utils/characterConstants';
 import { withSaveGuard } from './utils/saveGuard';
 import { buildBasicInfoCharacterUpdate, buildExpCharacterUpdate, buildAvatarCharacterUpdate } from './utils/characterUpdate';
@@ -925,7 +925,6 @@ const AuthenticatedApp: React.FC = () => {
                     isPrimary: true 
                   }
                 ]}
-                intelligenceModifier={getFinalAbilityModifier(stats, 'int')}
               />
             </Suspense>
           )}

@@ -23,9 +23,9 @@ describe('getSpellSlotsForCasterLevel - 官方全施法者法術位表', () => {
     [5, [4, 3, 2, 0, 0, 0, 0, 0, 0]],
     [6, [4, 3, 3, 0, 0, 0, 0, 0, 0]],
     [9, [4, 3, 3, 3, 1, 0, 0, 0, 0]],
-    [11, [4, 3, 3, 3, 3, 1, 0, 0, 0]],
-    [13, [4, 3, 3, 3, 3, 1, 1, 0, 0]],
-    [17, [4, 3, 3, 3, 3, 1, 1, 1, 1]],
+    [11, [4, 3, 3, 3, 2, 1, 0, 0, 0]],
+    [13, [4, 3, 3, 3, 2, 1, 1, 0, 0]],
+    [17, [4, 3, 3, 3, 2, 1, 1, 1, 1]],
     [19, [4, 3, 3, 3, 3, 2, 1, 1, 1]],
     [20, [4, 3, 3, 3, 3, 2, 2, 1, 1]],
   ])('等級 %i 對應 %j', (level, expected) => {
@@ -41,6 +41,18 @@ describe('getSpellSlotsForCasterLevel - 官方全施法者法術位表', () => {
   })
 })
 
+describe('單職聖騎士法術位（5R 職業表 1–20 級）', () => {
+  it('每一級都與職業表一致', () => {
+    // 依聖騎士等級 1..20 列出一到五環
+    const table = ['2', '2', '3', '3', '42', '42', '43', '43', '432', '432',
+      '433', '433', '4331', '4331', '4332', '4332', '43331', '43331', '43332', '43332']
+    table.forEach((row, i) => {
+      const slots = getSpellSlotsForCasterLevel(calculateCasterLevelForSpellSlots([classInfo('聖騎士', i + 1)]))
+      expect(slots.join(''), `聖騎士 ${i + 1} 級`).toBe(row.padEnd(9, '0'))
+    })
+  })
+})
+
 describe('calculateCasterLevelForSpellSlots - 施法者等級合併規則', () => {
   it('單一全施法者職業直接採用該等級', () => {
     expect(calculateCasterLevelForSpellSlots([classInfo('法師', 5)])).toBe(5)
@@ -50,9 +62,9 @@ describe('calculateCasterLevelForSpellSlots - 施法者等級合併規則', () =
     expect(calculateCasterLevelForSpellSlots([classInfo('法師', 3), classInfo('牧師', 2)])).toBe(5)
   })
 
-  it('半施法者（聖騎士/遊俠）等級加總後除以2無條件捨去', () => {
-    expect(calculateCasterLevelForSpellSlots([classInfo('聖騎士', 3)])).toBe(1) // floor(3/2)
-    expect(calculateCasterLevelForSpellSlots([classInfo('聖騎士', 1), classInfo('遊俠', 1)])).toBe(1) // floor(2/2)
+  it('半施法者（聖騎士/遊俠）等級加總後除以2無條件進位', () => {
+    expect(calculateCasterLevelForSpellSlots([classInfo('聖騎士', 3)])).toBe(2) // ceil(3/2)
+    expect(calculateCasterLevelForSpellSlots([classInfo('聖騎士', 1), classInfo('遊俠', 1)])).toBe(1) // ceil(2/2)
   })
 
   it('奇械師等級除以2無條件進位', () => {
@@ -67,7 +79,7 @@ describe('calculateCasterLevelForSpellSlots - 施法者等級合併規則', () =
   })
 
   it('混合多職業時各類別分別計算後加總', () => {
-    // 法師3 + 聖騎士2 + 戰士(奧術騎士)3 => 3 + floor(2/2) + floor(3/3) = 3+1+1=5
+    // 法師3 + 聖騎士2 + 戰士(奧術騎士)3 => 3 + ceil(2/2) + floor(3/3) = 3+1+1=5
     const classes = [
       classInfo('法師', 3),
       classInfo('聖騎士', 2),

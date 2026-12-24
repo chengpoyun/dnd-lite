@@ -14,13 +14,13 @@ const FULL_CASTER_SPELL_SLOTS: readonly (readonly number[])[] = [
   [4, 3, 3, 2, 0, 0, 0, 0, 0],
   [4, 3, 3, 3, 1, 0, 0, 0, 0],
   [4, 3, 3, 3, 2, 0, 0, 0, 0],
-  [4, 3, 3, 3, 3, 1, 0, 0, 0],
-  [4, 3, 3, 3, 3, 1, 0, 0, 0],
-  [4, 3, 3, 3, 3, 1, 1, 0, 0],
-  [4, 3, 3, 3, 3, 1, 1, 0, 0],
-  [4, 3, 3, 3, 3, 1, 1, 1, 0],
-  [4, 3, 3, 3, 3, 1, 1, 1, 0],
-  [4, 3, 3, 3, 3, 1, 1, 1, 1],
+  [4, 3, 3, 3, 2, 1, 0, 0, 0],
+  [4, 3, 3, 3, 2, 1, 0, 0, 0],
+  [4, 3, 3, 3, 2, 1, 1, 0, 0],
+  [4, 3, 3, 3, 2, 1, 1, 0, 0],
+  [4, 3, 3, 3, 2, 1, 1, 1, 0],
+  [4, 3, 3, 3, 2, 1, 1, 1, 0],
+  [4, 3, 3, 3, 2, 1, 1, 1, 1],
   [4, 3, 3, 3, 3, 1, 1, 1, 1],
   [4, 3, 3, 3, 3, 2, 1, 1, 1],
   [4, 3, 3, 3, 3, 2, 2, 1, 1],
@@ -28,7 +28,7 @@ const FULL_CASTER_SPELL_SLOTS: readonly (readonly number[])[] = [
 
 /** 全施法者：等級直接加總 */
 export const FULL_CASTER_CLASS_NAMES = ['吟遊詩人', '牧師', '德魯伊', '術士', '法師'];
-/** 半施法者：等級加總後除以2無條件捨去 */
+/** 半施法者：等級加總後除以2無條件進位（5R） */
 export const HALF_CASTER_CLASS_NAMES = ['聖騎士', '遊俠'];
 /** 奇械師：等級除以2無條件進位（官方勘誤規則） */
 export const ARTIFICER_CLASS_NAME = '奇械師';
@@ -59,7 +59,7 @@ export function calculateCasterLevelForSpellSlots(classes: ClassInfo[]): number 
 
   const casterLevel =
     fullLevel +
-    Math.floor(halfLevel / 2) +
+    Math.ceil(halfLevel / 2) +
     Math.ceil(artificerLevel / 2) +
     Math.floor(thirdLevel / 3);
 

@@ -25,7 +25,6 @@ const mockTogglePrepared = vi.mocked(spellService.togglePrepared);
 const defaultProps = {
   characterId: 'char-1',
   characterClasses: [{ name: '法師', level: 3, hitDie: 'd6', isPrimary: true }] as ClassInfo[],
-  intelligenceModifier: 2,
 };
 
 const createMockCharacterSpell = (overrides?: Partial<CharacterSpell>): CharacterSpell => ({
@@ -58,7 +57,7 @@ describe('SpellsPage', () => {
     mockGetPreparedCantripsCount.mockResolvedValue(0);
   });
 
-  it('載入後顯示「我的法術書」與可準備數量（依智力調整值與施法等級）', async () => {
+  it('載入後顯示「我的法術書」與可準備數量（依職業等級查表）', async () => {
     render(<SpellsPage {...defaultProps} />);
 
     await waitFor(() => {
@@ -69,10 +68,10 @@ describe('SpellsPage', () => {
       expect(screen.getByText('我的法術書')).toBeInTheDocument();
     });
 
-    // 智力調整值 2 + 法師等級 3 = maxPrepared 5
+    // 法師 3 級查表 = 6
     expect(screen.getByText(/法術已準備:/)).toBeInTheDocument();
     expect(screen.getByText(/戲法已準備:/)).toBeInTheDocument();
-    expect(screen.getByText('5')).toBeInTheDocument();
+    expect(screen.getByText('6')).toBeInTheDocument();
   });
 
   it('無法術時顯示空狀態與「學習第一個法術」按鈕', async () => {
@@ -135,13 +134,12 @@ describe('SpellsPage', () => {
   it('已達可準備上限時點準備會打開超出上限警告 modal', async () => {
     const spell = createMockCharacterSpell({ id: 'cs-1', is_prepared: false, level_override: 1 });
     mockGetCharacterSpells.mockResolvedValue([spell]);
-    mockGetPreparedSpellsCount.mockResolvedValue(1);
+    mockGetPreparedSpellsCount.mockResolvedValue(4); // 法師 1 級上限
     mockGetPreparedCantripsCount.mockResolvedValue(0);
 
     render(
       <SpellsPage
         {...defaultProps}
-        intelligenceModifier={0}
         characterClasses={[{ name: '法師', level: 1, hitDie: 'd6', isPrimary: true }]}
       />
     );
@@ -164,13 +162,12 @@ describe('SpellsPage', () => {
   it('超出上限警告 modal 點取消會關閉', async () => {
     const spell = createMockCharacterSpell({ is_prepared: false, level_override: 1 });
     mockGetCharacterSpells.mockResolvedValue([spell]);
-    mockGetPreparedSpellsCount.mockResolvedValue(1);
+    mockGetPreparedSpellsCount.mockResolvedValue(4); // 法師 1 級上限
     mockGetPreparedCantripsCount.mockResolvedValue(0);
 
     render(
       <SpellsPage
         {...defaultProps}
-        intelligenceModifier={0}
         characterClasses={[{ name: '法師', level: 1, hitDie: 'd6', isPrimary: true }]}
       />
     );
@@ -193,13 +190,12 @@ describe('SpellsPage', () => {
     mockTogglePrepared.mockResolvedValue(undefined);
     const spell = createMockCharacterSpell({ is_prepared: false, level_override: 1 });
     mockGetCharacterSpells.mockResolvedValue([spell]);
-    mockGetPreparedSpellsCount.mockResolvedValue(1);
+    mockGetPreparedSpellsCount.mockResolvedValue(4); // 法師 1 級上限
     mockGetPreparedCantripsCount.mockResolvedValue(0);
 
     render(
       <SpellsPage
         {...defaultProps}
-        intelligenceModifier={0}
         characterClasses={[{ name: '法師', level: 1, hitDie: 'd6', isPrimary: true }]}
       />
     );

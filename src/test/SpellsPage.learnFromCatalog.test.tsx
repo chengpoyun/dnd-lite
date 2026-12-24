@@ -47,7 +47,6 @@ const mockSearchSpells = vi.mocked(spellCatalog.searchSpells);
 const defaultProps = {
   characterId: 'char-1',
   characterClasses: [{ name: '法師', level: 3, hitDie: 'd6', isPrimary: true }] as ClassInfo[],
-  intelligenceModifier: 2,
 };
 
 describe('SpellsPage - 從本地法術目錄學習', () => {

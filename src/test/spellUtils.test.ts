@@ -4,7 +4,6 @@ import {
   getSchoolColor,
   isSpellcaster,
   calculateMaxPrepared,
-  getSpellcasterLevel,
   calculateMaxCantrips,
 } from '../../utils/spellUtils';
 import type { ClassInfo } from '../../types';
@@ -65,71 +64,70 @@ describe('isSpellcaster', () => {
   });
 });
 
+// 5R（2024）：準備法術與戲法數量直接依「該職業等級」查表，不再加屬性調整值；多職各查各的再相加
+const byLevel = (fn: (classes: ClassInfo[]) => number, name: string, subclass?: string) =>
+  Array.from({ length: 20 }, (_, i) => fn([classInfo(name, i + 1, subclass)]));
+
+const FULL = [4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 16, 17, 17, 18, 18, 19, 20, 21, 22];
+const HALF = [2, 3, 4, 5, 6, 6, 7, 7, 9, 9, 10, 10, 11, 11, 12, 12, 14, 14, 15, 15];
+const THIRD = [0, 0, 3, 4, 4, 4, 5, 6, 6, 7, 8, 8, 9, 10, 10, 11, 11, 11, 12, 13];
+
 describe('calculateMaxPrepared', () => {
-  it('智力調整值 + 施法等級 為一般計算方式', () => {
-    expect(calculateMaxPrepared(3, 5)).toBe(8);
+  it.each([
+    ['吟遊詩人', FULL],
+    ['牧師', FULL],
+    ['德魯伊', FULL],
+    ['術士', [2, 4, 6, 7, 9, 10, 11, 12, 14, 15, 16, 16, 17, 17, 18, 18, 19, 20, 21, 22]],
+    ['法師', [4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 16, 17, 18, 19, 21, 22, 23, 24, 25]],
+    ['咒術師', [2, 3, 4, 5, 6, 7, 8, 9, 10, 10, 11, 11, 12, 12, 13, 13, 14, 14, 15, 15]],
+    ['聖騎士', HALF],
+    ['遊俠', HALF],
+    ['奇械師', HALF],
+  ])('%s 1–20 級', (name, expected) => {
+    expect(byLevel(calculateMaxPrepared, name)).toEqual(expected);
   });
 
-  it('結果最少為 1（下限保護）', () => {
-    expect(calculateMaxPrepared(-5, 1)).toBe(1);
-    expect(calculateMaxPrepared(0, 0)).toBe(1);
+  it('奧術騎士／奧術詭術師 3 級起才有，其他子職業為 0', () => {
+    expect(byLevel(calculateMaxPrepared, '戰士', '奧術騎士')).toEqual(THIRD);
+    expect(byLevel(calculateMaxPrepared, '遊蕩者', '奧術詭術師')).toEqual(THIRD);
+    expect(calculateMaxPrepared([classInfo('戰士', 10, '冠軍')])).toBe(0);
   });
 
-  it('剛好等於 1 時不會被下限保護誤判成更小的值', () => {
-    expect(calculateMaxPrepared(0, 1)).toBe(1);
-  });
-
-  it('負的調整值仍可正確計算（只要總和 > 1）', () => {
-    expect(calculateMaxPrepared(-1, 5)).toBe(4);
-  });
-});
-
-describe('getSpellcasterLevel', () => {
-  // 比照 spellSlots.ts 的多職施法者合併規則（不是「取最高等級」，而是依全/半/1/3施法者
-  // 分別加權後加總）——兩者若各自維護一套規則會互相矛盾，故直接委派給 calculateCasterLevelForSpellSlots。
-  it('沒有職業時回傳 0', () => {
-    expect(getSpellcasterLevel([])).toBe(0);
-  });
-
-  it('職業列表中沒有施法職業時回傳 0', () => {
-    expect(getSpellcasterLevel([classInfo('戰士', 10)])).toBe(0);
-  });
-
-  it('忽略非施法職業，只計入施法職業等級', () => {
-    expect(getSpellcasterLevel([classInfo('戰士', 15), classInfo('法師', 5)])).toBe(5);
-  });
-
-  it('多個全施法者職業時等級加總（不是取最高），與 spellSlots.ts 的規則一致', () => {
-    expect(getSpellcasterLevel([classInfo('法師', 3), classInfo('牧師', 7)])).toBe(10);
-  });
-
-  it('半施法者（聖騎士/遊俠）等級加總後除以2無條件捨去', () => {
-    expect(getSpellcasterLevel([classInfo('聖騎士', 3)])).toBe(1);
-  });
-
-  it('1/3施法者需搭配對應子職業才計入', () => {
-    expect(getSpellcasterLevel([classInfo('戰士', 6, '奧術騎士')])).toBe(2);
-    expect(getSpellcasterLevel([classInfo('戰士', 6, '冠軍')])).toBe(0);
+  it('多職業各自查表後相加；非施法職業與空陣列為 0', () => {
+    expect(calculateMaxPrepared([classInfo('牧師', 3), classInfo('法師', 2), classInfo('戰士', 5)])).toBe(11);
+    expect(calculateMaxPrepared([])).toBe(0);
   });
 });
 
 describe('calculateMaxCantrips', () => {
-  it('0 級回傳 0', () => {
-    expect(calculateMaxCantrips(0)).toBe(0);
+  // [1–3 級, 4–9 級, 10–20 級]
+  it.each([
+    ['牧師', 3, 4, 5],
+    ['法師', 3, 4, 5],
+    ['吟遊詩人', 2, 3, 4],
+    ['德魯伊', 2, 3, 4],
+    ['咒術師', 2, 3, 4],
+    ['術士', 4, 5, 6],
+    ['聖騎士', 0, 0, 0],
+    ['遊俠', 0, 0, 0],
+  ])('%s', (name, low, mid, high) => {
+    const values = byLevel(calculateMaxCantrips, name);
+    expect([values[0], values[2], values[3], values[8], values[9], values[19]]).toEqual([low, low, mid, mid, high, high]);
   });
 
-  it('1-3 級回傳 3（含邊界 3）', () => {
-    expect(calculateMaxCantrips(1)).toBe(3);
-    expect(calculateMaxCantrips(3)).toBe(3);
+  it('奇械師在 10、14 級增加', () => {
+    const values = byLevel(calculateMaxCantrips, '奇械師');
+    expect([values[0], values[8], values[9], values[12], values[13]]).toEqual([2, 2, 3, 3, 4]);
   });
 
-  it('4-9 級回傳 4（含邊界 4 與 9）', () => {
-    expect(calculateMaxCantrips(4)).toBe(4);
-    expect(calculateMaxCantrips(9)).toBe(4);
+  it('1/3 施法子職業 3 級起，10 級加一', () => {
+    const knight = byLevel(calculateMaxCantrips, '戰士', '奧術騎士');
+    const trickster = byLevel(calculateMaxCantrips, '遊蕩者', '奧術詭術師');
+    expect([knight[1], knight[2], knight[9]]).toEqual([0, 2, 3]);
+    expect([trickster[1], trickster[2], trickster[9]]).toEqual([0, 3, 4]);
   });
 
-  it('10 級以上回傳 5（含邊界 10）', () => {
-    expect(calculateMaxCantrips(10)).toBe(5);
-    expect(calculateMaxCantrips(20)).toBe(5);
+  it('多職業相加', () => {
+    expect(calculateMaxCantrips([classInfo('法師', 5), classInfo('術士', 1)])).toBe(8);
   });
 });

@@ -24,7 +24,6 @@ import type { SpellDef } from '../types/spell';
 import { 
   calculateMaxPrepared,
   calculateMaxCantrips,
-  getSpellcasterLevel,
   getSpellLevelText 
 } from '../utils/spellUtils';
 import { ClassInfo } from '../types';
@@ -33,13 +32,11 @@ interface SpellsPageProps {
   characterId: string;
   characterClasses: ClassInfo[];
   /** 智力調整值（應為 final，含能力加值、裝備等） */
-  intelligenceModifier: number;
 }
 
 export const SpellsPage: React.FC<SpellsPageProps> = ({
   characterId,
-  characterClasses,
-  intelligenceModifier
+  characterClasses
 }) => {
   const { showError } = useToast();
   const [characterSpells, setCharacterSpells] = useState<CharacterSpell[]>([]);
@@ -55,20 +52,12 @@ export const SpellsPage: React.FC<SpellsPageProps> = ({
   const [preparedCount, setPreparedCount] = useState(0);
   const [preparedCantripsCount, setPreparedCantripsCount] = useState(0);
 
-  // 計算施法職業等級和可準備數量
-  const spellcasterLevel = useMemo(() => 
-    getSpellcasterLevel(characterClasses), 
-    [characterClasses]
-  );
-
-  const maxPrepared = useMemo(() => 
-    calculateMaxPrepared(intelligenceModifier, spellcasterLevel),
-    [intelligenceModifier, spellcasterLevel]
-  );
-
+  // 可準備數量依各職業等級查表
+  const maxPrepared = useMemo(() => calculateMaxPrepared(characterClasses), [characterClasses]);
+  
   const maxCantrips = useMemo(() => 
-    calculateMaxCantrips(spellcasterLevel),
-    [spellcasterLevel]
+    calculateMaxCantrips(characterClasses),
+    [characterClasses]
   );
 
   const loadCharacterSpells = useCallback(async () => {
@@ -249,7 +238,7 @@ export const SpellsPage: React.FC<SpellsPageProps> = ({
     <div className="min-h-screen bg-slate-900 text-slate-100">
       <div className="max-w-4xl mx-auto p-4 pb-24">
       {/* 頂部統計 */}
-      <div className="bg-slate-800 rounded-lg p-4 mb-4 border border-slate-700 relative">
+      <div className="bg-slate-800 rounded-lg p-4 mb-4 border border-slate-700">
         <div className="flex justify-between items-center mb-2">
           <h2 className="text-xl font-bold text-amber-500">我的法術書</h2>
           <div className="text-[14px] text-slate-400">
@@ -257,8 +246,9 @@ export const SpellsPage: React.FC<SpellsPageProps> = ({
           </div>
         </div>
 
-        <div className="space-y-2">
-          <div className="flex items-center gap-2">
+        <div className="flex items-end justify-between gap-2">
+        <div className="space-y-2 min-w-0">
+          <div className="flex flex-wrap items-center gap-x-2">
             <span className="text-[14px] text-slate-400">戲法已準備:</span>
             <span className={`text-[16px] font-bold ${preparedCantripsCount > maxCantrips ? 'text-rose-400' : 'text-emerald-400'}`}>
               {preparedCantripsCount}
@@ -267,7 +257,7 @@ export const SpellsPage: React.FC<SpellsPageProps> = ({
             <span className="text-[16px] font-bold text-slate-400">{maxCantrips}</span>
             {alwaysCantrips > 0 && <span className="text-[13px] text-amber-400">永遠準備 +{alwaysCantrips}</span>}
           </div>
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-x-2">
             <span className="text-[14px] text-slate-400">法術已準備:</span>
             <span className={`text-[16px] font-bold ${preparedCount > maxPrepared ? 'text-rose-400' : 'text-emerald-400'}`}>
               {preparedCount}
@@ -281,10 +271,11 @@ export const SpellsPage: React.FC<SpellsPageProps> = ({
         {/* 學習新法術小按鈕 */}
         <button
           onClick={() => setIsLearnModalOpen(true)}
-          className="absolute right-3 bottom-3 px-4 py-2 rounded-lg bg-amber-600 text-white font-bold hover:bg-amber-700 transition-colors shadow-md"
+          className="shrink-0 px-4 py-2 rounded-lg bg-amber-600 text-white font-bold hover:bg-amber-700 transition-colors shadow-md"
         >
           + 學習新法術
         </button>
+        </div>
       </div>
 
       {/* 法術列表 */}
