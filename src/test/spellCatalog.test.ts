@@ -21,6 +21,11 @@ describe('spellCatalog', () => {
     expect(list[0]).toHaveProperty('nameEn');
   });
 
+  it('次級復原術與召喚箭雨使用修正後的譯名', async () => {
+    expect((await findSpellByNameEn('Lesser Restoration'))?.name).toBe('次級復原術');
+    expect((await findSpellByNameEn('Conjure Volley'))?.name).toBe('召喚箭雨');
+  });
+
   it('findSpellByNameEn 依英文名精準比對', async () => {
     const found = await findSpellByNameEn('Fire Bolt');
     expect(found?.nameEn).toBe('Fire Bolt');
