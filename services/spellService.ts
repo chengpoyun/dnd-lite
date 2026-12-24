@@ -23,6 +23,8 @@ export interface CharacterSpell {
   id: string;
   character_id: string;
   is_prepared: boolean;
+  /** 永遠準備（領域／誓言／種族法術等），不佔準備數量 */
+  is_always_prepared?: boolean;
   created_at: string;
   name_override?: string | null;
   name_en_override?: string | null;
@@ -186,6 +188,22 @@ export async function togglePrepared(characterSpellId: string, isPrepared: boole
 
   if (error) {
     console.error('切換準備狀態失敗:', error);
+    throw error;
+  }
+}
+
+/**
+ * 開關「永遠準備」。is_prepared 一併清掉：永遠準備的法術就不會被已準備數量算進去，
+ * 關掉後回到未準備。
+ */
+export async function setAlwaysPrepared(characterSpellId: string, value: boolean): Promise<void> {
+  const { error } = await supabase
+    .from('character_spells')
+    .update({ is_always_prepared: value, is_prepared: false })
+    .eq('id', characterSpellId);
+
+  if (error) {
+    console.error('切換永遠準備失敗:', error);
     throw error;
   }
 }

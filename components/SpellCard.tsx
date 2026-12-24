@@ -19,6 +19,7 @@ export const SpellCard: React.FC<SpellCardProps> = ({
 }) => {
   const display = getDisplayValues(characterSpell);
   const schoolColor = getSchoolColor(display.displaySchool);
+  const isAlways = !!characterSpell.is_always_prepared;
 
   const handleTogglePrepared = () => {
     const needsWarning = !characterSpell.is_prepared && !canPrepareMore && !isCantrip;
@@ -26,22 +27,32 @@ export const SpellCard: React.FC<SpellCardProps> = ({
   };
 
   return (
-    <div className={`bg-slate-800/30 rounded-xl border ${characterSpell.is_prepared ? 'border-amber-500/50' : 'border-slate-700'} overflow-hidden`}>
+    <div className={`bg-slate-800/30 rounded-xl border ${isAlways ? 'border-amber-400' : characterSpell.is_prepared ? 'border-amber-500/50' : 'border-slate-700'} overflow-hidden`}>
       <div className="flex items-center">
-        {/* 準備狀態圓點 */}
-        <button
-          onClick={(e) => {
-            e.stopPropagation();
-            handleTogglePrepared();
-          }}
-          className="flex-shrink-0 p-4 active:bg-slate-700/30"
-        >
-          <div className={`w-4 h-4 rounded-full border-2 transition-all ${
-            characterSpell.is_prepared 
-              ? 'bg-emerald-500 border-emerald-500' 
-              : 'border-slate-500'
-          }`} />
-        </button>
+        {/* 準備狀態圓點；永遠準備的法術改為不可點的鎖頭（在詳情彈窗開關） */}
+        {isAlways ? (
+          <div role="img" aria-label="永遠準備" className="flex-shrink-0 p-4 text-amber-400">
+            <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <rect x="4" y="11" width="16" height="10" rx="2" />
+              <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+            </svg>
+          </div>
+        ) : (
+          <button
+            aria-label="切換準備狀態"
+            onClick={(e) => {
+              e.stopPropagation();
+              handleTogglePrepared();
+            }}
+            className="flex-shrink-0 p-4 active:bg-slate-700/30"
+          >
+            <div className={`w-4 h-4 rounded-full border-2 transition-all ${
+              characterSpell.is_prepared
+                ? 'bg-emerald-500 border-emerald-500'
+                : 'border-slate-500'
+            }`} />
+          </button>
+        )}
         
         {/* 法術資訊 - 點擊顯示詳細 */}
         <div 
@@ -53,6 +64,9 @@ export const SpellCard: React.FC<SpellCardProps> = ({
               <div className="flex-1 min-w-0">
                 <h3 className="text-[20px] font-bold text-slate-200 truncate">{display.displayName}</h3>
                 <div className="flex items-center gap-2 mt-1">
+                  {isAlways && (
+                    <span className="text-[12px] px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-400 font-bold">永遠準備</span>
+                  )}
                   {display.displayConcentration && (
                     <span className="text-[12px] px-1.5 py-0.5 rounded bg-blue-500/20 text-blue-400 font-bold">專注</span>
                   )}

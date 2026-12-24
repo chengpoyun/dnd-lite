@@ -12,6 +12,7 @@ interface SpellDetailModalProps {
   characterSpell: CharacterSpell | null;
   onEdit: (characterSpell: CharacterSpell) => void;
   onForget: (characterSpellId: string) => void;
+  onToggleAlwaysPrepared?: (characterSpellId: string, value: boolean) => void;
 }
 
 export const SpellDetailModal: React.FC<SpellDetailModalProps> = ({
@@ -19,7 +20,8 @@ export const SpellDetailModal: React.FC<SpellDetailModalProps> = ({
   onClose,
   characterSpell,
   onEdit,
-  onForget
+  onForget,
+  onToggleAlwaysPrepared
 }) => {
   if (!characterSpell) return null;
 
@@ -43,6 +45,24 @@ export const SpellDetailModal: React.FC<SpellDetailModalProps> = ({
             <span className="text-[12px] px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-400 font-bold">儀式</span>
           )}
         </div>
+
+        {onToggleAlwaysPrepared && (
+          <button
+            type="button"
+            role="switch"
+            aria-checked={!!characterSpell.is_always_prepared}
+            onClick={() => onToggleAlwaysPrepared(characterSpell.id, !characterSpell.is_always_prepared)}
+            className="w-full flex items-center justify-between gap-3 mb-3 px-3 py-2 rounded-lg bg-slate-800 border border-slate-700 text-left"
+          >
+            <span>
+              <span className="block text-[14px] font-bold text-slate-200">永遠準備</span>
+              <span className="block text-[12px] text-slate-400">不佔準備數量</span>
+            </span>
+            <span className={`w-10 h-6 rounded-full p-0.5 flex shrink-0 ${characterSpell.is_always_prepared ? 'bg-amber-500 justify-end' : 'bg-slate-600 justify-start'}`}>
+              <span className="w-5 h-5 rounded-full bg-white" />
+            </span>
+          </button>
+        )}
 
         {/* 施法時間／持續時間／射程／來源／成分 - 全部縮成單行 */}
         <p className="text-[12px] text-slate-400 mb-4 leading-relaxed">

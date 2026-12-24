@@ -13,6 +13,7 @@ vi.mock('../../services/spellService', async (importOriginal) => {
     getPreparedSpellsCount: vi.fn(),
     getPreparedCantripsCount: vi.fn(),
     togglePrepared: vi.fn(),
+    setAlwaysPrepared: vi.fn(),
   };
 });
 
@@ -215,5 +216,50 @@ describe('SpellsPage', () => {
     await waitFor(() => {
       expect(mockTogglePrepared).toHaveBeenCalledWith('cs-1', true);
     });
+  });
+});
+
+describe("SpellsPage - 永遠準備", () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    mockGetPreparedSpellsCount.mockResolvedValue(0);
+    mockGetPreparedCantripsCount.mockResolvedValue(0);
+  });
+
+  it("永遠準備的法術顯示鎖頭（不可切換準備），頂部另計 +1", async () => {
+    mockGetCharacterSpells.mockResolvedValue([createMockCharacterSpell({ is_always_prepared: true })]);
+    render(<SpellsPage {...defaultProps} />);
+
+    const lock = await screen.findByRole("img", { name: "永遠準備" });
+    fireEvent.click(lock);
+    expect(mockTogglePrepared).not.toHaveBeenCalled();
+    expect(screen.getByText("永遠準備 +1")).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "切換準備狀態" })).not.toBeInTheDocument();
+  });
+
+  it("在詳情彈窗開啟永遠準備：寫入後列表與彈窗同步更新", async () => {
+    mockGetCharacterSpells.mockResolvedValue([createMockCharacterSpell({ is_prepared: true })]);
+    render(<SpellsPage {...defaultProps} />);
+
+    fireEvent.click(await screen.findByText("火球術"));
+    const toggle = screen.getByRole("switch", { name: /永遠準備/ });
+    expect(toggle).toHaveAttribute("aria-checked", "false");
+    fireEvent.click(toggle);
+
+    await waitFor(() => expect(spellService.setAlwaysPrepared).toHaveBeenCalledWith("cs-1", true));
+    await waitFor(() => expect(toggle).toHaveAttribute("aria-checked", "true"));
+    expect(screen.getByText("永遠準備 +1")).toBeInTheDocument();
+  });
+
+  it("關掉永遠準備後回到未準備", async () => {
+    mockGetCharacterSpells.mockResolvedValue([createMockCharacterSpell({ is_always_prepared: true })]);
+    render(<SpellsPage {...defaultProps} />);
+
+    fireEvent.click(await screen.findByText("火球術"));
+    fireEvent.click(screen.getByRole("switch", { name: /永遠準備/ }));
+
+    await waitFor(() => expect(spellService.setAlwaysPrepared).toHaveBeenCalledWith("cs-1", false));
+    expect(await screen.findByRole("button", { name: "切換準備狀態" })).toBeInTheDocument();
+    expect(screen.queryByText(/永遠準備 \+/)).not.toBeInTheDocument();
   });
 });

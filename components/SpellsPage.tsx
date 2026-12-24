@@ -13,6 +13,7 @@ import {
   getCharacterSpells,
   forgetSpell,
   togglePrepared,
+  setAlwaysPrepared,
   createCharacterSpell,
   getDisplayValues,
   getPreparedSpellsCount,
@@ -142,6 +143,19 @@ export const SpellsPage: React.FC<SpellsPageProps> = ({
     }
   };
 
+  const handleToggleAlwaysPrepared = async (characterSpellId: string, value: boolean) => {
+    try {
+      await setAlwaysPrepared(characterSpellId, value);
+      const apply = (cs: CharacterSpell) =>
+        cs.id === characterSpellId ? { ...cs, is_always_prepared: value, is_prepared: false } : cs;
+      setCharacterSpells(prev => prev.map(apply));
+      setSelectedCharacterSpell(prev => prev && apply(prev));
+    } catch (error) {
+      console.error('切換永遠準備失敗:', error);
+      showError('切換永遠準備失敗');
+    }
+  };
+
   const handleTogglePreparedWithWarning = (characterSpellId: string, isPrepared: boolean, needsWarning: boolean) => {
     if (needsWarning && isPrepared) {
       // 顯示警告 modal (isPrepared=true 代表正在準備法術)
@@ -212,6 +226,9 @@ export const SpellsPage: React.FC<SpellsPageProps> = ({
       }));
   }, [characterSpells]);
 
+  const alwaysPrepared = characterSpells.filter(cs => cs.is_always_prepared);
+  const alwaysCantrips = alwaysPrepared.filter(cs => getDisplayValues(cs).displayLevel === 0).length;
+  const alwaysLeveled = alwaysPrepared.length - alwaysCantrips;
   const canPrepareMore = preparedCount < maxPrepared;
   const canPrepareMoreCantrips = preparedCantripsCount < maxCantrips;
   const learnedSpellNameEns = characterSpells
@@ -248,6 +265,7 @@ export const SpellsPage: React.FC<SpellsPageProps> = ({
             </span>
             <span className="text-[14px] text-slate-500">/</span>
             <span className="text-[16px] font-bold text-slate-400">{maxCantrips}</span>
+            {alwaysCantrips > 0 && <span className="text-[13px] text-amber-400">永遠準備 +{alwaysCantrips}</span>}
           </div>
           <div className="flex items-center gap-2">
             <span className="text-[14px] text-slate-400">法術已準備:</span>
@@ -256,6 +274,7 @@ export const SpellsPage: React.FC<SpellsPageProps> = ({
             </span>
             <span className="text-[14px] text-slate-500">/</span>
             <span className="text-[16px] font-bold text-slate-400">{maxPrepared}</span>
+            {alwaysLeveled > 0 && <span className="text-[13px] text-amber-400">永遠準備 +{alwaysLeveled}</span>}
           </div>
         </div>
 
@@ -318,6 +337,7 @@ export const SpellsPage: React.FC<SpellsPageProps> = ({
         characterSpell={selectedCharacterSpell}
         onEdit={handleEditSpell}
         onForget={handleForgetSpell}
+        onToggleAlwaysPrepared={handleToggleAlwaysPrepared}
       />
 
       <LearnSpellModal
