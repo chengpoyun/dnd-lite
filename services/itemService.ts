@@ -116,8 +116,12 @@ export interface CharacterItemWithDetails extends CharacterItem {
   displayDecorationEffects: DecorationEffects;
 }
 
+/** 讓剛新增的物品排在列表最上面：越晚新增的值越小，永遠排在既有物品與更早新增的物品之前 */
+export const topSortOrder = (): number => -Date.now();
+
 export interface UpdateCharacterItemData {
   quantity?: number;
+  sort_order?: number;
   name_override?: string | null;
   name_en_override?: string | null;
   source_override?: string | null;
@@ -237,8 +241,7 @@ export async function createCharacterItem(
       name_override: data.name.trim(),
       description_override: data.description?.trim() ?? '',
       category_override: data.category,
-      // 讓新物品排在列表最上面：越晚新增的值越小，永遠排在既有物品與更早新增的物品之前
-      sort_order: -Date.now(),
+      sort_order: topSortOrder(),
     };
     if (data.affects_stats !== undefined) payload.affects_stats = data.affects_stats;
     if (data.applies_unequipped !== undefined) payload.applies_unequipped = data.applies_unequipped;

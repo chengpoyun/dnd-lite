@@ -114,14 +114,15 @@ export async function createCharacterAbility(
 
 
 /**
- * 取得角色已學習的特殊能力，依 sort_order 升序，無值則依 created_at 降序
+ * 取得角色已學習的特殊能力，依 sort_order 升序，無值則依 created_at 降序。
+ * 沒有 sort_order 的是拖曳排序之後才新增的能力，要排在最前面。
  */
 export async function getCharacterAbilities(characterId: string): Promise<CharacterAbilityWithDetails[]> {
   const { data, error } = await supabase
     .from('character_abilities')
     .select('*')
     .eq('character_id', characterId)
-    .order('sort_order', { ascending: true, nullsFirst: false })
+    .order('sort_order', { ascending: true, nullsFirst: true })
     .order('created_at', { ascending: false });
 
   if (error) {

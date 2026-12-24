@@ -195,8 +195,9 @@ export default function AbilitiesPage({ characterId, onCharacterDataChanged }: A
         updates[ca.id] !== undefined ? { ...ca, sort_order: updates[ca.id] } : ca
       );
       updated.sort((a, b) => {
-        const av = a.sort_order ?? Number.POSITIVE_INFINITY;
-        const bv = b.sort_order ?? Number.POSITIVE_INFINITY;
+        // 與 getCharacterAbilities 一致：沒有排序值的排最前面
+        const av = a.sort_order ?? Number.MIN_SAFE_INTEGER;
+        const bv = b.sort_order ?? Number.MIN_SAFE_INTEGER;
         return av - bv;
       });
       setCharacterAbilities(updated);

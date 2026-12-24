@@ -127,6 +127,19 @@ describe('AbilityService - 個人能力', () => {
     expect(insertArg.character_id).toBe(characterId);
   });
 
+  describe('getCharacterAbilities 排序', () => {
+    it('沒有 sort_order 的（拖曳排序後才新增的能力）排在最前面，彼此依新到舊', async () => {
+      const builder: any = { select: vi.fn(() => builder), eq: vi.fn(() => builder), order: vi.fn(() => builder) };
+      builder.then = (resolve: (v: unknown) => unknown) => Promise.resolve({ data: [], error: null }).then(resolve);
+      mockedSupabase.from.mockReturnValue(builder);
+
+      await AbilityService.getCharacterAbilities('char-1');
+
+      expect(builder.order).toHaveBeenNthCalledWith(1, 'sort_order', { ascending: true, nullsFirst: true });
+      expect(builder.order).toHaveBeenNthCalledWith(2, 'created_at', { ascending: false });
+    });
+  });
+
   describe('updateCharacterAbilityOrder（共用 utils/fractionalOrder 的排序對照表寫入）', () => {
     it('依 updates 對照表，逐筆寫入 sort_order 並限定 character_id', async () => {
       const characterId = 'char-1';

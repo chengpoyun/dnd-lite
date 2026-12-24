@@ -111,6 +111,7 @@ export function TerrainRewardModal({
       if (existing) {
         const result = await ItemService.updateCharacterItem(existing.id, {
           quantity: existing.quantity + quantity,
+          sort_order: ItemService.topSortOrder(),
         });
         if (!result.success) {
           showError(result.error ?? '更新數量失敗');

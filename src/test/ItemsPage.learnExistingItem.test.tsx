@@ -102,7 +102,11 @@ describe('ItemsPage - 獲得物品挑到已擁有的物品', () => {
     fireEvent.click(within(quantityModal).getByText('確定'));
 
     await waitFor(() => {
-      expect(mockUpdateCharacterItem).toHaveBeenCalledWith('ci-herb', { quantity: 8 });
+      expect(mockUpdateCharacterItem).toHaveBeenCalledWith('ci-herb', { quantity: 8, sort_order: expect.any(Number) });
+    });
+    // 累加到既有物品也算「新增」：要移到列表第一個（負時間戳比任何既有排序值小）
+    await waitFor(() => {
+      expect(mockUpdateCharacterItem.mock.calls[0][1].sort_order).toBeLessThan(-1e12);
     });
     expect(mockCreateCharacterItem).not.toHaveBeenCalled();
     await waitFor(() => {
@@ -161,7 +165,11 @@ describe('ItemsPage - 新增個人物品挑到已擁有的同名物品', () => {
     fireEvent.click(screen.getByText('新增'));
 
     await waitFor(() => {
-      expect(mockUpdateCharacterItem).toHaveBeenCalledWith('ci-herb', { quantity: 8 });
+      expect(mockUpdateCharacterItem).toHaveBeenCalledWith('ci-herb', { quantity: 8, sort_order: expect.any(Number) });
+    });
+    // 累加到既有物品也算「新增」：要移到列表第一個（負時間戳比任何既有排序值小）
+    await waitFor(() => {
+      expect(mockUpdateCharacterItem.mock.calls[0][1].sort_order).toBeLessThan(-1e12);
     });
     expect(mockCreateCharacterItem).not.toHaveBeenCalled();
     expect(await screen.findByText('物品欄已有該物品，數量+3。')).toBeInTheDocument();

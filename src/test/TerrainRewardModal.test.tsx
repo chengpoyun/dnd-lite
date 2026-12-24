@@ -19,6 +19,8 @@ vi.mock('../../services/itemService', () => ({
   getCharacterItems: vi.fn(),
   createCharacterItem: vi.fn(),
   updateCharacterItem: vi.fn(),
+  isSameItem: vi.fn(() => true),
+  topSortOrder: () => -123,
   getDisplayValues: vi.fn((ci: { name?: string }) => ({ displayName: ci?.name ?? '' })),
 }));
 
@@ -130,6 +132,34 @@ describe('TerrainRewardModal', () => {
       />
     );
     expect(screen.getByText(/地形獎勵獲取 · 沙丘/)).toBeInTheDocument();
+  });
+
+  it('採集到已持有的素材：累加數量並移到列表最前面', async () => {
+    vi.mocked(ItemService.getCharacterItems).mockResolvedValue({ success: true, items: [{ id: 'ci-herb', quantity: 2 } as any] });
+    vi.mocked(ItemService.updateCharacterItem).mockResolvedValue({ success: true });
+    // 第一顆 d20 成功，之後的表格骰擲最小值
+    vi.spyOn(Math, 'random').mockReturnValueOnce(0.99).mockReturnValue(0);
+
+    render(
+      <TerrainRewardModal
+        isOpen={true}
+        onClose={onClose}
+        terrain={buildTerrain()}
+        stats={defaultStats}
+        setStats={setStats}
+        characterId="c1"
+        onSaveExtraData={onSaveExtraData}
+      />
+    );
+
+    fireEvent.click(screen.getByRole('button', { name: '開始擲骰' }));
+    fireEvent.click(await screen.findByRole('button', { name: '繼續' }));
+    fireEvent.click(await screen.findByRole('button', { name: '確認加入物品欄' }));
+
+    await waitFor(() => {
+      expect(ItemService.updateCharacterItem).toHaveBeenCalledWith('ci-herb', { quantity: 3, sort_order: -123 });
+    });
+    vi.restoreAllMocks();
   });
 
   it('2 次失敗且皆階級用盡時，存檔應寫入特殊劇情次數 2', async () => {

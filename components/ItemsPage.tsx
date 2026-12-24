@@ -248,7 +248,7 @@ export default function ItemsPage({ characterId, onCharacterDataChanged, initial
     );
 
     const result = existing
-      ? await ItemService.updateCharacterItem(existing.id, { quantity: existing.quantity + quantity })
+      ? await ItemService.updateCharacterItem(existing.id, { quantity: existing.quantity + quantity, sort_order: ItemService.topSortOrder() })
       : await ItemService.createCharacterItem(characterId, catalogItemToCreateData(catalogItem, quantity));
 
     if (result.success) {
@@ -269,6 +269,7 @@ export default function ItemsPage({ characterId, onCharacterDataChanged, initial
       const added = data.quantity ?? 1;
       const result = await ItemService.updateCharacterItem(existing.id, {
         quantity: existing.quantity + added,
+        sort_order: ItemService.topSortOrder(),
       });
       if (result.success) {
         setIsAddPersonalModalOpen(false);
