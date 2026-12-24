@@ -45,3 +45,6 @@ scripts/backfill-mh-material-descriptions.mjs
 
 # 玩家資料備份（內含角色／道具 id，絕不可上傳）
 backups/
+
+# 匯入用原始檔（照片等），不進版控
+data/import/
