@@ -24,6 +24,8 @@ interface SkillAdjustModalProps {
   characterLevel: number;
   /** 目前資料中的熟練度 0/1/2 */
   currentProfLevel: SkillProficiencyLevel;
+  /** 能力/物品賦予的熟練度，低於它的選項不可點 */
+  minProfLevel?: SkillProficiencyLevel;
   /** 資料中已儲存的基礎值覆寫；沒有則為 null */
   overrideBasic: number | null;
   /** 其他加值來源列表（顯示能力／物品名稱與加值；hideValue 時僅顯示 label，如優劣勢來源） */
@@ -41,6 +43,7 @@ export const SkillAdjustModal: React.FC<SkillAdjustModalProps> = ({
   abilityModifier,
   characterLevel,
   currentProfLevel,
+  minProfLevel,
   overrideBasic,
   skillBonusSources,
   miscBonus,
@@ -114,6 +117,7 @@ export const SkillAdjustModal: React.FC<SkillAdjustModalProps> = ({
       <SkillProficiencySegmentBar
         value={localProfLevel}
         onChange={setLocalProfLevel}
+        minValue={minProfLevel}
         className="mb-4"
       />
 

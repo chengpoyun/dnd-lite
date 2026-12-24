@@ -11,6 +11,7 @@ export interface SegmentBarOption<T> {
   value: T;
   label: string;
   activeClassName?: string;
+  disabled?: boolean;
 }
 
 interface SegmentBarProps<T> {
@@ -29,8 +30,9 @@ export function SegmentBar<T extends string | number>({ options, value, onChange
           <button
             key={String(opt.value)}
             type="button"
+            disabled={opt.disabled}
             onClick={() => onChange(opt.value)}
-            className={`${SEGMENT_BUTTON_BASE_CLASS} ${isActive ? activeClass : SEGMENT_BUTTON_INACTIVE_CLASS}`}
+            className={`${SEGMENT_BUTTON_BASE_CLASS} ${isActive ? activeClass : SEGMENT_BUTTON_INACTIVE_CLASS} disabled:opacity-30 disabled:cursor-not-allowed`}
           >
             {opt.label}
           </button>

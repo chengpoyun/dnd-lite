@@ -321,15 +321,7 @@ export function getFinalSavingThrow(
 ): number {
   const mod = getFinalAbilityModifier(stats, abilityKey);
   const profBonus = getProfBonus(stats.level ?? 1);
-  const saveProfs = stats.savingProficiencies ?? [];
-  // 能力／物品可透過 statBonusSources.savingThrowProficiency 賦予豁免熟練（如「適應力」專長）；
-  // 與角色本身的熟練不疊加，任一方熟練即成立（OR，不會拿到兩份熟練加值）
-  const grantedFromSources = (stats.extraData?.statBonusSources ?? []).some(
-    (src: any) =>
-      Array.isArray(src.savingThrowProficiency) &&
-      src.savingThrowProficiency.includes(abilityKey)
-  );
-  const isProf = saveProfs.includes(abilityKey) || grantedFromSources;
+  const isProf = hasSavingThrowProficiency(stats, abilityKey);
   const miscBonusFromDb =
     ((stats as any).saveBonuses as Record<string, number>)?.[abilityKey] ?? 0;
   // 來自能力／物品 stat_bonuses.savingThrows 的額外加值（透過 statBonusSources 匯總）
@@ -381,6 +373,23 @@ export function getSkillProficiencyGrant(
   return { level, names };
 }
 
+/** 豁免是否熟練：角色自己或能力/物品賦予任一即成立（不疊加） */
+export function hasSavingThrowProficiency(stats: CharacterStats, abilityKey: AbilityKey): boolean {
+  return (
+    (stats.savingProficiencies ?? []).includes(abilityKey) ||
+    getSavingThrowProficiencyGrantSources(stats, abilityKey).length > 0
+  );
+}
+
+/** 技能實際熟練度：角色自己與能力/物品賦予取較高者（不疊加） */
+export function getEffectiveSkillProficiency(stats: CharacterStats, skillName: string): 0 | 1 | 2 {
+  const level = Math.max(
+    (stats.proficiencies ?? {})[skillName] ?? 0,
+    getSkillProficiencyGrant(stats, skillName).level
+  );
+  return level >= 2 ? 2 : level >= 1 ? 1 : 0;
+}
+
 /**
  * 取得 18 技能加值 final = ability_mod + profLevel * profBonus + misc_bonus
  * 若有 extraData.skillBasicOverrides[skillName]（使用者手動覆寫基礎值），則為 覆寫基礎值 + misc_bonus
@@ -399,12 +408,5 @@ export function getFinalSkillBonus(
   }
   const mod = getFinalAbilityModifier(stats, skill.base);
   const profBonus = getProfBonus(stats.level ?? 1);
-  // 能力／物品可透過 statBonusSources.skillProficiency 賦予技能熟練(1)/專精(2)；
-  // 與角色本身的熟練度不疊加，取兩者較高（多個來源之間也是取最高，不會加總）
-  const grantedLevel = (stats.extraData?.statBonusSources ?? []).reduce((max, src: any) => {
-    const lvl = (src.skillProficiency as Record<string, number> | undefined)?.[skillName] ?? 0;
-    return Math.max(max, lvl);
-  }, 0);
-  const profLevel = Math.max((stats.proficiencies ?? {})[skillName] ?? 0, grantedLevel);
-  return mod + profLevel * profBonus + miscBonus;
+  return mod + getEffectiveSkillProficiency(stats, skillName) * profBonus + miscBonus;
 }

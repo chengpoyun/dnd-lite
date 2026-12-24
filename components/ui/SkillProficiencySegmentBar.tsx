@@ -7,6 +7,8 @@ interface SkillProficiencySegmentBarProps {
   value: SkillProficiencyLevel;
   onChange: (value: SkillProficiencyLevel) => void;
   className?: string;
+  /** 能力/物品賦予的等級；低於它的選項不可點 */
+  minValue?: SkillProficiencyLevel;
 }
 
 const options: SegmentBarOption<SkillProficiencyLevel>[] = [
@@ -19,11 +21,12 @@ export const SkillProficiencySegmentBar: React.FC<SkillProficiencySegmentBarProp
   value,
   onChange,
   className = '',
+  minValue = 0,
 }) => {
   return (
     <div className={className}>
       <SegmentBar<SkillProficiencyLevel>
-        options={options}
+        options={options.map((o) => ({ ...o, disabled: o.value < minValue }))}
         value={value}
         onChange={onChange}
       />

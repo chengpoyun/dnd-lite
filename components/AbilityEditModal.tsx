@@ -36,6 +36,8 @@ interface AbilityEditModalProps {
   saveBonusSources: BonusSource[];
   /** 是否擁有該屬性的豁免熟練 */
   isSaveProficient: boolean;
+  /** 熟練是否由能力/物品賦予（是的話「無」不可點） */
+  isSaveProfGranted?: boolean;
   /** 角色等級（計算熟練加值用） */
   level: number;
   /** 只回傳使用者可編輯的基礎值與熟練狀態，可回傳 Promise */
@@ -52,6 +54,7 @@ export const AbilityEditModal: React.FC<AbilityEditModalProps> = ({
   modifierBonusSources,
   saveBonusSources,
   isSaveProficient,
+  isSaveProfGranted = false,
   level,
   onSave,
 }) => {
@@ -129,7 +132,7 @@ export const AbilityEditModal: React.FC<AbilityEditModalProps> = ({
   const handleReset = () => {
     // 預設：能力值 10、豁免無熟練
     setLocalScore('10');
-    setLocalSaveProf(false);
+    setLocalSaveProf(isSaveProfGranted);
   };
 
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -244,7 +247,7 @@ export const AbilityEditModal: React.FC<AbilityEditModalProps> = ({
             <SegmentBar<'none' | 'prof'>
               options={
                 [
-                  { value: 'none', label: '無' },
+                  { value: 'none', label: '無', disabled: isSaveProfGranted },
                   { value: 'prof', label: '熟練' },
                 ] as SegmentBarOption<'none' | 'prof'>[]
               }

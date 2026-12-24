@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { CharacterStats } from '../types';
 import { getProfBonus } from '../utils/helpers';
 import { STAT_LABELS, SKILLS_MAP, ABILITY_KEYS } from '../utils/characterConstants';
-import { getFinalCombatStat, getBasicCombatStat, getFinalAbilityModifier, getFinalSavingThrow, getFinalSkillBonus, getDefaultMaxHpBasic, getBonusValue, getStatBonusSourcesBreakdown, getCombatStatDiceSuffix, getCombatStatDiceBreakdown, getOtherEffectNotes, type CombatStatKey } from '../utils/characterAttributes';
+import { getFinalCombatStat, getBasicCombatStat, getFinalAbilityModifier, getFinalSavingThrow, getFinalSkillBonus, getEffectiveSkillProficiency, hasSavingThrowProficiency, getDefaultMaxHpBasic, getBonusValue, getStatBonusSourcesBreakdown, getCombatStatDiceSuffix, getCombatStatDiceBreakdown, getOtherEffectNotes, type CombatStatKey } from '../utils/characterAttributes';
 import { formatHitDicePools, useHitDie, recoverHitDiceOnLongRest, getEffectiveClasses } from '../utils/classUtils';
 import { calculateCasterLevelForSpellSlots } from '../utils/spellSlots';
 import { getRogueLevel } from '../utils/sneakAttack';
@@ -1016,8 +1016,6 @@ export const CombatView: React.FC<CombatViewProps> = ({
           <span className={`text-slate-500 transition-transform ${isBonusTableExpanded ? 'rotate-180' : ''}`}>▼</span>
         </button>
         {isBonusTableExpanded && (() => {
-          const profs = stats.proficiencies ?? {};
-          const saveProfs = stats.savingProficiencies ?? [];
           return (
             <div className="p-2 space-y-3 border-t border-slate-800">
               {/* 屬性豁免 3x2 */}
@@ -1026,7 +1024,7 @@ export const CombatView: React.FC<CombatViewProps> = ({
                 <div className="grid grid-cols-3 grid-rows-2 gap-1.5">
                   {ABILITY_KEYS.map(key => {
                     const saveBonus = getFinalSavingThrow(stats, key);
-                    const isSaveProf = saveProfs.includes(key);
+                    const isSaveProf = hasSavingThrowProficiency(stats, key);
                     const saveVariant = (stats.extraData?.saveAdvantageDisadvantage?.[key] as 'advantage' | 'normal' | 'disadvantage') ?? 'normal';
                     return (
                       <AdvantageDisadvantageBorder key={key} variant={saveVariant}>
@@ -1049,7 +1047,7 @@ export const CombatView: React.FC<CombatViewProps> = ({
                 <div className="grid grid-cols-3 grid-rows-6 gap-1.5">
                   {SKILLS_MAP.map(skill => {
                     const bonus = getFinalSkillBonus(stats, skill.name);
-                    const profLevel = profs[skill.name] || 0;
+                    const profLevel = getEffectiveSkillProficiency(stats, skill.name);
                     const skillVariant = (stats.extraData?.skillAdvantageDisadvantage?.[skill.name] as 'advantage' | 'normal' | 'disadvantage') ?? 'normal';
                     return (
                       <AdvantageDisadvantageBorder key={skill.name} variant={skillVariant}>

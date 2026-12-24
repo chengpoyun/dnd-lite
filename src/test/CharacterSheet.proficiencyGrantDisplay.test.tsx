@@ -4,16 +4,10 @@ import { CharacterSheet } from '../../components/CharacterSheet';
 import type { CharacterStats } from '../../types';
 
 /**
- * 迴歸測試：豁免/技能詳細彈窗（點開角色頁的體質/運動等卡片）沒有顯示能力/物品賦予的熟練/專精。
- *
- * 實際案例：能力「適應力（體質）」賦予體質豁免熟練，角色頁外層卡片正確顯示「+4」（含熟練加值），
- * 但點開詳細彈窗後「最終豁免」仍是「+0」——因為彈窗的 saveBonusSources/skillBonusSources
- * 只讀角色本身的 savingProficiencies/proficiencies，沒有讀 statBonusSources 裡由能力/物品賦予的熟練。
- *
- * 設計取捨：彈窗裡的「無/熟練」切換只代表「角色自己的熟練」（職業/背景給的），刻意不因為
- * 能力/物品賦予熟練就自動打勾——否則使用者若沒動切換直接按「儲存」，會把「來源賦予的熟練」
- * 誤存成角色自己永久擁有的熟練（之後能力被移除，角色也不會跟著失去）。
- * 因此正確行為是：切換維持「無」，但「最終豁免」透過加值來源列表額外補上這筆熟練加值。
+ * 能力/物品賦予的豁免／技能熟練，與角色自己的熟練是同一件事：
+ * - 角色頁亮燈、詳細彈窗預選都用「兩者取高」的等級，熟練加值只算一次
+ * - 低於賦予等級的選項不可點
+ * - 儲存時不把賦予的熟練寫成角色自己的（移除能力後自動恢復）
  */
 
 const mockStatsWithSaveGrant: CharacterStats = {
@@ -69,13 +63,41 @@ describe('豁免詳細彈窗 - 能力/物品賦予的熟練', () => {
     vi.clearAllMocks();
   });
 
-  it('「無/熟練」切換維持顯示「無」（不因來源賦予熟練就誤存成角色自己的熟練）', async () => {
-    render(<CharacterSheet {...defaultProps} stats={mockStatsWithSaveGrant} />);
+  const openSave = async (stats: CharacterStats) => {
+    render(<CharacterSheet {...defaultProps} stats={stats} />);
     fireEvent.click(screen.getByText('體質'));
     await waitFor(() => expect(screen.getByText('最終豁免')).toBeInTheDocument());
+  };
+  const finalSaveText = () => (screen.getByText('最終豁免').closest('div') as HTMLElement).textContent;
 
-    const noneToggle = screen.getByText('無');
-    expect(noneToggle.className).toContain('bg-slate-800');
+  it('自動選在「熟練」，「無」不可點', async () => {
+    await openSave(mockStatsWithSaveGrant);
+    expect(screen.getByRole('button', { name: '熟練' }).className).toContain('bg-slate-800');
+    expect(screen.getByRole('button', { name: '無' })).toBeDisabled();
+  });
+
+  it('再點「熟練」不會重複加值', async () => {
+    await openSave(mockStatsWithSaveGrant);
+    fireEvent.click(screen.getByRole('button', { name: '熟練' }));
+    expect(finalSaveText()).toContain('+3');
+  });
+
+  it('按「重置」後仍維持熟練', async () => {
+    await openSave(mockStatsWithSaveGrant);
+    fireEvent.click(screen.getByRole('button', { name: '重置' }));
+    expect(finalSaveText()).toContain('+3');
+  });
+
+  it('儲存時不把賦予的熟練寫成角色自己的', async () => {
+    await openSave(mockStatsWithSaveGrant);
+    fireEvent.click(screen.getByRole('button', { name: '儲存' }));
+    await waitFor(() => expect(defaultProps.onSaveSavingThrowProficiencies).toHaveBeenCalledWith([]));
+  });
+
+  it('角色自己原本就熟練時，儲存後保留', async () => {
+    await openSave({ ...mockStatsWithSaveGrant, savingProficiencies: ['con'] });
+    fireEvent.click(screen.getByRole('button', { name: '儲存' }));
+    await waitFor(() => expect(defaultProps.onSaveSavingThrowProficiencies).toHaveBeenCalledWith(['con']));
   });
 
   it('「最終豁免」應包含熟練加值（不是 +0）', async () => {
@@ -117,5 +139,74 @@ describe('技能詳細彈窗 - 能力/物品賦予的熟練/專精', () => {
     await waitFor(() => {
       expect(screen.getByText(/運動大師/)).toBeInTheDocument();
     });
+  });
+});
+
+describe('技能熟練 - 能力賦予與角色自己的是同一件事', () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+  });
+
+  const withGrant = (level: 1 | 2, own: Record<string, number> = {}, extra: Record<string, unknown> = {}) =>
+    ({
+      ...mockStatsWithSaveGrant,
+      proficiencies: own,
+      extraData: {
+        statBonusSources: [{ id: 'a1', type: 'ability', name: '運動高手', skillProficiency: { '運動': level } }],
+        ...extra,
+      },
+    }) as unknown as CharacterStats;
+
+  const openSkill = async (stats: CharacterStats) => {
+    render(<CharacterSheet {...defaultProps} stats={stats} />);
+    fireEvent.click(screen.getByText('運動'));
+    await waitFor(() => expect(screen.getByText('最終總計')).toBeInTheDocument());
+  };
+  const option = (name: string) => screen.getByRole('button', { name });
+  const finalText = () => (screen.getByText('最終總計').closest('div') as HTMLElement).textContent;
+  const save = () => fireEvent.click(option('儲存'));
+
+  it('角色頁的技能列顯示為熟練', () => {
+    render(<CharacterSheet {...defaultProps} stats={withGrant(1)} />);
+    expect(screen.getByText('運動').className).toContain('text-amber-400');
+  });
+
+  it('彈窗自動選在「熟練」，「無」不可點', async () => {
+    await openSkill(withGrant(1));
+    expect(option('熟練').className).toContain('bg-slate-800');
+    expect(option('無')).toBeDisabled();
+  });
+
+  it('再點「熟練」不會重複加值', async () => {
+    await openSkill(withGrant(1));
+    fireEvent.click(option('熟練'));
+    expect(finalText()).toContain('+3');
+    expect(finalText()).not.toContain('+6');
+  });
+
+  it('手動覆寫基礎值時不另外加熟練（與角色頁一致）', async () => {
+    await openSkill(withGrant(1, {}, { skillBasicOverrides: { '運動': 5 } }));
+    expect(finalText()).toContain('+5');
+  });
+
+  it('沒改熟練就儲存，不寫入角色自己的熟練', async () => {
+    await openSkill(withGrant(1));
+    save();
+    await waitFor(() => expect(defaultProps.onSaveExtraData).toHaveBeenCalled());
+    expect(defaultProps.onSaveSkillProficiency).not.toHaveBeenCalled();
+  });
+
+  it('提高到「專精」儲存，寫入 2', async () => {
+    await openSkill(withGrant(1));
+    fireEvent.click(option('專精'));
+    save();
+    await waitFor(() => expect(defaultProps.onSaveSkillProficiency).toHaveBeenCalledWith('運動', 2));
+  });
+
+  it('自己的專精降回賦予的等級，清掉自己的紀錄（寫入 0）', async () => {
+    await openSkill(withGrant(1, { '運動': 2 }));
+    fireEvent.click(option('熟練'));
+    save();
+    await waitFor(() => expect(defaultProps.onSaveSkillProficiency).toHaveBeenCalledWith('運動', 0));
   });
 });

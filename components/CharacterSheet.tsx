@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { CharacterStats, CustomRecord } from '../types';
 import { getProfBonus, formatDecimal } from '../utils/helpers';
-import { getFinalAbilityModifier, getFinalAbilityScore, getFinalSavingThrow, getFinalSkillBonus, getFinalCombatStat, getBasicCombatStat, getDefaultMaxHpBasic, getSavingThrowProficiencyGrantSources, getSkillProficiencyGrant, type AbilityKey } from '../utils/characterAttributes';
+import { getFinalAbilityModifier, getFinalAbilityScore, getFinalSavingThrow, getFinalSkillBonus, getFinalCombatStat, getBasicCombatStat, getDefaultMaxHpBasic, getSavingThrowProficiencyGrantSources, getSkillProficiencyGrant, getEffectiveSkillProficiency, hasSavingThrowProficiency, type AbilityKey } from '../utils/characterAttributes';
 import { STAT_LABELS, SKILLS_MAP, ABILITY_KEYS } from '../utils/characterConstants';
 import { getAvailableClasses, getClassHitDie, formatClassDisplayLines, calculateHitDiceTotals, canSelectSubclass } from '../utils/classUtils';
 import { Button } from './ui';
@@ -756,7 +756,7 @@ export const CharacterSheet: React.FC<CharacterSheetProps> = ({
           const score = getFinalAbilityScore(stats, key);
           const mod = getFinalAbilityModifier(stats, key);
           const saveBonus = getFinalSavingThrow(stats, key);
-          const isSaveProf = (stats.savingProficiencies || []).includes(key);
+          const isSaveProf = hasSavingThrowProficiency(stats, key);
           const saveVariant = (stats.extraData?.saveAdvantageDisadvantage?.[key] as 'advantage' | 'normal' | 'disadvantage') ?? 'normal';
           return (
             <AdvantageDisadvantageBorder key={key} variant={saveVariant}>
@@ -794,7 +794,7 @@ export const CharacterSheet: React.FC<CharacterSheetProps> = ({
         </div>
         <div className="grid grid-cols-3 gap-1.5">
           {SKILLS_MAP.map((skill) => {
-            const profLevel = stats.proficiencies[skill.name] || 0;
+            const profLevel = getEffectiveSkillProficiency(stats, skill.name);
             const bonus = getFinalSkillBonus(stats, skill.name);
             const skillVariant = (stats.extraData?.skillAdvantageDisadvantage?.[skill.name] as 'advantage' | 'normal' | 'disadvantage') ?? 'normal';
             return (
@@ -947,20 +947,10 @@ export const CharacterSheet: React.FC<CharacterSheetProps> = ({
       </div>
 
       {activeModal === 'skill_detail' && selectedSkill && (() => {
-        // 角色本身的熟練度（職業/背景給的）；currentProfLevel 只代表這個，刻意不 OR 進能力/物品
-        // 賦予的熟練度——否則使用者沒動切換就直接按「儲存」，會把「來源賦予的熟練/專精」誤存成
-        // 角色自己永久擁有的熟練度（之後能力被移除，角色也不會跟著失去）。
-        const ownSkillLevel =
-          ((stats.proficiencies as any)?.[selectedSkill.name] === 1 ||
-            (stats.proficiencies as any)?.[selectedSkill.name] === 2)
-            ? (stats.proficiencies as any)[selectedSkill.name]
-            : 0;
-        // 能力/物品賦予的技能熟練/專精（如「適應力」專長那類效果）：跟角色本身的熟練度不疊加，
-        // 只有「來源等級 > 角色自己等級」那段差額才需要額外加值（例如自己已熟練(1)、來源賦予專精(2)，
-        // 只差一級的熟練加值；自己已是專精則差額為 0，只顯示來源名稱不重複加值）
+        // 能力/物品賦予的熟練與角色自己的是同一件事：彈窗顯示兩者取高，熟練加值只列一次
         const skillGrant = getSkillProficiencyGrant(stats, selectedSkill.name);
-        const extraGrantLevel = Math.max(0, skillGrant.level - ownSkillLevel);
-        const grantBonusValue = extraGrantLevel * getProfBonus(stats.level ?? 1);
+        const effectiveSkillLevel = getEffectiveSkillProficiency(stats, selectedSkill.name);
+        const grantLevel = skillGrant.level >= 2 ? 2 : skillGrant.level >= 1 ? 1 : 0;
         return (
         <SkillAdjustModal
           isOpen
@@ -968,7 +958,8 @@ export const CharacterSheet: React.FC<CharacterSheetProps> = ({
           abilityLabel={STAT_LABELS[selectedSkill.base]}
           abilityModifier={getFinalAbilityModifier(stats, selectedSkill.base)}
           characterLevel={stats.level ?? 1}
-          currentProfLevel={ownSkillLevel}
+          currentProfLevel={effectiveSkillLevel}
+          minProfLevel={grantLevel}
           overrideBasic={
             ((stats.extraData as any)?.skillBasicOverrides as Record<string, number> | undefined)?.[
               selectedSkill.name
@@ -990,23 +981,22 @@ export const CharacterSheet: React.FC<CharacterSheetProps> = ({
             if (disNames.length) extra.push({ label: `劣勢：${disNames.join('、')}`, value: 0, hideValue: true });
             if (skillGrant.names.length) {
               const label = `${skillGrant.level === 2 ? '專精' : '熟練'}：${skillGrant.names.join('、')}`;
-              extra.push(
-                grantBonusValue > 0
-                  ? { label, value: grantBonusValue }
-                  : { label, value: 0, hideValue: true }
-              );
+              extra.push({ label, value: 0, hideValue: true });
             }
             return [...fromSources, ...extra];
           })()}
           miscBonus={
-            (((stats.extraData as any)?.skillBonuses as Record<string, number> | undefined)?.[
+            ((stats.extraData as any)?.skillBonuses as Record<string, number> | undefined)?.[
               selectedSkill.name
-            ] ?? 0) + grantBonusValue
+            ] ?? 0
           }
           onClose={() => setActiveModal(null)}
           onSave={async (nextProfLevel, nextOverrideBasic) => {
             // 1. 更新熟練度（含遠端與本地）
-            await setSkillProficiency(selectedSkill.name, nextProfLevel);
+            // 沒改就不寫，避免把賦予的熟練存成角色自己的；降回賦予等級時清掉自己的紀錄
+            if (nextProfLevel !== effectiveSkillLevel) {
+              await setSkillProficiency(selectedSkill.name, nextProfLevel > grantLevel ? nextProfLevel : 0);
+            }
 
             // 2. 準備新的 skillBasicOverrides
             const prevOverrides =
@@ -1102,28 +1092,15 @@ export const CharacterSheet: React.FC<CharacterSheetProps> = ({
               .map((src) => src.name) ?? [];
             if (advNames.length) sources.push({ label: `優勢：${advNames.join('、')}`, value: 0, hideValue: true });
             if (disNames.length) sources.push({ label: `劣勢：${disNames.join('、')}`, value: 0, hideValue: true });
-            // 能力/物品賦予的豁免熟練（如「適應力」專長）：角色本身已熟練時不重複顯示加值（避免疊加），
-            // 只顯示來源名稱；角色本身未熟練時才把熟練加值算進來源列表（彈窗的「無/熟練」切換
-            // 刻意不因此打勾，見下方 isSaveProficient 註解）
+            // 能力/物品賦予的豁免熟練：只標示來源，熟練加值由彈窗的切換列出一次
             const grantNames = getSavingThrowProficiencyGrantSources(stats, activeAbilityKey);
             if (grantNames.length) {
-              const ownProficient = (stats.savingProficiencies || []).includes(activeAbilityKey);
-              const label = `熟練：${grantNames.join('、')}`;
-              sources.push(
-                ownProficient
-                  ? { label, value: 0, hideValue: true }
-                  : { label, value: getProfBonus(stats.level ?? 1) }
-              );
+              sources.push({ label: `熟練：${grantNames.join('、')}`, value: 0, hideValue: true });
             }
             return [...sources, ...fromAbilities];
           })()}
-          // 只代表角色「自己」的熟練（職業/背景給的），刻意不 OR 進能力/物品賦予的熟練——
-          // 否則使用者沒動這個切換就直接按「儲存」，會把「來源賦予的熟練」誤存成角色自己
-          // 永久擁有的熟練（之後能力被移除，角色也不會跟著失去）。來源賦予的加值改在
-          // saveBonusSources 顯示（見上方）。
-          isSaveProficient={
-            (stats.savingProficiencies || []).includes(activeAbilityKey)
-          }
+          isSaveProficient={hasSavingThrowProficiency(stats, activeAbilityKey)}
+          isSaveProfGranted={getSavingThrowProficiencyGrantSources(stats, activeAbilityKey).length > 0}
           level={stats.level ?? 1}
           onClose={() => {
             setActiveAbilityKey(null);
@@ -1139,9 +1116,12 @@ export const CharacterSheet: React.FC<CharacterSheetProps> = ({
             };
 
             const currentProfs = stats.savingProficiencies || [];
-            const nextSavingProfs = nextIsSaveProf
-              ? Array.from(new Set([...currentProfs, abilityKey]))
-              : currentProfs.filter((k) => k !== abilityKey);
+            // 賦予的熟練不寫進角色自己的清單
+            const nextSavingProfs = getSavingThrowProficiencyGrantSources(stats, abilityKey).length
+              ? currentProfs
+              : nextIsSaveProf
+                ? Array.from(new Set([...currentProfs, abilityKey]))
+                : currentProfs.filter((k) => k !== abilityKey);
 
             // 儲存能力值
             if (onSaveAbilityScores) {
