@@ -5,6 +5,7 @@ import { CharacterSheet } from './components/CharacterSheet';
 import { PageLoadingFallback } from './components/ui/PageLoadingFallback';
 import { SessionExpiredModal } from './components/SessionExpiredModal';
 import { useAppInitialization } from './hooks/useAppInitialization';
+import { useDragScroll } from './hooks/useDragScroll'
 
 // 延遲載入非關鍵頁面
 const CharacterSelectPage = lazy(() => import('./components/CharacterSelectPage').then(m => ({ default: m.CharacterSelectPage })));
@@ -112,6 +113,7 @@ const AuthenticatedApp: React.FC = () => {
   const [isSwiping, setIsSwiping] = useState(false)
   const navContainerRef = useRef<HTMLDivElement>(null)
   const activeTabRef = useRef<HTMLButtonElement>(null)
+  const navDragHandlers = useDragScroll()
 
   // 資訊連結為帳號層級（同一登入/匿名身分下所有角色共用），比照 CharacterSelectPage 的 userContext 寫法
   // 用 useMemo 固定物件參考：避免每次 render（例如滑動切換 tab 的 touch 事件觸發 setIsSwiping）
@@ -806,7 +808,7 @@ const AuthenticatedApp: React.FC = () => {
       <div className="min-h-screen bg-slate-950 text-slate-100">
         {/* 分頁導航 */}
         <nav className="sticky top-0 z-50 bg-slate-900/95 backdrop-blur-sm border-b border-slate-800 shadow-lg">
-          <div ref={navContainerRef} className="flex overflow-x-auto">
+          <div ref={navContainerRef} {...navDragHandlers} className="flex overflow-x-auto select-none">
             {TAB_LIST.map((tab) => (
               <button
                 key={tab.id}
