@@ -12,6 +12,8 @@ import { CharacterItem, getDisplayValues } from '../services/itemService';
 import { MODAL_CONTAINER_CLASS } from '../styles/modalStyles';
 import { getRarityBadge } from '../utils/itemRarity';
 import { MaterialSourceLine } from './ui/MaterialSourceLine';
+import { HighlightText } from './ui/HighlightText';
+import { rehypeHighlight } from '../utils/highlight';
 
 interface ItemDetailModalProps {
   isOpen: boolean;
@@ -29,6 +31,8 @@ interface ItemDetailModalProps {
   hasCatalogUpdate?: boolean;
   /** 點擊更新按鈕時呼叫（開啟確認更新的對話框） */
   onOpenCatalogUpdate?: () => void;
+  /** 列表的搜尋字，名稱與描述中符合處會標色 */
+  highlight?: string;
 }
 
 export default function ItemDetailModal({
@@ -42,6 +46,7 @@ export default function ItemDetailModal({
   onToggleFavorite,
   hasCatalogUpdate = false,
   onOpenCatalogUpdate,
+  highlight = '',
 }: ItemDetailModalProps) {
   const [quantityUpdating, setQuantityUpdating] = useState(false);
   // 輸入中的暫存值：打字過程不寫 DB，等失焦或按 Enter 才送出
@@ -97,7 +102,7 @@ export default function ItemDetailModal({
           {/* 第一列：名稱 + ★收藏切換 */}
           <div className="flex items-start justify-between gap-2">
             <div className="flex items-baseline gap-2 flex-wrap">
-              <span className="text-lg font-bold text-white">{display.displayName}</span>
+              <span className="text-lg font-bold text-white"><HighlightText text={display.displayName} query={highlight} /></span>
               {display.displayNameEn && (
                 <span className="text-sm text-slate-400">{display.displayNameEn}</span>
               )}
@@ -199,6 +204,7 @@ export default function ItemDetailModal({
               <div className="bg-slate-700/50 border border-slate-600 p-3 rounded-lg text-slate-300">
                 <ReactMarkdown
                   remarkPlugins={[remarkBreaks]}
+                  rehypePlugins={highlight.trim() ? [rehypeHighlight(highlight)] : []}
                   components={{
                     p: ({ children }) => <p className="mb-2 last:mb-0">{children}</p>,
                     strong: ({ children }) => <strong className="font-bold text-slate-50">{children}</strong>,

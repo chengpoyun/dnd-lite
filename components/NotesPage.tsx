@@ -10,6 +10,7 @@ import type { CharacterNote } from '../services/noteService';
 import { debounce } from '../utils/common';
 import { PageContainer, Title, Card, ListCard, BackButton, Button, Loading } from './ui';
 import { SearchInput } from './ui/SearchInput';
+import { HighlightTextarea } from './ui/HighlightTextarea';
 import { ConfirmDeleteModal } from './ConfirmDeleteModal';
 import { STYLES, combineStyles } from '../styles/common';
 import { matchesSearch } from '../utils/common';
@@ -217,15 +218,19 @@ export default function NotesPage({ characterId }: NotesPageProps) {
                 }}
               />
             </label>
-            <label className="flex flex-col flex-1 min-h-0">
-              <span className={STYLES.text.subtitle}>內容</span>
-              <textarea
-                className={combineStyles(STYLES.input.base, 'w-full mt-1 flex-1 min-h-[200px] resize-none')}
+            <div className="flex flex-col flex-1 min-h-0">
+              <label htmlFor="note-content" className={STYLES.text.subtitle}>內容</label>
+              <HighlightTextarea
+                key={selectedNote.id}
+                id="note-content"
+                query={searchText}
+                className={combineStyles(STYLES.input.base, 'w-full')}
+                layoutClassName="mt-1 flex-1 min-h-[200px]"
                 defaultValue={selectedNote.content}
                 onChange={(e) => handleContentChange(e.target.value)}
                 onBlur={handleContentBlur}
               />
-            </label>
+            </div>
             <div className="flex justify-end shrink-0">
               <Button variant="danger" onClick={handleDeleteClick} disabled={isDeleting}>
                 {isDeleting ? '刪除中…' : '刪除筆記'}

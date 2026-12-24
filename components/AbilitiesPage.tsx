@@ -450,6 +450,7 @@ export default function AbilitiesPage({ characterId, onCharacterDataChanged }: A
         isOpen={isDetailModalOpen}
         onClose={closeDetailModal}
         characterAbility={selectedCharacterAbility}
+        highlight={searchText}
         onEdit={handleEditClick}
         onDelete={handleDeleteClick}
         onUse={handleUse}

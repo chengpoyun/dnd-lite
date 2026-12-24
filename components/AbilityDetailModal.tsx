@@ -10,6 +10,8 @@ import { getDisplayValues } from '../services/abilityService';
 import { getSpecialEffectId } from '../utils/specialEffects';
 import { getAbilitySourceBadgeClass, getAbilityRecoveryBadgeClass } from '../utils/abilityColors';
 import { MODAL_CONTAINER_CLASS, MODAL_DESCRIPTION_CLASS } from '../styles/modalStyles';
+import { HighlightText } from './ui/HighlightText';
+import { rehypeHighlight } from '../utils/highlight';
 
 interface AbilityDetailModalProps {
   isOpen: boolean;
@@ -18,6 +20,8 @@ interface AbilityDetailModalProps {
   onEdit: () => void;
   onDelete: () => void;
   onUse: () => void;
+  /** 列表的搜尋字，名稱與描述中符合處會標色 */
+  highlight?: string;
 }
 
 export default function AbilityDetailModal({
@@ -26,7 +30,8 @@ export default function AbilityDetailModal({
   characterAbility,
   onEdit,
   onDelete,
-  onUse
+  onUse,
+  highlight = '',
 }: AbilityDetailModalProps) {
   if (!characterAbility) return null;
 
@@ -44,7 +49,7 @@ export default function AbilityDetailModal({
         <div className="space-y-3">
           {/* 名稱＋英文名＋來源/恢復規則/使用次數 tag＋使用按鈕，合併成一列 */}
           <div className="flex items-center gap-2 flex-wrap">
-            <span className="text-lg font-bold text-white flex-shrink-0">{display.name}</span>
+            <span className="text-lg font-bold text-white flex-shrink-0"><HighlightText text={display.name} query={highlight} /></span>
             {display.name_en && (
               <span className="text-sm text-slate-400 min-w-0 truncate">{display.name_en}</span>
             )}
@@ -82,6 +87,7 @@ export default function AbilityDetailModal({
               <div className="bg-slate-700/50 border border-slate-600 p-3 rounded-lg text-slate-300">
                 <ReactMarkdown
                   remarkPlugins={[remarkBreaks]}
+                  rehypePlugins={highlight.trim() ? [rehypeHighlight(highlight)] : []}
                   components={{
                     p: ({ children }) => <p className="mb-2 last:mb-0">{children}</p>,
                     strong: ({ children }) => <strong className="font-bold text-slate-50">{children}</strong>,

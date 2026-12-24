@@ -618,6 +618,7 @@ export default function ItemsPage({ characterId, onCharacterDataChanged, initial
         isOpen={isDetailModalOpen}
         onClose={closeDetailModal}
         characterItem={selectedItem}
+        highlight={searchText}
         onEdit={handleEditClick}
         onDelete={handleDeleteClick}
         onQuantityChange={handleQuantityChange}
