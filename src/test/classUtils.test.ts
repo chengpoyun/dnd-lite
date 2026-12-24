@@ -191,6 +191,11 @@ describe('classUtils - D&D 5E 職業工具函數', () => {
       expect(getSubclassesForClass('戰士')).toContain('冠軍')
     })
 
+    it('包含暗影領域與黑鋒之誓', () => {
+      expect(getSubclassesForClass('牧師')).toContain('暗影領域')
+      expect(getSubclassesForClass('聖騎士')).toContain('黑鋒之誓')
+    })
+
     it('未知職業回傳空陣列', () => {
       expect(getSubclassesForClass('不存在的職業')).toEqual([])
     })

@@ -315,6 +315,7 @@ export const AddPersonalSpellModal: React.FC<AddPersonalSpellModalProps> = ({
               <option value="FTD">FTD</option>
               <option value="SatO">SatO</option>
               <option value="SCC">SCC</option>
+              <option value="WOW">WOW</option>
             </select>
           </div>
 
