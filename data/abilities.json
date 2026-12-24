@@ -90,5 +90,1245 @@
     "recoveryType": "常駐",
     "affectsStats": false,
     "statBonuses": {}
+  },
+  {
+    "name": "死亡騎士-死亡纏繞",
+    "nameEn": "Death Coil",
+    "description": "該特性替換聖騎士職業的聖療特性。你的生物類型變為亡靈。你還獲得操縱負能量的能力。你有一個d8骰池來驅動此能力。骰池中的骰子數量等於1加你的魅力調整值（最少1枚骰子）。以附贈動作，你可以選擇自身60尺內一個你能看見的生物，迫使其進行一次體質豁免，同時從骰池中消耗骰子。你一次最多能消耗的骰子數量等於你的魅力調整值（最少1枚骰子）。擲出你所消耗的骰子。豁免失敗時，目標受到等於擲骰總值的黯蝕傷害；豁免成功時，傷害減半。如果目標是亡靈，你可以改為使其恢復等於擲骰總值的生命值。你完成長休時，骰池恢復所有已消耗的骰子。",
+    "source": "職業",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "死亡騎士-符文斬",
+    "nameEn": "Runic Smite",
+    "description": "該特性替換聖騎士職業的至聖斬特性。\n你始終準備著符文打擊法術（見“死亡騎士法術”）。你可以不消耗法術位施放它一次；你完成長休時恢復以該方式施放它的能力。",
+    "source": "職業",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "死亡騎士-黑鋒之誓法術",
+    "nameEn": "Oath of the Ebon Blade Spells",
+    "description": "你的誓言魔法與符文熔鑄特性（見下文）確保你始終備有某些法術；當你達到黑鋒之誓法術表中指定的聖騎士等級時，你此後始終準備著“法術（全部）”欄中的該法術。若你的武器上銘刻有符文，你還準備著對應符文一欄所列的額外法術。\n聖騎士3級：全部─死亡之握；鮮血─血族之裔；冰霜─冰鍊術；邪惡─天譴打擊\n聖騎士5級：全部─死亡凋零；鮮血─靈體武器；冰霜─冰霜鐮刀；邪惡─衰弱射線\n聖騎士9級：全部─亡靈召喚術；鮮血─汲取打擊；冰霜─冷酷凜冬；邪惡─降咒\n聖騎士13級：全部─行動自如；鮮血─埃瓦德的黑色觸手；冰霜─冰風暴；邪惡─枯萎術\n聖騎士17級：全部─原力法陣；鮮血─骸骨風暴；冰霜─寒冰錐；邪惡─疫病術",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "死亡騎士-符文鑄造",
+    "nameEn": "Runeforging",
+    "description": "你完成長休時，可以將下列符文之一銘刻在你正持握的一把近戰武器上，或將符文轉移到另一把武器上。每當你獲得一個等級時，你可以將其替換為不同的符文。\n鮮血。當你將該符文銘刻在武器上時，以及每當該符文銘刻在你的武器上而你完成長休時，你獲得等於你魅力調整值加你聖騎士等級的臨時生命值。當你持握銘刻武器時，每當你使一個敵人降至0生命值，你獲得這些臨時生命值。\n冰霜。當你持握銘刻武器時，你的武器攻擊、聖騎士法術和聖騎士特性造成的傷害無視對寒冷傷害的抗性。當你持握銘刻武器，進行“輕型”屬性帶來的額外攻擊並命中時，你額外造成1d4寒冷傷害。\n邪惡。當你持握銘刻武器時，你的武器攻擊、聖騎士法術和聖騎士特性造成的傷害無視對黯蝕傷害的抗性。如果你的銘刻武器具有重型屬性，你每回合用它命中的第一個生物額外受到等於你魅力調整值（最低為1）的黯蝕傷害。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "死亡騎士-符能",
+    "nameEn": "Runic Power",
+    "description": "緊接你施放符文打擊之後，你可以消耗一次引導神力，根據武器上銘刻的符文獲得以下好處之一。\n鮮血。你恢復等於符文打擊所造成黯蝕傷害的生命值。\n冰霜。冰霜覆滿你的武器，並在命中時碎裂。符文打擊的目標，以及以該目標為原點、10尺光環內的每個敵人，受到2d6寒冷傷害。\n邪惡。符文打擊的目標受到詛咒，直到你的下個回合結束。被詛咒的目標下一次進行豁免檢定時，從擲骰結果中減去1d6，隨後詛咒結束。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "死亡騎士-信實坐騎",
+    "nameEn": "Faithful Steed",
+    "description": "除了聖騎士信實坐騎特性帶來的好處外，你施放尋獲坐騎時，異界坐騎可以是亡靈。亡靈坐騎用其異界猛擊動作造成黯蝕傷害，並具有以下附贈動作：\n幽魂步（僅限亡靈；完成長休後充能）。該坐騎及其騎手本回合可以穿過其他生物和物件，視其為困難地形。如果坐騎和騎手在物件內結束回合，兩者均受到5（1d10）力場傷害。",
+    "source": "職業",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "死亡騎士-死亡耐力靈光",
+    "nameEn": "Aura of Deathly Endurance",
+    "description": "你與你的盟友處於你的守護靈光中時，具有寒冷、黯蝕和心靈傷害的抗性。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "死亡騎士-符文連擊",
+    "nameEn": "Runic Strikes",
+    "description": "該特性替換聖騎士的光耀打擊特性。\n當你使用近戰武器或徒手打擊進行攻擊檢定並命中目標時，目標額外受到1d8黯蝕傷害。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "死亡騎士-強化死亡纏繞",
+    "nameEn": "Improved Death Coil",
+    "description": "該特性替換聖騎士的復原之觸特性。\n當你使用死亡纏繞造成傷害時，無論其豁免檢定是否失敗，目標都額外受到等於你魅力調整值（最低為1）的黯蝕傷害。如果目標是亡靈，且你使其恢復生命值，它額外恢復等於你聖騎士等級的生命值。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "死亡騎士-符文大師",
+    "nameEn": "Runic Mastery",
+    "description": "你可以激發武器上所銘刻符文的能量。一旦你使用此特性，在你完成長休前不能再次使用。效果取決於你所銘刻的符文。\n鮮血。當一個生物以攻擊檢定命中另一個你可見的、位於你10尺內的生物時，你可以使用反應，使目標受到的傷害減少等於你聖騎士等級的數值。隨後你失去等於你聖騎士等級的生命值。\n冰霜。當你在自己回合執行攻擊動作時，你可以用一次30尺錐狀範圍的冰霜魔法吐息替換一次攻擊。該區域內的每個生物進行一次敏捷豁免，對抗你的法術豁免DC。豁免失敗時，該生物受到8d6寒冷傷害；豁免成功時，傷害減半。\n邪惡。當你施放亡靈召喚術時，你可以對其進行修改，使該法術無需專注。若你如此做，該次施放的法術持續時間變為1分鐘；被召喚時，亡靈精魂擁有的臨時生命值等於你聖騎士等級加你魅力調整值。此外，精魂每回合第一次命中一個生物時，精魂額外造成等於你聖騎士等級一半（向上取整）的黯蝕傷害。",
+    "source": "職業",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "死亡騎士-四騎士化身",
+    "nameEn": "Aspect of the Horsemen",
+    "description": "以附贈動作，你獲得以下好處，持續10分鐘或直到你主動結束（無需動作）。一旦你使用此特性，在你完成長休前不能再次使用。你也可以消耗一個5環法術位來恢復其使用次數（無需動作）。\n產生符能。你可以消耗一個4環法術位恢復一次符文大師的使用次數（無需動作）。\n符文熔鑄。當你使用符能和符文大師特性時，你可以選擇任何效果，而不只是與武器上所銘刻符文對應的那一種效果。",
+    "source": "職業",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "惡魔獵人-施法",
+    "nameEn": "Spellcasting",
+    "description": "你可以將奧術法器（而非德魯伊法器）用作遊俠法術的施法法器。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "惡魔獵人-熟練探險家",
+    "nameEn": "Deft Explorer",
+    "description": "當你為熟練探險家職業特性選擇語言時，從第2章的語言表中選擇。推薦埃雷達爾語和納斯雷茲姆語。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "惡魔獵人-虛無戰士",
+    "nameEn": "Void Warrior",
+    "description": "作為惡魔獵人，你可以選擇一項戰鬥風格專長、《玩家手冊》中的“德魯伊戰士”選項，或下文的“虛無戰士”選項。虛無戰士。你習得兩個由你選擇的咒術師戲法。推薦顫慄之觸和心靈之楔。所選戲法對你而言視為遊俠法術，其施法屬性為感知。每當你獲得一個遊俠等級，你可以將其中一個戲法替換為另一個咒術師戲法。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "惡魔獵人-惡魔獵人法術",
+    "nameEn": "Demon Hunter Spells",
+    "description": "當你達到惡魔獵人法術表中指定的遊俠等級時，你此後始終準備著“法術（全部）”欄中的該法術。你還準備著自選另一欄中列出的額外法術。\n遊俠3級：全部─投擲戰刃；噬滅─吞噬靈魂；浩劫─魔化衝刺；復仇─煉獄轟擊\n遊俠5級：全部─火焰符印；噬滅─迷蹤步；浩劫─魔眼光束；復仇─熾炎烙印\n遊俠9級：全部─惡魔化身；噬滅─靈魂收割；浩劫─閃現術；復仇─惡魔尖刺\n遊俠13級：全部─混沌新星；噬滅─崩陷之星；浩劫─火焰護盾；復仇─放逐術\n遊俠17級：全部─湮滅波；噬滅─鋼風斬；浩劫─召喚排球；復仇─鎖鏈符印",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "惡魔獵人-靈魂碎片",
+    "nameEn": "Soul Fragments",
+    "description": "你收割靈魂的能量，以驅動某些特殊能力。每當你完成長休，你獲得數量等於你感知調整值的靈魂碎片（最少1枚）；每枚靈魂碎片都是晶體形態的微型物件。這些碎片持續到你完成另一次長休，屆時它們會崩解。每當你移動到距某枚碎片超過30尺處時，該碎片會立即傳送到你身上，出現在你身上的某處。如果某項靈魂碎片效應需要豁免檢定，其DC等於你的遊俠法術豁免DC。當你達到遊俠13級（感知調整值加1枚靈魂碎片）和17級（感知調整值加2枚靈魂碎片）時，你完成長休時獲得的靈魂碎片數量會增加。\n使用靈魂碎片。你可以通過以下方式使用靈魂碎片：\n二段跳。你可以消耗1枚靈魂碎片，不消耗法術位施放羽落術或跳躍術。\n破魂斬。你的每個回合一次，當你執行攻擊動作時，你可以消耗1枚靈魂碎片，將其中一次攻擊替換為一團靈魂能量旋風。以你為原點、10尺光環內的每個生物進行一次敏捷豁免。豁免失敗時，該生物受到等於1d12加你感知調整值的心靈傷害，你恢復等於你感知調整值的生命值。\n重獲靈魂碎片。當距你30尺內一個你能看見的敵人死亡時，你可以以反應恢復1枚已消耗的靈魂碎片。",
+    "source": "職業",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "惡魔獵人-靈視",
+    "nameEn": "Spectral Sight",
+    "description": "你具有10尺範圍的盲視。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "惡魔獵人-折磨",
+    "nameEn": "Torment",
+    "description": "被你的獵人印記法術標記的生物，對除你之外的目標進行攻擊檢定時具有劣勢。此外，每回合一次，當你用武器或遊俠法術以攻擊檢定命中一個被你的獵人印記標記的生物時，你可以對目標施加以下效果之一（由你選擇）：\n痛苦光環。目標在你的下個回合結束前進行的下一次豁免檢定中減去1d4。\n混沌之擊。目標額外受到1d8火焰傷害。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "惡魔獵人-伊利達瑞知識",
+    "nameEn": "Illidari Knowledge",
+    "description": "你對靈魂有了新的掌控，獲得使用靈魂碎片的新方式：干擾。你可以消耗2枚靈魂碎片，使用你的施法屬性施放法術反制，以響應其觸發條件。\n戰刃精通。以附贈動作，你可以消耗1枚靈魂碎片，不消耗法術位施放投擲戰刃（見“惡魔獵人法術”）。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "惡魔獵人-靈魂破碎",
+    "nameEn": "Soul Shatter",
+    "description": "你對魔化魔法的掌控達到新的高度。當你使用靈魂碎片的破魂斬選項時，傷害增加至2d12加你的感知調整值。此外，當你擲先攻時，如果你沒有靈魂碎片，你恢復1枚。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "惡魔獵人-強化靈視",
+    "nameEn": "Improved Spectral Sight",
+    "description": "該特性替換遊俠的野性感官特性。你具有30尺範圍的真實視覺。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "神釀武者-附贈熟練項",
+    "nameEn": "Bonus Proficiencies",
+    "description": "你獲得表演技能的熟練項；若你已有該熟練項，則從武僧1級可選的技能中選擇一項，獲得其熟練項。若你尚未獲得釀酒工具的熟練項，也會獲得該熟練項。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "表演": 1
+      }
+    }
+  },
+  {
+    "name": "神釀武者-醉拳技巧",
+    "nameEn": "Drunken Technique",
+    "description": "你移動時能快速扭轉騰挪。每當你使用堅強防禦消耗1點功力，你的速度增加10尺，直到當前回合結束，且你可以在該附贈動作之後立即進行一次徒手打擊。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "神釀武者-醉態搖曳",
+    "nameEn": "Tipsy Sway",
+    "description": "你移動時能突然晃動身形。你獲得以下增益。\n鯉魚打挺。當你處於倒地狀態時，可以花費5尺移動力站起。\n斗轉星移。當敵人以近戰攻擊檢定未命中你時，你可以以反應消耗1點功力，使該攻擊命中一個由你選擇的生物。你須能看見該生物，它距你不超過5尺，且不能是攻擊者。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "神釀武者-玄酒瓊漿",
+    "nameEn": "Mystic Brew",
+    "description": "每當你手持釀酒工具完成一次短休或長休時，可以用該工具以魔法制作一份魔法飲品，從以下選項中選擇：桂魄狂龍、天韻靈釀或沁爽啜飲。1品脫飲品出現在你手持或攜帶的瓶子或扁瓶中；否則，飲品會灑在地上，隨即消失。如果你完成一次短休或長休時還有剩餘的飲品，飲品就會消失。\n豪飲瓊漿。只有你能從飲用這種飲品中獲益。你必須喝下整整1品脫飲品，才會獲得其增益。你可以花費1分鐘飲用該飲品。隨後你獲得這種飲品的增益，持續1小時或直到你飲用另一種魔法飲品，其效果如下：\n桂魄狂龍。你可以執行魔法動作，在一個30尺錐狀區域內噴吐有毒火焰。錐狀區域內的每個生物進行一次敏捷豁免檢定（DC為8加上你的感知調整值和熟練加值）。豁免失敗的生物受到等於擲四次你武藝骰所得總和的火焰傷害，並陷入中毒狀態，直到它的下個回合結束。豁免成功的生物僅受傷害，傷害減半。\n天韻靈釀。你從以下傷害類型中選擇兩種，獲得對應傷害抗性：寒冷、黯蝕、心靈或光耀傷害。\n沁爽啜飲。你擁有一個骰池，其中骰子的類型與你的武藝骰相同。骰子數量上限等於你的感知調整值加上你的武僧等級的一半（向下取整）。每當你恢復生命值時，可以消耗並擲出該骰池中的一個骰子，額外恢復等於擲骰結果的生命值。\n瓊漿延效。製作魔法飲品時，你可以消耗1點功力，將其增益的持續時間延長至8小時。",
+    "source": "職業",
+    "recoveryType": "短休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "神釀武者-老練釀師",
+    "nameEn": "Wizened Brewer",
+    "description": "你學會調配層次更豐富的風味。以下飲品加入你的玄酒瓊漿選項：\n蒼藍雷霆。每當你使用反應，且該反應既非進行藉機攻擊，也非施展法術時，你可以在該反應中進行一次徒手打擊。\n醉客奇緣。若你尚未擁有英雄激勵，你獲得英雄激勵。此外，當你在沒有英雄激勵的情況下進行屬性檢定或豁免檢定時，可以給予自己英雄激勵。\n踉蹌武僧。當你使用堅強防禦以外的附贈動作時，也可以在該附贈動作之後立即使用堅強防禦。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "神釀武者-酒道宗師",
+    "nameEn": "Master Brewer",
+    "description": "當你使用玄酒瓊漿特性製作魔法飲品時，可以選擇兩個不同的選項，製作一份魔法飲品。飲用該飲品可在持續時間內同時獲得兩個選項的效果。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "神釀武者-酣醉若狂",
+    "nameEn": "Intoxicated Frenzy",
+    "description": "使用堅強防禦後，你可以立即移動至多等於你速度的距離。在此次移動中，每當你進入一個與某個生物相距不超過5尺的空間時，可以對該生物進行一次徒手打擊。此外，當你以該特性賦予的徒手打擊命中一個生物時，該生物必須成功通過一次敏捷豁免檢定，否則陷入倒地狀態。每回合每個生物只能成為該特性賦予的徒手打擊的目標一次。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "神聖之誓-神聖之誓法術",
+    "nameEn": "Oath of the Holy Spells",
+    "description": "誓言的魔法使你始終備有某些法術；當你的聖騎士等級達到神聖之誓法術表中指定的等級時，此後你始終準備表中所列的法術。\n聖騎士3級：療傷術、治療之語\n聖騎士5級：二次複式技術、治療禱言\n聖騎士9級：解除魔法、團體治療之語\n聖騎士13級：生命靈光、防死結界\n聖騎士17級：高等復原術、團體治療傷勢",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "神聖之誓-聖光信標",
+    "nameEn": "Beacon of Light",
+    "description": "你可以以魔法動作，消耗一次引導神力的使用次數，以神聖能量包裹60尺內的一名盟友。在1分鐘內，每當你用法術或聖療治療該盟友以外的生物時，該盟友也恢復生命值，恢復量為那個生物恢復量的一半。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "神聖之誓-光明使者靈光",
+    "nameEn": "Lightbringer's Aura",
+    "description": "每當你施展法術或使用聖療，為守護靈光範圍內一個浴血生物恢復生命值時，該生物額外恢復1d6生命值。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "神聖之誓-聖光灌注",
+    "nameEn": "Infusion of Light",
+    "description": "每當你施展一個造成光耀傷害的法術時，你為聖療特性的治療力池補充生命值。你的治療力池恢復的生命值等於該法術光耀傷害的擲骰總和，至多達到你聖騎士等級的五倍。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "神聖之誓-神聖救贖",
+    "nameEn": "Holy Deliverance",
+    "description": "你可以以附贈動作，向守護靈光注入神聖力量，獲得以下增益，持續10分鐘或直到你結束這些增益（無需動作）。使用此特性後，須完成一次長休才能再次使用。你也可以消耗一個5環法術位來恢復其使用次數（無需動作）。\n治療之力。每當一個盟友在它的回合開始時處於浴血狀態且位於該靈光內，該生物恢復等於你魅力調整值加熟練加值的生命值。\n日光。靈光中充滿明亮光照，該光照為日光。",
+    "source": "職業",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戒律領域-戒律法術",
+    "nameEn": "Discipline Spells",
+    "description": "你與這一領域的聯繫使你始終備有某些法術。當你的牧師等級達到戒律領域法術表中指定的等級時，此後你始終準備表中所列的法術。\n牧師3級：復甦秘法、光導箭、魔化武器、虔誠護盾\n牧師5級：癒合禱言、防護能量\n牧師7級：信仰守衛、石膚術\n牧師9級：原力法陣、湮滅波",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戒律領域-神聖箭",
+    "nameEn": "Holy Bolt",
+    "description": "你可以以附贈動作，展示聖徽並消耗一次引導神力的使用次數，進行一次遠程法術攻擊，投出一道神聖能量箭，目標為你60尺內的一個生物。命中時，目標受到等於2d10加上你感知調整值的光耀傷害，並且你可以選擇你60尺內一個你能看見的生物，使其恢復等於1d10加上你感知調整值的生命值。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戒律領域-贖罪",
+    "nameEn": "Atonement",
+    "description": "當你施展的1環或更高環階法術為一個或多個生物恢復生命值時，這些生物各獲得一個祝福，持續到你下個回合結束。每當你使用法術位施展一個對生物造成傷害的法術時，每個受祝福的生物額外恢復生命值，數值等於你施展該傷害法術所用法術位的環階。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戒律領域-光輝屏障",
+    "nameEn": "Luminous Barrier",
+    "description": "你可以以附贈動作，消耗一次引導神力的使用次數，為每個受到你贖罪祝福的生物施加一道發光的魔法護罩。每個受影響的生物獲得等於你牧師等級加感知調整值的臨時生命值。生物仍擁有此特性賦予的臨時生命值時，對所有傷害具有抗性。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戒律領域-終極懺罪",
+    "nameEn": "Ultimate Penitence",
+    "description": "你的神聖之箭變得更加強大，詳見下文。\n升騰步伐。使用神聖之箭時，你可以在進行攻擊檢定前，傳送至30尺內一個你能看見的未佔據空間。\n升騰齊射。使用神聖之箭時，你可以作為該附贈動作的一部分消耗一個法術位，額外投出數量等於所消耗法術位環階的能量箭。你可以令這些能量箭射向一個或多個生物。每道箭分別進行一次攻擊檢定。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "暗影領域-暗影法術",
+    "nameEn": "Shadow Spells",
+    "description": "你與這一領域的聯繫使你始終備有某些法術。當你的牧師等級達到暗影領域法術表中指定的等級時，此後你始終準備表中所列的法術。\n牧師3級：瘋狂冠冕、不和諧低語、心靈尖峰、暗言術：痛\n牧師5級：亡靈召喚術、吸血鬼之觸\n牧師7級：埃瓦德的黑色觸手、心靈恐慌\n牧師9級：支配類人、虛無爆發",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "暗影領域-暗影形態",
+    "nameEn": "Shadowform",
+    "description": "你可以以附贈動作，消耗一次引導神力的使用次數，變為暗影般的形態，獲得以下增益：\n暗影隱匿。當你處於微光光照或黑暗區域時，可以以附贈動作執行隱藏動作。\n虛無增能。當你使用法術位施展造成心靈或黯蝕傷害的法術時，可以在該法術的一次傷害擲骰中加上1d6。該形態持續1分鐘，但如果你解除它（無需動作）、處於失能狀態，或以法術造成光耀傷害，該形態會提前結束。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "暗影領域-噬靈瘟疫",
+    "nameEn": "Devouring Plague",
+    "description": "當你30尺內一個你能看見的生物豁免檢定失敗時，你可以使該生物受到1d10黯蝕傷害。如果這樣做，你恢復等於所造成黯蝕傷害的生命值。你使用此特性的次數等於你的感知調整值（最少一次），完成一次長休後恢復所有已消耗的使用次數。",
+    "source": "職業",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "暗影領域-影散",
+    "nameEn": "Dispersion",
+    "description": "當你被攻擊檢定命中時，你可以以反應消散為暗影能量。直到你的下個回合結束，你對所有傷害具有抗性（包括觸發此反應的攻擊所造成的傷害）；你不能執行任何動作或附贈動作，也不能使用反應；你的飛行速度為40尺。效果結束時，你可以消耗至多等於你生命值骰總數一半的生命值骰，恢復生命值，如同完成了一次短休。使用此特性後，須完成一次短休或長休才能再次使用。",
+    "source": "職業",
+    "recoveryType": "短休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "暗影領域-吸血鬼的擁抱",
+    "nameEn": "Vampiric Embrace",
+    "description": "暗影形態持續期間，每當你擲1d6為法術增加額外傷害時，你30尺內由你選擇的一個生物恢復等於該擲骰結果的生命值。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "遊蕩劍客-靈活步法",
+    "nameEn": "Fancy Footwork",
+    "description": "你學會如何在擊中對手後全身而退，不受反擊。如果你在自己的回合對一個生物進行近戰攻擊檢定，在該回合餘下時間裡，該生物無法對你進行藉機攻擊。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "遊蕩劍客-瀟灑無畏",
+    "nameEn": "Rakish Audacity",
+    "description": "擲先攻時，你可以使該擲骰獲得等於你魅力調整值的加值。你還獲得一種使用偷襲的額外方式：如果你在某個生物5尺內、沒有其他生物處於你5尺內，且你的攻擊檢定不具有劣勢，那麼對該生物使用偷襲時，攻擊檢定無須具有優勢。偷襲的所有其他規則仍然適用。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "遊蕩劍客-瀟灑氣質",
+    "nameEn": "Panache",
+    "description": "你練習了使用偷襲的新方式。以下效果現在屬於你的詭詐打擊選項。\n激將（消耗：1d6）。目標必須成功通過一次感知豁免檢定，否則直到它的下個回合結束，目標對你以外的目標進行攻擊檢定時具有劣勢，且不能對你以外的目標進行藉機攻擊。\n懾服（消耗：3d6）。你30尺內由你選擇的每個生物必須成功通過一次感知豁免檢定，否則陷入魅惑狀態，直到你的下個回合結束。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "遊蕩劍客-瀟灑打擊",
+    "nameEn": "Dashing Strikes",
+    "description": "你練習了使用偷襲的新方式。以下效果現在屬於你的詭詐打擊選項。\n振奮（消耗：2d6）。選擇自身30尺內一個你能看見的生物。直到該生物的下個回合結束，每當它進行攻擊檢定或豁免檢定時，可以擲1d6，並將擲骰結果加到該次攻擊檢定或豁免檢定中。\n格擋架勢（消耗：2d6）。擲1d6。直到你的下個回合開始，你的護甲等級（AC）獲得等於擲骰結果的加值。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "遊蕩劍客-決鬥大師",
+    "nameEn": "Master Duelist",
+    "description": "使用偷襲後，只要你在同一目標5尺內，且沒有其他生物處於你5尺內，就可以立即對該目標再進行一次攻擊。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "薩滿-圖騰",
+    "nameEn": "Totems",
+    "description": "此特性取代野蠻人的原初學識特性。\n你可以將元素之靈凝聚為圖騰，援助你和你的盟友。你可以以附贈動作，選擇距你10尺內一個你能看見的未佔據空間，將下列一種圖騰插到那裡的地面上。圖騰是小型物件，護甲等級（AC）10、生命值1；它持續1分鐘，若生命值降至0或你再次使用此特性，則提前結束。在你的每個回合結束時，圖騰迸發元素能量，充滿一個30尺光環。\n地縛圖騰。光環內每個敵人的速度減少10尺，直到你的下個回合結束。\n原初學識圖騰。光環內每個盟友獲得自然的專注加持，直到你的下個回合結束。受到此加持的生物使用以下某項技能進行屬性檢定時，可以將其作為力量檢定，即使該技能通常使用其他屬性：特技、威嚇、察覺、隱匿或求生。插下此圖騰後，須完成一次長休才能再次插下它。你也可以消耗一次狂暴的使用次數，恢復此圖騰的使用次數（無需動作）。\n戰慄圖騰。光環內每個盟友免疫魅惑和恐慌狀態，直到你的下個回合結束。如果該生物已處於魅惑或恐慌狀態，這些狀態會被壓制，直到它的下個回合結束。\n風驟圖騰。光環內每個盟友的速度增加10尺，直到你的下個回合結束。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素道途-狂暴元素",
+    "nameEn": "Raging Elements",
+    "description": "每當你啟動狂暴時，可以選擇以下一項狂暴元素選項，作為啟動狂暴所用附贈動作的一部分使用。狂暴持續期間，你可以以附贈動作，再次使用該選項或使用另一個選項。如果狂暴元素選項需要豁免檢定，其DC等於8加上你的體質調整值和熟練加值。\n冰怒。啟動此效果時，擲若干枚d8，骰數等於你的狂暴傷害加值，再將骰值相加。你向自身30尺內的一個生物投擲徹骨的寒冰。以體質作為施法屬性，進行一次近戰法術攻擊（如果目標在5尺內）或遠程法術攻擊。命中時，攻擊造成等於擲骰結果的寒冷傷害；在你的下個回合結束前，目標下一次受到火焰傷害時，它額外受到1d10火焰傷害。\n熔岩爆發。啟動此效果時，擲若干枚d4，骰數等於你的狂暴傷害加值，再將骰值相加。然後你向30尺內你能看見的一個生物投擲熔岩。目標進行一次敏捷豁免檢定。豁免失敗時，目標受到等於擲骰結果的火焰傷害；直到你的下個回合結束，目標下一次受到閃電傷害時，它額外受到1d8閃電傷害。豁免成功時，目標僅受傷害，傷害減半。\n閃電箭。啟動此效果時，擲若干枚d6，骰數等於你的狂暴傷害加值，再將骰值相加。然後你可以向30尺內你能看見的另一個生物投出一道閃電。目標進行一次敏捷豁免檢定。豁免失敗時，目標受到等於擲骰總和的閃電傷害；直到你的下個回合結束，目標下一次受到寒冷傷害時，它額外受到1d6寒冷傷害。豁免成功時，目標僅受傷害，傷害減半。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素道途-元素迴響",
+    "nameEn": "Echo of the Elements",
+    "description": "你汲取元素的寧靜。你知曉四像法門戲法。此外，你可以消耗一次狂暴的使用次數，施展晝明術、水上行走或風牆術。這些法術的施法屬性為感知。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素道途-原初連結",
+    "nameEn": "Primordial Bond",
+    "description": "狂暴持續期間，你具有寒冷、火焰和閃電傷害抗性。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素道途-元素超載",
+    "nameEn": "Elemental Overload",
+    "description": "你引導的風暴之力愈發強盛，猛烈攻擊敵人。你的狂暴元素選項獲得以下效果。\n冰怒。無論此選項是否命中目標，目標都要減去擲骰結果的一半（向下取整）；該減值適用於它在你下個回合開始前進行的下一次傷害擲骰。\n熔岩爆發。無論目標針對該選項的豁免檢定是否失敗，目標及其10尺內的每個敵人都開始燃燒。\n閃電箭。無論目標針對該選項的豁免檢定是否失敗，一道閃電都會從目標躍向你選擇的另一個目標，該目標須在第一個目標30尺內且為你所見。新目標進行一次敏捷豁免檢定；豁免失敗時，受到等於擲骰總和的閃電傷害；成功時傷害減半。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "靈魂守護者-靈體守護者",
+    "nameEn": "Spiritual Guardians",
+    "description": "你的狂暴召喚靈體戰士前來協助。狂暴持續期間，當你以武器或徒手打擊命中一個生物時，該生物成為諸靈的目標，諸靈造成以下由你選擇的一項效果。\n擾亂。直到你的下個回合開始，目標對除你和任何擁有此特性的其他野蠻人以外的目標進行攻擊檢定時具有劣勢。\n阻礙。除了你正以該武器使用的另一個精通詞條外，你還可以啟動緩速精通詞條。\n打擊。目標額外受到1d4傷害，傷害類型可以是寒冷、火焰或閃電（由你選擇）。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "靈魂守護者-靈魂護盾",
+    "nameEn": "Spirit Shield",
+    "description": "你的守護之靈能夠為你守護的對象提供超自然的保護。狂暴持續期間，當你30尺內另一個你能看見的生物受到傷害時，你可以以反應減少該傷害。擲若干枚d6，骰數等於你的狂暴傷害加值，骰值之和就是傷害減少量。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "靈魂守護者-徵詢諸靈",
+    "nameEn": "Consult the Spirits",
+    "description": "你獲得徵詢守護之靈的能力。這樣做時，你施展卜筮術或鷹眼術，無須消耗法術位，也無須材料成分。以此方式使用鷹眼術不會創造球形感應器，而是隱形地將你的一個守護之靈召喚至所選地點。這些法術的施法屬性為感知。\n以此方式施展上述任一法術後，須完成一次短休或長休才能再次使用此特性。",
+    "source": "職業",
+    "recoveryType": "短休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "靈魂守護者-群靈之怒",
+    "nameEn": "Spirits' Fury",
+    "description": "你的守護之靈使你的攻擊加快。當你作為攻擊動作的一部分以近戰武器進行攻擊檢定，並在d20上擲出18–20時，你可以作為該動作的一部分，用同一武器額外進行一次攻擊檢定。使用此特性後，直到你的下個回合開始才能再次如此做。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "喚能師-喚能師法術",
+    "nameEn": "Evoker Spells",
+    "description": "當你達到喚能師法術表中指定的術士等級時，你此後始終準備“法術（全部）”欄中的法術。你還會準備你選擇的其他一欄中所列的額外法術。\n術士3級：全部─繁彩球、龍息；增輝─黯黑力量、爆發；湮滅─蒼藍打擊、灼熱射線；恩護─夢境之息、生命烈焰\n術士5級：全部─飛行術；增輝─極熾鱗片；湮滅─火球術；恩護─翡翠之花\n術士7級：全部─秘法眼；增輝─地裂崩引；湮滅─餘燼風暴；恩護─時間擴張\n術士9級：全部─龍類召喚術；增輝─亙古吐息；湮滅─崩碎之星；恩護─夢境飛翔",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "獵人-寵物專精",
+    "nameEn": "Pet Specialization",
+    "description": "當你的原初伴侶特性所提供的野獸位於你60尺內時，你根據該野獸的寵物類別及其專精，獲得以下增益之一（見“獵人寵物”）。\n狡詐。你的速度與你原初野獸的所有速度都增加10尺。此外，你的原初野獸可以用其動作施展行動自如，且無需任何法術成分，影響自身和你（若你在射程內）。一旦它這樣做，在你完成長休前不能再次這樣做。\n狂野。當你的原初野獸處於浴血狀態，並且其野獸打擊命中時，你與你的原初野獸各恢復等於你感知調整值的生命值。此外，你的原初野獸可以用其動作施展加速術，且無需任何法術成分，影響自身和你（若你在射程內）。一旦它這樣做，在你完成長休前不能再次這樣做。\n堅韌。你的生命值上限增加6。每當你獲得一個遊俠等級，你的生命值上限額外增加1生命值。你的原初野獸的生命值上限也提高，提高量等於你的遊俠等級。此外，你的原初野獸可以用其動作施展石膚術，且無需任何法術成分，影響自身和你（若你在射程內）。一旦它這樣做，在你完成長休前不能再次這樣做。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "魔能祈喚-虛無召喚",
+    "nameEn": "Call of the Void",
+    "description": "先決條件：5級及以上咒術師，軍團契約祈喚當你使用軍團契約施展尋獲魔寵時，可以選擇召喚一隻魔化小鬼魔寵或一隻虛無行者（兩者的資料卡見第7章）。此外，你獲得以下增益。\n迅捷攻擊。你可以以附贈動作，命令魔寵執行攻擊動作。\n你的法術攻擊。魔寵進行攻擊時使用你的法術攻擊加值。\n暗影護盾。當你的虛無行者魔寵受到傷害時，你可以以反應，使它對該傷害具有抗性。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "魔能祈喚-腐蝕詛咒",
+    "nameEn": "Curse of Corruption",
+    "description": "先決條件：2級及以上咒術師當敵人在它的回合開始時仍受你施展的咒術師法術（如妖術）的詛咒，它必須成功通過一次魅力豁免檢定，否則受到等於你魅力調整值的黯蝕傷害。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "魔能祈喚-可捨棄的僕從",
+    "nameEn": "Expendable Minions",
+    "description": "先決條件：9級及以上咒術師當你的魔寵或你控制的召喚生物死亡時，你或你60尺內的另一個生物恢復等於你咒術師等級加魅力調整值的生命值。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "魔能祈喚-生命通道",
+    "nameEn": "Health Funnel",
+    "description": "先決條件：2級及以上咒術師你可以以附贈動作，消耗任意數量尚未消耗的生命值骰，擲出這些骰子，將你的魅力調整值加到每個骰子的結果上，再計算總和。你的魔寵或你指揮的另一個邪魔獲得等於該總和的臨時生命值。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "魔能祈喚-軍團召喚",
+    "nameEn": "Legion Summoning",
+    "description": "先決條件：9級及以上咒術師，軍團契約祈喚你可以不消耗法術位施展異界誓縛。如此施法時，你召喚一個惡魔守衛、惡魔獵犬、夢魔或魅魔，該邪魔成為此法術的目標。（惡魔守衛和惡魔獵犬見第7章。）以此方式施展該法術後，須完成一次長休才能再次如此施展。",
+    "source": "職業",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "魔能祈喚-惡魔學識大師",
+    "nameEn": "Master Demonologist",
+    "description": "先決條件：5級及以上咒術師你指揮的任何邪魔也會對你妖術法術的目標造成額外傷害，如同它們是你一樣。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "魔能祈喚-軍團契約",
+    "nameEn": "Pact of the Legion",
+    "description": "你學會尋獲魔寵法術，並可以以魔法動作施展它，且不消耗法術位。施展該法術時，你召喚一隻魔化小鬼魔寵（見第7章）。此外，當你執行攻擊動作時，可以放棄自己的一次攻擊，讓魔寵使用其反應進行一次攻擊。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戰技-戰鬥怒吼",
+    "nameEn": "Battle Shout",
+    "description": "你可以以附贈動作，消耗一個卓越骰，向你30尺內能聽見你的盟友高喊鼓勵。直到你的下個回合開始，每個受影響的盟友下一次以近戰攻擊命中時，將該卓越骰加到傷害擲骰中。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戰技-挫志怒吼",
+    "nameEn": "Demoralizing Shout",
+    "description": "你可以以附贈動作，消耗一個卓越骰，大聲吼叫，使你30尺內能聽見你的敵人喪失鬥志。直到你的下個回合結束，每個受影響的敵人下一次以近戰攻擊命中你以外的目標時，從傷害擲骰中減去該卓越骰。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戰技-英勇躍擊",
+    "nameEn": "Heroic Leap",
+    "description": "你可以以附贈動作，消耗一個卓越骰，跳躍至多等於你力量值的尺數。你落地時，距你5尺內的生物進行一次力量豁免檢定；豁免失敗時受到等於卓越骰擲骰結果的鈍擊傷害，成功時傷害減半。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戰技-致死打擊",
+    "nameEn": "Mortal Strike",
+    "description": "當你以攻擊檢定命中一個生物時，可以消耗一個卓越骰來阻止目標恢復生命值。將卓越骰加到該次攻擊的傷害擲骰中。目標無法恢復生命值，直到你的下個回合結束。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戰技-守護戰技",
+    "nameEn": "Warding Maneuver",
+    "description": "當你或你5尺內一個你能看見的生物被攻擊檢定命中時，若你正持用近戰武器或盾牌，可以以反應消耗一個卓越骰。針對觸發此反應的攻擊，將該卓越骰加到目標的護甲等級（AC）上。如果攻擊仍然命中，目標對該次攻擊的傷害具有抗性。",
+    "source": "職業",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "節能施法",
+    "nameEn": "Clearcasting",
+    "description": "通用專長（先決條件：4級及以上）你獲得以下增益。\n屬性值提升。你的智力值提升1，最高達到20。\n節能施法。當你的法術攻擊檢定重擊命中時，你可以以反應施展一個施法時間為動作的戲法。\n力場掌控。當你為你所施展的、造成力場傷害的法術擲傷害骰時，可以將任何一個傷害骰上擲出的1視為2。",
+    "source": "專長",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "int": 1
+      }
+    }
+  },
+  {
+    "name": "冰霜之指",
+    "nameEn": "Fingers of Frost",
+    "description": "通用專長（先決條件：4級及以上）你獲得以下增益。\n屬性值提升。你的智力值提升1，最高達到20。\n寒冷精通。你施展的法術無視寒冷傷害抗性。\n冰霜撕咬。當你對處於束縛狀態的生物造成寒冷傷害時，該生物受到額外寒冷傷害。要確定額外傷害，擲若干枚d4，骰數等於你的熟練加值，再將骰值相加。",
+    "source": "專長",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "int": 1
+      }
+    }
+  },
+  {
+    "name": "焦炎之痕",
+    "nameEn": "Hot Streak",
+    "description": "通用專長（先決條件：4級及以上）你獲得以下增益。\n屬性值提升。你的智力值提升1，最高達到20。\n火焰精通。你施展的法術無視火焰傷害抗性。\n點燃。當你施展的法術對一個生物造成火焰傷害時，該目標開始燃燒。當你對一個已經燃燒的生物造成火焰傷害時，火焰變得更猛烈，燃燒傷害增加1d4。",
+    "source": "專長",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "int": 1
+      }
+    }
+  },
+  {
+    "name": "飄渺絕學",
+    "nameEn": "Elusive Brawler",
+    "description": "通用專長（先決條件：4級及以上，敏捷和感知均為13或更高）你獲得以下增益。\n屬性值提升。你的敏捷或感知值提升1，最高達到20。\n應激迴避。當你受到傷害時，可以以反應執行迴避動作。",
+    "source": "專長",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "迷霧繚繞",
+    "nameEn": "Enveloping Mists",
+    "description": "通用專長（先決條件：4級及以上，敏捷和感知均為13或更高）你獲得以下增益。\n屬性值提升。你的敏捷或感知值提升1，最高達到20。\n氤氳之霧。當你施展法術或使用特性為一個生物恢復生命值時，治療之霧會將該生物包裹。擲出治療它的特性所用骰子中的一個，記下所得數值，作為該生物的作繭縛命數值。若該生物在它的下個回合開始前被一次攻擊檢定命中，你可以以反應減少該次攻擊對該生物造成的傷害，減幅等於該生物的作繭縛命數值。隨後迷霧消散。在該生物下個回合開始時，若迷霧仍然存在，它獲得等於自身作繭縛命數值的臨時生命值。",
+    "source": "專長",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "狂拳連打",
+    "nameEn": "Fists of Fury",
+    "description": "通用專長（先決條件：4級及以上，敏捷和感知均為13或更高）你獲得以下增益。\n屬性值提升。你的敏捷或感知值提升1，最高達到20。\n精準命中。當你以徒手打擊或具有輕型屬性的武器攻擊並擲傷害骰時，可以將任何一個傷害骰上擲出的1視為2。\n組合拳。當你以徒手打擊對一個生物造成傷害時，在同一回合中，此前你每次以近戰攻擊檢定命中該生物，本次徒手打擊的傷害擲骰便獲得+1加值。",
+    "source": "專長",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "醉拳搖擺",
+    "nameEn": "Stagger and Sway",
+    "description": "通用專長（先決條件：4級及以上，敏捷和感知均為13或更高）你獲得以下增益。\n屬性值提升。你的敏捷或感知值提升1，最高達到20。\n延後傷害。當你受到傷害時，將所受傷害減少等於你敏捷調整值的數值（最少為1）。然後向你的延遲反應骰池加入一個d6。在你的回合結束時，從延遲反應骰池中移除所有骰子並擲出。你受到等於擲骰總和的力場傷害。\n化解。你可以以附贈動作，從延遲反應骰池中移除數量等於你感知調整值的骰子。",
+    "source": "專長",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "阿拉希傳承",
+    "nameEn": "Arathi Heritage",
+    "description": "起源專長（先決條件：《魔獸世界》戰役，人類物種）作為阿拉索人類和奎爾薩拉斯高等精靈的後裔，你獲得以下增益。\n妖精血統。你為避免陷入或結束魅惑狀態而進行的豁免檢定具有優勢。\n昏迷韌性。當你為避免陷入或結束昏迷狀態而進行的豁免檢定失敗時，你可以改為成功。使用此特性後，須完成1d4次長休才能再次如此做。",
+    "source": "專長",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "海洋之子",
+    "nameEn": "Child of the Sea",
+    "description": "起源專長（先決條件：《魔獸世界》戰役，人類物種）作為庫爾提拉斯人，你獲得以下增益。\n持久屏息。你可以屏息的分鐘數等於2加上你的體質調整值（最少1分鐘）。\n生於海洋。你具有等於你速度的游泳速度。",
+    "source": "專長",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "求生意志",
+    "nameEn": "Will to Survive",
+    "description": "起源專長（先決條件：《魔獸世界》戰役，人類物種）當你處於失能狀態但未陷入昏迷狀態時，你可以憑藉暴風城或激流堡引以為傲的傳承，在你的回合內無視失能狀態。如果這樣做，你獲得1級力竭。",
+    "source": "專長",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "銘文專家",
+    "nameEn": "",
+    "description": "通用專長（先決條件：等級4+，熟練使用書法工具、製圖工具或畫家工具）你對銘文的精通使你能夠用書寫魔法複製某些法術的效果。你獲得以下增益。\n屬性值提升。將你的智力、感知或魅力屬性值提高1，上限為20。\n銘文魔法。你習得幻術文字法術，並始終準備著它。你可以不消耗法術位施放它一次，完成長休時恢復以這種方式施放它的能力。你也可以用任何合適環階的法術位施放該法術。你可以用價值合適的草藥學資源替代該法術指定的材料成分。該法術的施法屬性，是由本專長提升的那項屬性。當你的銘文熟練達到更高等級時，你會習得更高環階的法術，並能以同樣的方式施放它們，如表所示。\n熟練工（+3）：守衛刻紋\n工匠（+5）：徽記",
+    "source": "專長",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半龍人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你具有60尺範圍的黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半龍人-滑翔之翼",
+    "nameEn": "Gliding Wings",
+    "description": "當你處於自然形態且未陷入失能狀態時，若你墜落，計算墜落傷害時可從墜落距離中減去至多100尺；你每下降1尺，還可以水平移動至多2尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半龍人-天生武器",
+    "nameEn": "Natural Weaponry",
+    "description": "處於自然形態時，你的翅膀和尾巴是強力武器。你可以以附贈動作，用翅膀或尾巴進行一次徒手打擊，以推撞一個生物。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半龍人-人形態",
+    "nameEn": "Visage",
+    "description": "你可以以魔法動作，變成類人外形的人形態，或變回自然形態。你在選擇該物種時決定人形態的特定外貌，包括體色、身高、體重、頭髮長度和性別。使用此特性變形不會改變你的衣物、裝備或遊戲數據。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半龍人-龍翼飛行",
+    "nameEn": "Draconic Flight",
+    "description": "當你的角色達到5級時，你可以使用自然形態的翅膀飛行短距離。你可以以附贈動作，躍入空中並獲得等於你速度的飛行速度，持續10分鐘。使用此特性後，須完成一次長休才能再次使用。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "德萊尼-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你具有60尺範圍的黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "德萊尼-英勇風采",
+    "nameEn": "Heroic Presence",
+    "description": "當你施展埃雷達爾血統賦予的法術時，若你沒有英雄激勵，便獲得英雄激勵。你可以通過此方式獲得英雄激勵一次，並在完成一次短休或長休後恢復這樣做的能力。",
+    "source": "種族",
+    "recoveryType": "短休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "德萊尼-埃雷達爾血統",
+    "nameEn": "Eredar Lineage",
+    "description": "你的血統與你祖先擁抱聖光或燃燒軍團的力量有關。從下列血統選擇一種，獲得該血統的1級增益；角色達到3級和5級時，學會一個更高環階的法術（如下），且始終準備該法術。你可以不消耗法術位施展它一次，完成一次長休後恢復；也可以使用相應環階的法術位施展。施法屬性為智力、感知或魅力（選擇血統時決定）。\n德萊尼：1級黯蝕傷害抗性、維生術戲法；3級治療之語；5級治療禱言\n克庫：1級毒素傷害抗性、毒氣噴濺戲法；3級致病射線；5級定身術\n光鑄：1級光耀傷害抗性、聖火術戲法；3級光導箭；5級援助術\n曼那瑞：1級火焰傷害抗性、火焰箭戲法；3級地獄斥責；5級黑暗術",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "土靈-艾澤萊晶岩激盪",
+    "nameEn": "Azerite Surge",
+    "description": "當你在自己的回合執行攻擊動作時，可以將其中一次攻擊替換為在15尺錐狀區域內釋放一陣艾澤萊晶岩能量。該錐狀區域內由你選擇的每個生物恢復1d10生命值。區域內其餘每個生物進行一次敏捷豁免檢定（DC為8加上你的體質調整值和熟練加值），豁免失敗時受到1d10光耀傷害，成功時傷害減半。當你的角色達到5級（2d10）、11級（3d10）和17級（4d10）時，傷害和治療量都增加1d10。你使用此能力的次數等於你的熟練加值。完成一次長休後，你恢復所有已消耗的使用次數。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "土靈-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你具有120尺範圍的黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "土靈-土靈堅韌",
+    "nameEn": "Earthen Resilience",
+    "description": "你具有毒素傷害抗性。你為避免陷入或結束中毒狀態而進行的豁免檢定也具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "土靈-吞食礦物",
+    "nameEn": "Ingest Minerals",
+    "description": "你不會因營養不良而獲得力竭等級。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "土靈-安靜沉思",
+    "nameEn": "Quiet Contemplation",
+    "description": "完成短休並消耗生命值骰時，你每消耗一個生命值骰，就額外恢復1點生命值。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈-血精靈血系",
+    "nameEn": "Elven Lineage (Blood Elf)",
+    "description": "1級：你知曉魔法伎倆戲法。每當你完成一次長休，可以將該戲法替換為法師法術列表中的另一個戲法。\n3級：偵測魔法\n5級：復甦秘法\n3級和5級的法術始終準備；可不消耗法術位各施展一次（長休後恢復），也可使用法術位施展。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈-夜精靈血系",
+    "nameEn": "Elven Lineage (Night Elf)",
+    "description": "1級：你具有隱匿技能的熟練；處於微光光照或黑暗中時，你可以以附贈動作執行隱藏動作。\n3級：長行術\n5級：行動無蹤\n3級和5級的法術始終準備；可不消耗法術位各施展一次（長休後恢復），也可使用法術位施展。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "精靈-夜裔精靈血系",
+    "nameEn": "Elven Lineage (Nightborne)",
+    "description": "1級：你的黑暗視覺範圍增加至120尺。你還知曉秘法脈衝戲法。\n3級：妖火\n5級：黑暗術\n3級和5級的法術始終準備；可不消耗法術位各施展一次（長休後恢復），也可使用法術位施展。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈-虛無精靈血系",
+    "nameEn": "Elven Lineage (Void Elf)",
+    "description": "1級：你的黑暗視覺範圍增加至120尺。你還知曉心靈之楔戲法。\n3級：混亂之擁\n5級：迷蹤步\n3級和5級的法術始終準備；可不消耗法術位各施展一次（長休後恢復），也可使用法術位施展。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "被遺忘者-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你具有60尺範圍的黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "被遺忘者-死亡耐力",
+    "nameEn": "Deathly Endurance",
+    "description": "你具有黯蝕傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "被遺忘者-恆久之軀",
+    "nameEn": "Everlasting",
+    "description": "你不會因脫水、營養不良或窒息而獲得力竭等級。你不需要睡眠，魔法也不能使你入睡。如果你用4小時保持不活動且靜止的狀態，就可以完成一次長休；在此期間你保持意識。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "被遺忘者-墓穴之觸",
+    "nameEn": "Touch of the Grave",
+    "description": "當你對一個生物造成傷害時，可以擲出數量等於你熟練加值的d4。你對該生物額外造成等於擲骰總和的黯蝕傷害，並恢復等於所造成額外傷害的生命值。使用此增益後，須完成一次長休才能再次使用。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "被遺忘者-被遺忘者的意志",
+    "nameEn": "Will of the Forsaken",
+    "description": "你為避免陷入或結束魅惑或恐慌狀態而進行的豁免檢定具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "機械地精-造就成功",
+    "nameEn": "Built for Success",
+    "description": "你可以為自己進行的一次D20檢定加上1d4，並可在擲骰後、該擲骰的效果結算前如此做。你使用此特性的次數等於你的熟練加值，完成一次長休後恢復所有已消耗的使用次數。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "機械地精-緊急應變",
+    "nameEn": "Emergency Fail-Safe",
+    "description": "當你陷入浴血狀態時，可以以反應消耗並擲出一個生命值骰，恢復等於擲骰結果加上你體質調整值的生命值（最少1點生命值）。使用此特性後，須完成一次短休或長休才能再次使用。",
+    "source": "種族",
+    "recoveryType": "短休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "機械地精-機械本性",
+    "nameEn": "Mechanical Nature",
+    "description": "你具有毒素傷害抗性。你為避免陷入或結束麻痺或中毒狀態而進行的豁免檢定具有優勢。你不會因脫水、營養不良或窒息而獲得力竭等級。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "機械地精-哨兵之憩",
+    "nameEn": "Sentry's Rest",
+    "description": "你不需要睡眠。如果你用6小時保持不活動且靜止的狀態，就可以完成一次長休；在此期間你保持意識。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "機械地精-特化設計",
+    "nameEn": "Specialized Design",
+    "description": "你獲得自選兩種工具的熟練項。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "哥布林-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你具有60尺範圍的黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "哥布林-妖精血統",
+    "nameEn": "Fey Ancestry",
+    "description": "你為避免陷入或結束魅惑狀態而進行的豁免檢定具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "哥布林-以小博大",
+    "nameEn": "Fury of the Small",
+    "description": "當你以攻擊或法術傷害一個體型比你大的生物時，你可以使該攻擊或法術對該生物造成額外傷害。額外傷害等於你的熟練加值，傷害類型與造成的其他傷害相同。你使用此特性的次數等於你的熟練加值，完成一次長休後恢復所有已消耗的使用次數，並且每回合使用此特性不超過一次。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "哥布林-迅捷逃生",
+    "nameEn": "Nimble Escape",
+    "description": "在你的每個回合，你可以以附贈動作執行撤離或隱藏動作。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "哈拉尼爾-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你具有120尺範圍的黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "哈拉尼爾-世界之樹的饋贈",
+    "nameEn": "Gift of the World Trees",
+    "description": "由於你與世界之樹之間的超自然聯繫，你獲得自然和求生技能的熟練項。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "自然": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "哈拉尼爾-哈拉尼爾魔法",
+    "nameEn": "Haranir Magic",
+    "description": "你知曉德魯伊伎倆和荊棘之鞭戲法。當你的角色達到3級時，你學會糾纏術。你始終準備該法術。你可以不消耗法術位施展它一次，完成一次長休後恢復以此方式施展它的能力。你也可以使用自己擁有的相應環階法術位施展該法術。當你的角色達到5級時，你還始終準備著荊棘叢生，並能以同樣方式施展它。智力、感知或魅力是你以此特性施展法術的施法屬性（選擇該物種時決定所用屬性）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "熊貓人-一流彈性",
+    "nameEn": "Bouncy",
+    "description": "你對墜落造成的鈍擊傷害具有抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "熊貓人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你具有60尺範圍的黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "熊貓人-內在平靜",
+    "nameEn": "Inner Peace",
+    "description": "短休後，你消耗生命值骰恢復生命值時，每消耗一個生命值骰，就額外恢復1點生命值。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "熊貓人-震動掌",
+    "nameEn": "Quaking Palm",
+    "description": "在你的回合內以近戰攻擊命中一個生物後，直到你的回合結束，你的移動都不會引發該生物的藉機攻擊。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "牛頭人-角擊",
+    "nameEn": "Horns",
+    "description": "你的角是強力的天生武器。當你的徒手打擊命中並造成傷害時，你可以造成等於1d6加上你的力量調整值的穿刺傷害，代替徒手打擊的普通傷害。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "牛頭人-猛抵衝撞",
+    "nameEn": "Goring Rush",
+    "description": "在你的回合執行疾走動作並移動至少20尺後，你可以立即以附贈動作進行一次徒手打擊。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "牛頭人-角錘",
+    "nameEn": "Hammering Horns",
+    "description": "在你的回合，作為攻擊動作的一部分以近戰攻擊命中一個生物後，只要目標在你5尺內，你就可以立即以附贈動作，用徒手打擊推撞該目標。以此方式推撞目標時，你可以將其推離至多10尺，而非5尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "牛頭人-牛頭人血統",
+    "nameEn": "Tauren Lineage",
+    "description": "你的血統賦予你超自然特質。如果你的血統賦予你一種允許進行豁免檢定的能力，其DC等於8加上你的力量、體質或感知調整值（選擇血統時決定）與熟練加值。選擇以下一項：\n莫高雷牛頭人。當你在自己的回合執行攻擊動作時，可以將其中一次攻擊替換為一次戰爭踐踏，用魔力踏擊地面。如果你處於倒地狀態，或正在飛行、攀爬或游泳，則不能使用此特性。使用戰爭踐踏時，以你為原點的5尺光環內由你選擇的每個生物進行一次體質豁免檢定。豁免失敗的生物陷入震懾狀態，直到你當前回合結束。\n高嶺牛頭人。你可以執行一個動作，移動至多等於你速度的距離，此次移動不會引發藉機攻擊，且可以穿過其他生物的空間。此次移動中，你進入其空間的每個中型或更小生物都須進行一次力量豁免檢定。豁免失敗時，該生物受到等於你的熟練加值加力量調整值的傷害，並陷入倒地狀態。每個生物每回合只能受到一次此傷害。\n坦卡。你蓬鬆的皮毛使你的護甲等級獲得+1加值，並使你具有寒冷傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "食人妖-浴血狂亂",
+    "nameEn": "Bloodied Frenzy",
+    "description": "處於浴血狀態時，你的攻擊檢定具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "食人妖-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你具有60尺範圍的黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "食人妖-食人妖療癒",
+    "nameEn": "Troll Healing",
+    "description": "短休後，當你消耗生命值骰恢復生命值時，你恢復的生命值等於所消耗的生命值骰能擲出的最大總點數，再加上你的體質調整值。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "食人妖-食人妖血統",
+    "nameEn": "Troll Lineage",
+    "description": "你的血統賦予你超自然特質。選擇以下一項：\n阿曼尼食人妖。每當你消耗英雄激勵時，恢復1個已消耗的生命值骰。\n暗矛食人妖。執行疾走動作時，直到你的回合結束，由冰、碎石、積雪或灌木叢構成的困難地形不會使你額外消耗移動力。\n贊達拉食人妖。如果你進行D20檢定時在d20上擲出1，你在當前回合結束時獲得英雄激勵。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "狐狸人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你具有60尺範圍的黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "狐狸人-火焰抗性",
+    "nameEn": "Fire Resistance",
+    "description": "你具有火焰傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "狐狸人-專嗅麻煩",
+    "nameEn": "Nose for Trouble",
+    "description": "擲先攻後，你第一次受到傷害時，將所受傷害減少等於你等級的數值（傷害最低為0）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "狐狸人-狐狸人靈巧",
+    "nameEn": "Vulpera Nimbleness",
+    "description": "你可以穿過任何體型比你大的生物的空間，但不能停留在同一空間內。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "狼人-暗月疾奔",
+    "nameEn": "Darkflight",
+    "description": "你可以以附贈動作變形，呈現更具獸性的外貌。此變形持續1分鐘，或直到你以附贈動作恢復正常外貌。進入野獸形態時，你獲得等於你的熟練加值2倍的臨時生命值。你進入此形態的次數等於你的熟練加值，完成一次長休後恢復所有已消耗的使用次數。在野獸形態下，你獲得以下增益：\n速度提升。你的速度增加10尺。\n應激移動。當一個生物在你5尺內結束它的回合時，你可以以反應移動至多10尺。此應激移動不會引發藉機攻擊。\n黯蝕抗性。你具有黯蝕傷害抗性。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "狼人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你具有60尺範圍的黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "狼人-本能變形",
+    "nameEn": "Instinctual Shift",
+    "description": "當你擲先攻且你的暗月疾奔物種特性還有一次或更多使用次數時，你可以立即使用該特性變形（無需動作）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
   }
 ]
