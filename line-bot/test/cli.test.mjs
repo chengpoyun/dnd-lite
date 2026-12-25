@@ -1,6 +1,15 @@
 // 命令列參數與通知文字的決定
 import { describe, it, expect } from 'vitest';
-import { parseArgs, mediaTypeFromPath, notifyTextFor } from '../src/cli.mjs';
+import { parseArgs, mediaTypeFromPath, notifyTextFor, linkFromArgs } from '../src/cli.mjs';
+
+describe('linkFromArgs', () => {
+  it('有 --commit-url 就用 commit，其次 --pr-url，都沒有回傳 null', () => {
+    expect(linkFromArgs({ 'commit-url': 'https://c', 'pr-url': 'https://p' })).toEqual({ type: 'commit', url: 'https://c' });
+    expect(linkFromArgs({ 'commit-url': '', 'pr-url': 'https://p' })).toEqual({ type: 'pr', url: 'https://p' });
+    expect(linkFromArgs({ 'commit-url': '', 'pr-url': '' })).toBeNull();
+    expect(linkFromArgs({})).toBeNull();
+  });
+});
 
 describe('parseArgs', () => {
   it('讀 --key value 與旗標', () => {
@@ -27,12 +36,15 @@ describe('notifyTextFor', () => {
   it('不是素材表 → 不發訊息（群組其他照片不會被打擾）', () => {
     expect(notifyTextFor({ status: 'skipped', reason: '生活照' }, null)).toBeNull();
   });
-  it('有變更 → 附 PR 連結', () => {
-    expect(notifyTextFor({ status: 'changed', result }, 'https://pr')).toContain('https://pr');
+  it('有變更且已寫進主分支 → 附 commit 連結', () => {
+    expect(notifyTextFor({ status: 'changed', result }, { type: 'commit', url: 'https://c' })).toContain('https://c');
   });
-  it('有變更但沒有 PR 連結（例如專案測試沒過）→ 說明沒開成 PR，不假裝成功', () => {
+  it('有變更但改開 PR → 附 PR 連結', () => {
+    expect(notifyTextFor({ status: 'changed', result }, { type: 'pr', url: 'https://pr' })).toContain('https://pr');
+  });
+  it('有變更但沒寫進去也沒開 PR（例如專案測試沒過）→ 說明沒有更新，不假裝成功', () => {
     const text = notifyTextFor({ status: 'changed', result }, null);
-    expect(text).toMatch(/沒能開 PR/);
+    expect(text).toMatch(/沒有更新/);
     expect(text).toContain('新怪物');
   });
   it('已收錄 → 說明沒有要更新', () => {

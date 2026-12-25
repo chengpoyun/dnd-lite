@@ -35,20 +35,31 @@ export function extFromMediaType(mediaType) {
 }
 
 /**
+ * 從 notify 的參數決定要附的連結：寫進主分支的 commit 優先，其次是改開的 PR
+ * @returns {{ type: 'commit' | 'pr', url: string } | null}
+ */
+export function linkFromArgs(args) {
+  const pick = (v) => (typeof v === 'string' && v ? v : '');
+  if (pick(args['commit-url'])) return { type: 'commit', url: args['commit-url'] };
+  if (pick(args['pr-url'])) return { type: 'pr', url: args['pr-url'] };
+  return null;
+}
+
+/**
  * 依處理結果決定要回到群組的文字；回傳 null = 不發訊息
  * @param {{ status: string, result?: object }} outcome bin/import-image.mjs 寫出的 result.json
- * @param {string|null} prUrl
+ * @param {{ type: 'commit' | 'pr', url: string } | null} link
  */
-export function notifyTextFor(outcome, prUrl) {
+export function notifyTextFor(outcome, link) {
   switch (outcome.status) {
     case 'skipped':
       return null; // 不是素材表的照片，安靜略過
     case 'changed':
-      if (!prUrl) {
+      if (!link) {
         const name = outcome.result?.monster?.name || '素材表';
-        return `辨識出「${name}」的新資料，但沒能開 PR（可能是專案測試沒過），已記錄在 GitHub Actions。`;
+        return `辨識出「${name}」的新資料，但專案沒有更新（可能是專案測試沒過），已記錄在 GitHub Actions。`;
       }
-      return renderLineMessage(outcome.result, prUrl);
+      return renderLineMessage(outcome.result, link);
     case 'unchanged':
       return renderLineMessage(outcome.result, null);
     case 'empty':

@@ -30,7 +30,7 @@ const cell = (v) => String(v ?? '').replace(/\|/g, '\\|').replace(/\r?\n/g, ' ')
 export function renderPrBody(r, meta = {}) {
   const lines = [];
   const m = r.monster ?? {};
-  lines.push('LINE 群組貼的魔物素材表圖片，由機器人用 Claude 辨識後產生。**請對照原圖確認後再合併。**', '');
+  lines.push('LINE 群組貼的魔物素材表圖片，由機器人用 Claude 辨識後自動寫入。只新增素材或補空白欄位；有錯請直接修改 `data/mh-materials.json`。', '');
   lines.push(`- 怪物：${m.name || '（未辨識）'}${m.nameEn ? ` (${m.nameEn})` : ''}${m.cr ? `，CR ${m.cr}` : ''}`);
   if (meta.runUrl) lines.push(`- 原圖：到 [這次的 Actions 執行紀錄](${meta.runUrl}) 下載 artifact「line-image」`);
   if (meta.messageId) lines.push(`- LINE 訊息 ID：${meta.messageId}`);
@@ -70,22 +70,27 @@ export function renderPrBody(r, meta = {}) {
 /**
  * 回到 LINE 群組的文字
  * @param {object} r mergeMaterials 的結果（含 monster）
- * @param {string|null} prUrl
+ * @param {{ type: 'commit' | 'pr', url: string } | null} link 寫進主分支的 commit，或主分支推不上去時改開的 PR
  */
-export function renderLineMessage(r, prUrl) {
+export function renderLineMessage(r, link) {
   const name = monsterName(r);
+  const conflictLine = r.conflicts.length ? `\n有 ${r.conflicts.length} 處和目錄寫法不同，沒有自動修改。` : '';
   if (!r.changed) {
-    let text = `辨識了「${name}」的素材表，內容已經都在目錄裡，沒有要更新的。`;
-    if (r.conflicts.length) text += `\n有 ${r.conflicts.length} 處和目錄寫法不同，沒有自動修改。`;
-    return text.slice(0, LINE_LIMIT);
+    return `辨識了「${name}」的素材表，內容已經都在目錄裡，沒有要更新的。${conflictLine}`.slice(0, LINE_LIMIT);
   }
-  const parts = [`辨識了「${name}」的素材表：新增 ${r.added.length}、補欄位 ${r.filled.length}`];
-  if (r.conflicts.length) parts[0] += `、與目錄不同 ${r.conflicts.length}（未自動改）`;
-  parts[0] += '。';
-  if (prUrl) parts.push(`請對照原圖確認後合併：\n${prUrl}`);
-  const tail = parts.join('\n');
+
+  let head = link?.type === 'pr'
+    ? `辨識了「${name}」的素材表：新增 ${r.added.length}、補欄位 ${r.filled.length}`
+    : `辨識了「${name}」的素材表，已更新到專案：新增 ${r.added.length}、補欄位 ${r.filled.length}`;
+  if (r.conflicts.length) head += `、與目錄不同 ${r.conflicts.length}（未自動改）`;
+  head += '。';
+
+  let tail = '';
+  if (link?.type === 'pr') tail = `\n主分支沒辦法直接更新，開了 PR，合併後才會生效：\n${link.url}`;
+  else if (link?.url) tail = `\n${link.url}`;
+
   const added = r.added.length ? `\n新增：${r.added.map((e) => e.name).join('、')}` : '';
-  const room = LINE_LIMIT - tail.length - 1;
+  const room = LINE_LIMIT - head.length - tail.length;
   const addedText = added.length > room ? `${added.slice(0, Math.max(0, room - 1))}…` : added;
-  return `${parts[0]}${addedText}${prUrl ? `\n${parts[1]}` : ''}`.slice(0, LINE_LIMIT);
+  return `${head}${addedText}${tail}`.slice(0, LINE_LIMIT);
 }

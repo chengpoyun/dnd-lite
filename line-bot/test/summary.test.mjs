@@ -30,17 +30,25 @@ describe('renderPrBody', () => {
     expect(body).toContain('棘茶龍厚鱗');
     expect(body).toContain('效果被裁掉');
     expect(body).toContain('https://github.com/o/r/actions/runs/1');
-    expect(body).toMatch(/請對照原圖/);
+    expect(body).toMatch(/自動寫入/);
   });
 });
 
 describe('renderLineMessage', () => {
-  it('有變更時附上 PR 連結', () => {
-    const text = renderLineMessage(result, 'https://github.com/o/r/pull/5');
+  it('直接寫進主分支時：說已更新，附 commit 連結，並提醒有幾處沒自動改', () => {
+    const text = renderLineMessage(result, { type: 'commit', url: 'https://github.com/o/r/commit/abc' });
     expect(text).toContain('新怪物');
+    expect(text).toContain('已更新');
     expect(text).toContain('新增 1');
     expect(text).toContain('補欄位 1');
     expect(text).toContain('與目錄不同 1');
+    expect(text).toContain('https://github.com/o/r/commit/abc');
+    expect(text).not.toMatch(/合併/);
+  });
+
+  it('主分支推不上去、改開 PR 時：說明需要合併並附 PR 連結', () => {
+    const text = renderLineMessage(result, { type: 'pr', url: 'https://github.com/o/r/pull/5' });
+    expect(text).toMatch(/合併/);
     expect(text).toContain('https://github.com/o/r/pull/5');
   });
 
@@ -52,6 +60,6 @@ describe('renderLineMessage', () => {
 
   it('LINE 單則訊息上限 5000 字，超過時截斷', () => {
     const many = { ...result, added: Array.from({ length: 2000 }, (_, i) => ({ name: `素材${i}` })) };
-    expect(renderLineMessage(many, 'https://x').length).toBeLessThanOrEqual(5000);
+    expect(renderLineMessage(many, { type: 'commit', url: 'https://x' }).length).toBeLessThanOrEqual(5000);
   });
 });

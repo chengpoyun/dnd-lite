@@ -1,6 +1,6 @@
 # LINE 素材表機器人
 
-把 LINE 官方帳號拉進跑團群組後，群組裡有人貼「魔物獵人 D&D 魔物素材表」的圖片，機器人會自動辨識，更新 `data/mh-materials.json` 並開一個 PR，再把 PR 連結回覆到群組。**不會直接改主分支**，合併前請對照原圖確認。
+把 LINE 官方帳號拉進跑團群組後，群組裡有人貼「魔物獵人 D&D 魔物素材表」的圖片，機器人會自動辨識，更新 `data/mh-materials.json`。專案測試通過就直接寫進 `main` 並重新部署網站，再把結果回覆到群組，不需要人審。機器人只新增素材或補空白欄位，不會改掉已有的資料；辨識錯了直接改 JSON 即可。
 
 ## 運作方式
 
@@ -17,10 +17,11 @@ GitHub Actions（.github/workflows/line-mh-material-import.yml）
    2. Claude 判斷是不是素材表（不是就安靜略過）
    3. Claude 抽出怪物與素材（結構化輸出）
    4. 合併進目錄：只新增、只補空白欄位；跟目錄不同的地方不覆寫，列在 PR 給人看
-   5. 跑專案測試 → 開 PR → 回覆群組
+   5. 跑專案測試 → 通過就 commit 到 main → 觸發 deploy.yml 重新部署 → 回覆群組
+      （main 推不上去時，例如有分支保護，改開 PR）
 ```
 
-為什麼分成 Worker + Actions：LINE 要求 webhook 很快回應，而 Claude 看圖要十幾秒以上。Worker 只負責收件轉交，辨識交給 Actions，沒有時間限制，還能在開 PR 前跑 `npm test`。
+為什麼分成 Worker + Actions：LINE 要求 webhook 很快回應，而 Claude 看圖要十幾秒以上。Worker 只負責收件轉交，辨識交給 Actions，沒有時間限制，還能在寫進 main 前跑 `npm test`。
 
 ### 合併規則
 
@@ -28,8 +29,8 @@ GitHub Actions（.github/workflows/line-mh-material-import.yml）
 |---|---|
 | 目錄沒有的素材 | 加在檔案最後面 |
 | 目錄已有、某欄位是空的 | 補上（英文名、CR、來源、說明、可鑲武器/防具、鑲嵌效果文字） |
-| 目錄已有、值跟圖上不同 | **不改**，列在 PR「與目錄不同」表格 |
-| 中文名不同但英文名相同 | 視為同一筆，列在 PR「別名」 |
+| 目錄已有、值跟圖上不同 | **不改**，列在 commit 說明的「與目錄不同」表格，群組訊息也會提到幾處 |
+| 中文名不同但英文名相同 | 視為同一筆，列在 commit 說明的「別名」 |
 | 數值加成（`statBonuses`） | 機器人不產生，需要的話合併前手動補 |
 
 命名照目錄慣例：「怪物名的素材名」，撞名或看不出怪物時用「怪物名-素材名」；採集素材的來源是「採集」、CR 留空。
@@ -44,7 +45,7 @@ GitHub Actions（.github/workflows/line-mh-material-import.yml）
 
 ### 1. GitHub repo（需要 repo 擁有者或有寫入權限的人）
 
-1. **Settings → Actions → General → Workflow permissions**：勾選「Allow GitHub Actions to create and approve pull requests」。
+1. **Settings → Actions → General → Workflow permissions**：勾選「Allow GitHub Actions to create and approve pull requests」（main 推不上去時的備用 PR 會用到）。workflow 自己會要求寫入權限，不用改預設的 token 權限。如果 `main` 有分支保護不允許 Actions 推送，機器人會改開 PR，要手動合併。
 2. **Settings → Secrets and variables → Actions → Secrets**，新增：
    - `ANTHROPIC_API_KEY`：到 [Claude Console](https://platform.claude.com/) 的 API keys 建立。
    - `LINE_CHANNEL_ACCESS_TOKEN`：見下方第 2 步。
@@ -80,13 +81,13 @@ npx wrangler@4 deploy                         # 會印出 https://dnd-lite-line-
 
 1. LINE Developers Console → Messaging API → **Webhook URL** 填上一步印出的網址，按 **Verify**（應顯示 Success），再打開 **Use webhook**。
 2. 用手機加官方帳號好友，邀請它進跑團群組。
-3. 在群組貼一張素材表截圖，1～3 分鐘內機器人會回覆 PR 連結。
+3. 在群組貼一張素材表截圖，1～3 分鐘內機器人會回覆更新結果與 commit 連結；網站再過幾分鐘部署完成。
 
 只想讓特定群組生效：在 `wrangler.toml` 的 `ALLOWED_GROUP_IDS` 填群組 ID（逗號分隔）後重新 `deploy`。群組 ID 可在 GitHub Actions 的執行紀錄（環境變數 `GROUP_ID`）看到。
 
 ## 隱私
 
-repo 是公開的，Actions 執行紀錄、PR 和上傳的原圖（artifact）任何人都看得到。機器人只上傳確定是素材表的圖片；不是素材表的照片不會留存，也不會在紀錄裡描述照片內容。群組 ID 會出現在紀錄裡，但沒有 channel access token 無法拿它發訊息。
+repo 是公開的，Actions 執行紀錄、commit 和上傳的原圖（artifact）任何人都看得到。機器人只上傳確定是素材表的圖片；不是素材表的照片不會留存，也不會在紀錄裡描述照片內容。群組 ID 會出現在紀錄裡，但沒有 channel access token 無法拿它發訊息。
 
 ## 開發
 

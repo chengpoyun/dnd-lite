@@ -14,7 +14,7 @@
 //
 // 輸出（--out-dir）：
 //   result.json   { status, reason?, result? }，status = skipped | empty | unchanged | changed | error
-//   pr-title.txt / pr-body.md   status = changed 時才有
+//   pr-title.txt / pr-body.md   status = changed 時才有（commit 訊息與備用 PR 共用）
 //   image.<ext>   原圖，workflow 會上傳成 artifact 方便對照
 //   並在 $GITHUB_OUTPUT 寫入 status=<status>
 

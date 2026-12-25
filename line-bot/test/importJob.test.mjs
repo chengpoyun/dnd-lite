@@ -28,7 +28,8 @@ describe('runImport', () => {
     expect(out.catalogText.endsWith('\n')).toBe(true);
     expect(out.prTitle).toContain('新怪物');
     expect(out.prBody).toContain('新怪物的甲殼');
-    expect(out.lineText({ prUrl: 'https://pr' })).toContain('https://pr');
+    expect(out.commitTitle).toContain('新怪物');
+    expect(out.lineText({ type: 'commit', url: 'https://c' })).toContain('https://c');
     expect(extract).toHaveBeenCalledWith(image, catalog);
   });
 
@@ -40,7 +41,7 @@ describe('runImport', () => {
     }));
     const out = await runImport({ image, catalog, classify, extract });
     expect(out.status).toBe('unchanged');
-    expect(out.lineText({ prUrl: null })).toContain('已經都在目錄裡');
+    expect(out.lineText(null)).toContain('已經都在目錄裡');
   });
 
   it('是素材表但一筆都讀不出來：status = empty', async () => {
