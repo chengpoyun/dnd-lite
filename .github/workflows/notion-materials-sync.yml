@@ -6,8 +6,9 @@ name: Notion 待上線素材同步
 
 on:
   schedule:
-    # 每天台北時間 00:30（UTC 16:30）；每週日晚上的掃描寫進 Notion 後，當晚就會上線
-    - cron: '30 16 * * *'
+    # 每天台北時間 23:30（UTC 15:30）；週日 22:53 的掃描寫進 Notion 後，同一晚 23:30 就會上線
+    # （GitHub 的排程有時會晚幾分鐘到幾十分鐘才開始）
+    - cron: '30 15 * * *'
   workflow_dispatch:
 
 permissions:
