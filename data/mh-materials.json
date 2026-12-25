@@ -2568,5 +2568,73 @@
     "rarity": "1/8",
     "source": "幼水生獸",
     "armorDecoration": true
+  },
+  {
+    "name": "歷戰海龍的厚皮",
+    "nameEn": "",
+    "rarity": "19",
+    "source": "歷戰海龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "歷戰海龍的鱗",
+    "nameEn": "",
+    "rarity": "19",
+    "source": "歷戰海龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "歷戰海龍的爪",
+    "nameEn": "",
+    "rarity": "19",
+    "source": "歷戰海龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "魔物堅骨",
+    "nameEn": "",
+    "rarity": null,
+    "source": "採集"
+  },
+  {
+    "name": "歷戰海龍的尾巴",
+    "nameEn": "",
+    "rarity": "19",
+    "source": "歷戰海龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "歷戰海龍-龍爪+",
+    "nameEn": "",
+    "rarity": "19",
+    "source": "歷戰海龍",
+    "weaponDecoration": true
+  },
+  {
+    "name": "歷戰海龍的角",
+    "nameEn": "",
+    "rarity": "19",
+    "source": "歷戰海龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "歷戰海龍的高電殼",
+    "nameEn": "",
+    "rarity": "19",
+    "source": "歷戰海龍",
+    "weaponDecoration": true
+  },
+  {
+    "name": "歷戰海龍的逆鱗",
+    "nameEn": "",
+    "rarity": "19",
+    "source": "歷戰海龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
   }
 ]
