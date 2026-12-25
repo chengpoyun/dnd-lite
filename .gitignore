@@ -48,8 +48,3 @@ backups/
 
 # 匯入用原始檔（照片等），不進版控
 data/import/
-
-# LINE 機器人：本機測試輸出、Actions 暫存、wrangler 暫存
-line-bot/out/
-line-import-out/
-line-bot/.wrangler/

@@ -28,9 +28,5 @@
     },
     "allowImportingTsExtensions": true,
     "noEmit": true
-  },
-  "exclude": [
-    "node_modules",
-    "line-bot"
-  ]
+  }
 }
