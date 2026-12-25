@@ -190,7 +190,9 @@
     "name": "天狗獸的毛",
     "nameEn": "Bishaten Fur",
     "rarity": "7",
-    "source": "天狗獸"
+    "source": "天狗獸",
+    "weaponDecoration": true,
+    "armorDecoration": true
   },
   {
     "name": "天狗獸的爪",
@@ -212,7 +214,9 @@
     "name": "天狗獸的角",
     "nameEn": "Bishaten Horn",
     "rarity": "7",
-    "source": "天狗獸"
+    "source": "天狗獸",
+    "weaponDecoration": true,
+    "armorDecoration": true
   },
   {
     "name": "幻蝶",
@@ -2634,6 +2638,237 @@
     "nameEn": "",
     "rarity": "19",
     "source": "歷戰海龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "眩鳥的發光器",
+    "nameEn": "Tzitzi-Ya-Ku Photophore",
+    "rarity": "6",
+    "source": "眩鳥",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "歷戰大名盾蟹-盾蟹重殼",
+    "nameEn": "",
+    "rarity": "18",
+    "source": "歷戰大名盾蟹",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "歷戰大名盾蟹-盾蟹腳",
+    "nameEn": "",
+    "rarity": "18",
+    "source": "歷戰大名盾蟹",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "沼噴龍-斑紋毒皮",
+    "nameEn": "",
+    "rarity": "8",
+    "source": "沼噴龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "隨機果實",
+    "nameEn": "",
+    "rarity": null,
+    "source": "採集"
+  },
+  {
+    "name": "眩鳥的寶玉",
+    "nameEn": "Tzitzi-Ya-Ku Gem",
+    "rarity": "6",
+    "source": "眩鳥",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "強走精華",
+    "nameEn": "Dash Extract",
+    "rarity": null,
+    "source": "採集"
+  },
+  {
+    "name": "沼噴龍的皮",
+    "nameEn": "",
+    "rarity": "8",
+    "source": "沼噴龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "歷戰大名盾蟹-上等盾蟹珍珠",
+    "nameEn": "",
+    "rarity": "18",
+    "source": "歷戰大名盾蟹"
+  },
+  {
+    "name": "歷戰大名盾蟹-扭曲的真紅角",
+    "nameEn": "",
+    "rarity": "18",
+    "source": "歷戰大名盾蟹",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "眩鳥的皮",
+    "nameEn": "Tzitzi-Ya-Ku Hide",
+    "rarity": "6",
+    "source": "眩鳥",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "沼噴龍的寶玉",
+    "nameEn": "",
+    "rarity": "8",
+    "source": "沼噴龍",
+    "weaponDecoration": true,
+    "armorDecoration": true,
+    "decorationEffects": {
+      "weapon": {
+        "note": "小型攻勢。若目標正承受屬性異常、中毒或麻痺狀態，你的武器額外造成 1d6 點毒素傷害。"
+      },
+      "armor": {
+        "note": "廣域化。當你食用或飲用一個非普通或更低稀有度的消耗品（抗性藥水除外）時，你距離 10 呎內的每個生物也會同時獲得其效果。"
+      }
+    }
+  },
+  {
+    "name": "沼噴龍的爪",
+    "nameEn": "",
+    "rarity": "8",
+    "source": "沼噴龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "天狗獸的羽鱗",
+    "nameEn": "",
+    "rarity": "7",
+    "source": "天狗獸",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "極品黑珍珠",
+    "nameEn": "",
+    "rarity": null,
+    "source": "採集"
+  },
+  {
+    "name": "眩鳥的爪",
+    "nameEn": "Tzitzi-Ya-Ku Claw",
+    "rarity": "6",
+    "source": "眩鳥",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "怪物的重骨",
+    "nameEn": "",
+    "rarity": null,
+    "source": "採集"
+  },
+  {
+    "name": "眩鳥的鱗",
+    "nameEn": "Tzitzi-Ya-Ku Scale",
+    "rarity": "6",
+    "source": "眩鳥",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "歷戰大名盾蟹-盾蟹剛爪",
+    "nameEn": "",
+    "rarity": "18",
+    "source": "歷戰大名盾蟹",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "天狗獸-頑強獸骨",
+    "nameEn": "",
+    "rarity": "7",
+    "source": "天狗獸",
+    "weaponDecoration": true
+  },
+  {
+    "name": "沼噴龍的喙",
+    "nameEn": "",
+    "rarity": "8",
+    "source": "沼噴龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "沼噴龍的毒袋",
+    "nameEn": "",
+    "rarity": "8",
+    "source": "沼噴龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "天狗獸的尾甲",
+    "nameEn": "",
+    "rarity": "7",
+    "source": "天狗獸",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "化鮫鰭",
+    "nameEn": "",
+    "rarity": "5",
+    "source": "化鮫",
+    "weaponDecoration": true
+  },
+  {
+    "name": "化鮫尾刃",
+    "nameEn": "",
+    "rarity": "5",
+    "source": "化鮫",
+    "armorDecoration": true
+  },
+  {
+    "name": "化鮫-冷凍袋",
+    "nameEn": "",
+    "rarity": "5",
+    "source": "化鮫",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "化鮫油",
+    "nameEn": "",
+    "rarity": "5",
+    "source": "化鮫"
+  },
+  {
+    "name": "化鮫皮",
+    "nameEn": "",
+    "rarity": "5",
+    "source": "化鮫",
+    "armorDecoration": true
+  },
+  {
+    "name": "化鮫鋸齒",
+    "nameEn": "",
+    "rarity": "5",
+    "source": "化鮫",
+    "weaponDecoration": true
+  },
+  {
+    "name": "化鮫鱗",
+    "nameEn": "",
+    "rarity": "5",
+    "source": "化鮫",
     "weaponDecoration": true,
     "armorDecoration": true
   }
