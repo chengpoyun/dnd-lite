@@ -1,0 +1,134 @@
+# LINE 群組的魔物素材表圖片 → Claude 辨識 → 更新 data/mh-materials.json → 測試通過就直接寫進 main 並重新部署 → 回覆群組
+# （main 推不上去時，例如有分支保護或剛好有人推送，改開 PR）
+#
+# 觸發來源：
+#   - repository_dispatch（line-bot/ 的 Cloudflare Worker 收到群組圖片時送出）
+#   - workflow_dispatch（手動重跑：在 Actions 頁面填 LINE 訊息 ID）
+#
+# 需要的 repository secrets（Settings → Secrets and variables → Actions → Secrets）：
+#   ANTHROPIC_API_KEY          Claude API 金鑰
+#   LINE_CHANNEL_ACCESS_TOKEN  LINE Messaging API 的 channel access token（長期）
+# 選填的 repository variables（同一頁的 Variables 分頁）：
+#   CLAUDE_MODEL               預設 claude-opus-5-6
+#   LINE_NOTIFY_MODE           reply_then_push（預設）｜reply_only｜off
+# 備用的開 PR 需要在 Settings → Actions → General 勾選「Allow GitHub Actions to create and approve pull requests」。
+#
+# 安全：事件內容（訊息 ID、群組 ID、reply token）一律透過 env 傳給腳本，不直接嵌進 shell 指令。
+
+name: LINE 素材表自動匯入
+
+on:
+  repository_dispatch:
+    types: [line-mh-material-image]
+  workflow_dispatch:
+    inputs:
+      message_id:
+        description: 'LINE 圖片訊息 ID（純數字）'
+        required: true
+      group_id:
+        description: '要回覆的群組 ID（選填，留空就不通知）'
+        required: false
+
+permissions:
+  contents: write        # 推送到 main
+  pull-requests: write   # main 推不上去時改開 PR
+  actions: write         # 觸發 deploy.yml（GITHUB_TOKEN 推送不會自動觸發其他 workflow）
+
+# 一次只處理一張，避免兩張圖同時改 mh-materials.json 互相衝突
+concurrency:
+  group: line-mh-material-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MESSAGE_ID: ${{ github.event.client_payload.message_id || inputs.message_id }}
+      GROUP_ID: ${{ github.event.client_payload.group_id || inputs.group_id }}
+      REPLY_TOKEN: ${{ github.event.client_payload.reply_token }}
+      LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+      LINE_NOTIFY_MODE: ${{ vars.LINE_NOTIFY_MODE }}
+    steps:
+      - name: 檢查訊息 ID 格式
+        run: |
+          if ! [[ "$MESSAGE_ID" =~ ^[0-9]+$ ]]; then
+            echo "訊息 ID 格式不對：$MESSAGE_ID"; exit 1
+          fi
+
+      # 一律從最新的 main 開始；同一張圖重送時，內容已在目錄裡，結果會是 unchanged，不會重複寫入
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: |
+            package-lock.json
+            line-bot/package-lock.json
+
+      - name: 安裝機器人套件
+        working-directory: line-bot
+        run: npm ci
+
+      - name: 辨識圖片並更新素材目錄
+        id: import
+        working-directory: line-bot
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+        run: node bin/import-image.mjs --message-id "$MESSAGE_ID" --catalog ../data/mh-materials.json --out-dir ../line-import-out
+
+      # repo 是公開的，artifact 登入 GitHub 的人都能下載：只上傳確定是素材表的圖
+      - name: 上傳原圖（方便對照辨識結果）
+        if: always() && contains(fromJSON('["changed","unchanged","empty"]'), steps.import.outputs.status)
+        uses: actions/upload-artifact@v4
+        with:
+          name: line-image
+          path: line-import-out/image.*
+          retention-days: 30
+
+      - name: 跑專案測試（確認目錄改完 App 還能正常讀）
+        id: tests
+        if: steps.import.outputs.status == 'changed'
+        run: |
+          npm ci
+          npm test
+
+      - name: 寫進 main 並重新部署（推不上去就改開 PR）
+        id: publish
+        if: steps.import.outputs.status == 'changed' && steps.tests.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/mh-materials.json
+          { cat line-import-out/pr-title.txt; echo; echo; cat line-import-out/pr-body.md; } > line-import-out/commit-message.txt
+          git commit -F line-import-out/commit-message.txt
+          if git push origin HEAD:main; then
+            echo "commit_url=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+            # 用 GITHUB_TOKEN 推送不會觸發 deploy.yml，要手動觸發一次網站才會更新
+            gh workflow run deploy.yml --ref main || echo "::warning::觸發部署失敗，請到 Actions 手動執行 Deploy to GitHub Pages"
+          else
+            echo "::warning::main 推不上去（可能有分支保護，或期間有人推送），改開 PR"
+            BRANCH="line-import/$MESSAGE_ID"
+            git checkout -b "$BRANCH"
+            git push origin "$BRANCH"
+            url=$(gh pr create --base main --head "$BRANCH" --title "$(cat line-import-out/pr-title.txt)" --body-file line-import-out/pr-body.md)
+            echo "pr_url=$url" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 回覆 LINE 群組
+        if: always() && env.GROUP_ID != ''
+        working-directory: line-bot
+        env:
+          COMMIT_URL: ${{ steps.publish.outputs.commit_url }}
+          PR_URL: ${{ steps.publish.outputs.pr_url }}
+        run: |
+          if [ ! -d node_modules ]; then npm ci; fi
+          node bin/notify.mjs --result ../line-import-out/result.json --commit-url "$COMMIT_URL" --pr-url "$PR_URL" --reply-token "$REPLY_TOKEN" --group-id "$GROUP_ID"
