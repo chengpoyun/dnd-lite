@@ -48,3 +48,6 @@ backups/
 
 # 匯入用原始檔（照片等），不進版控
 data/import/
+
+# Notion 待上線素材同步的暫存結果（GitHub Actions 用）
+.notion-sync/
