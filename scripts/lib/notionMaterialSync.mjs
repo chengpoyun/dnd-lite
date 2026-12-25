@@ -4,6 +4,7 @@
 //   1. createNotionClient().queryPending()：抓「狀態＝待上線」的列
 //   2. planSync()：一列一列依合併規則（mhCatalogMerge.mjs）併進目錄，算出每列的新狀態與上線結果
 //   3. 測試通過、推上 main 之後，才用 updatePage() 把那些列改成「已上線」或「需確認」
+//   4. runPrune()：「已上線」超過 30 天沒動的列移到 Notion 垃圾桶（30 天內可還原）
 //
 // 這段完全不用 AI：Notion 裡的內容由每週掃描（Claude 看圖辨識）寫進去，這裡只做機械式的合併。
 
@@ -114,7 +115,7 @@ export function planSync(catalog, pages) {
 }
 
 /**
- * 最小的 Notion API 用戶端（只做這個同步需要的三件事）
+ * 最小的 Notion API 用戶端（只做這個同步需要的事：查列、改列、把列移到垃圾桶）
  * @param {{ token: string, fetch?: typeof fetch }} opts
  */
 export function createNotionClient({ token, fetch: fetchImpl = globalThis.fetch }) {
@@ -135,23 +136,47 @@ export function createNotionClient({ token, fetch: fetchImpl = globalThis.fetch 
     return res.json();
   }
 
+  /** 依條件抓資料庫的所有列（先由資料庫 ID 找 data source，再自動翻頁） */
+  async function queryAll(databaseId, filter) {
+    const db = await call(`/databases/${databaseId}`);
+    const dataSourceId = db.data_sources?.[0]?.id;
+    if (!dataSourceId) throw new Error('找不到資料庫的 data source，請確認資料庫 ID 與 integration 權限');
+
+    const pages = [];
+    let cursor;
+    do {
+      const body = { filter, page_size: 100 };
+      if (cursor) body.start_cursor = cursor;
+      const r = await call(`/data_sources/${dataSourceId}/query`, { method: 'POST', body });
+      pages.push(...(r.results ?? []));
+      cursor = r.has_more ? r.next_cursor : undefined;
+    } while (cursor);
+    return pages;
+  }
+
   return {
     /** 從資料庫 ID 找到它的 data source，抓出所有「狀態＝待上線」的列（自動翻頁） */
     async queryPending(databaseId) {
-      const db = await call(`/databases/${databaseId}`);
-      const dataSourceId = db.data_sources?.[0]?.id;
-      if (!dataSourceId) throw new Error('找不到資料庫的 data source，請確認資料庫 ID 與 integration 權限');
+      return queryAll(databaseId, { property: PROPS.status, select: { equals: STATUS.pending } });
+    },
 
-      const pages = [];
-      let cursor;
-      do {
-        const body = { filter: { property: PROPS.status, select: { equals: STATUS.pending } }, page_size: 100 };
-        if (cursor) body.start_cursor = cursor;
-        const r = await call(`/data_sources/${dataSourceId}/query`, { method: 'POST', body });
-        pages.push(...(r.results ?? []));
-        cursor = r.has_more ? r.next_cursor : undefined;
-      } while (cursor);
-      return pages;
+    /**
+     * 抓出「狀態＝已上線」且最後編輯早於 days 天前的列（給清理用）
+     * 用「最後編輯時間」判斷：列被改成已上線時會更新；之後又被手動改過的，會從那時重新算
+     */
+    async queryStaleDone(databaseId, { days, now = Date.now() }) {
+      const before = new Date(now - days * 24 * 60 * 60 * 1000).toISOString();
+      return queryAll(databaseId, {
+        and: [
+          { property: PROPS.status, select: { equals: STATUS.done } },
+          { timestamp: 'last_edited_time', last_edited_time: { before } },
+        ],
+      });
+    },
+
+    /** 把列移到 Notion 垃圾桶（Notion 會保留 30 天，期間可以從垃圾桶還原） */
+    async trashPage(pageId) {
+      return call(`/pages/${pageId}`, { method: 'PATCH', body: { in_trash: true } });
     },
 
     /** 改一列的狀態並寫上線結果 */
@@ -171,7 +196,7 @@ export function createNotionClient({ token, fetch: fetchImpl = globalThis.fetch 
 
 /**
  * 排程第 1 步：抓待上線的列、合併進目錄（有變更才寫檔），每列的結果存到 outPath 給第 3 步用
- * @param {{ client: ReturnType<typeof createNotionClient>, databaseId: string, catalogPath: string, outPath: string }} opts
+ * @param {{ client: { queryPending: (databaseId: string) => Promise<any[]> }, databaseId: string, catalogPath: string, outPath: string }} opts
  */
 export async function runPlan({ client, databaseId, catalogPath, outPath }) {
   const pages = await client.queryPending(databaseId);
@@ -185,10 +210,21 @@ export async function runPlan({ client, databaseId, catalogPath, outPath }) {
 
 /**
  * 排程第 3 步（測試通過、推上 main 之後）：依結果檔更新 Notion 每一列的狀態與上線結果
- * @param {{ client: ReturnType<typeof createNotionClient>, inPath: string }} opts
+ * @param {{ client: { updatePage: (u: { pageId: string, status: string, note: string }) => Promise<unknown> }, inPath: string }} opts
  */
 export async function runMark({ client, inPath }) {
   const updates = JSON.parse(fs.readFileSync(inPath, 'utf8'));
   for (const u of updates) await client.updatePage(u);
   return updates.length;
+}
+
+/**
+ * 排程第 4 步：把「已上線」超過 days 天沒動的列移到 Notion 垃圾桶，讓資料庫不會一直變長
+ * @param {{ client: { queryStaleDone: (databaseId: string, o: { days: number, now: number }) => Promise<{ id: string }[]>, trashPage: (pageId: string) => Promise<unknown> }, databaseId: string, days: number, now?: number }} opts
+ * @returns {Promise<number>} 移到垃圾桶的列數
+ */
+export async function runPrune({ client, databaseId, days, now = Date.now() }) {
+  const pages = await client.queryStaleDone(databaseId, { days, now });
+  for (const p of pages) await client.trashPage(p.id);
+  return pages.length;
 }

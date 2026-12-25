@@ -1,5 +1,6 @@
 # 每天把 Notion「dnd-lite 待上線素材」資料庫裡「待上線」的素材合併進 data/mh-materials.json，
 # 素材測試通過才推上 main 並重新部署網站，最後把那些列改成「已上線」（有和目錄不同的值就改成「需確認」）。
+# 另外把「已上線」超過 30 天沒動的列移到 Notion 垃圾桶，資料庫不會一直變長。
 # 這段不用 AI、不用 Claude API key；需要的 secrets：NOTION_TOKEN、NOTION_DATABASE_ID。
 name: Notion 待上線素材同步
 
@@ -61,3 +62,7 @@ jobs:
       - name: 更新 Notion 狀態
         if: steps.plan.outputs.rows != '0'
         run: node scripts/sync-notion-materials.mjs mark --in .notion-sync/updates.json
+
+      # 4. 已上線超過 30 天沒動的列移到 Notion 垃圾桶（前面步驟失敗就不跑）
+      - name: 清掉已上線超過 30 天的列
+        run: node scripts/sync-notion-materials.mjs prune --days 30

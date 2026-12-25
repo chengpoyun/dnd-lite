@@ -5,11 +5,13 @@
 //     抓「狀態＝待上線」的列，合併進目錄（只新增或補空白欄位，不覆寫），每列結果存檔
 //   node scripts/sync-notion-materials.mjs mark [--in .notion-sync/updates.json]
 //     （測試通過、推上 main 之後）把那些列改成「已上線」或「需確認」，並寫上線結果
+//   node scripts/sync-notion-materials.mjs prune [--days 30]
+//     把「已上線」超過 N 天沒動的列移到 Notion 垃圾桶（30 天內可從垃圾桶還原）
 //
 // 需要的環境變數：NOTION_TOKEN（Notion integration 金鑰）、NOTION_DATABASE_ID（資料庫 ID）
 
 import fs from 'node:fs';
-import { createNotionClient, runPlan, runMark } from './lib/notionMaterialSync.mjs';
+import { createNotionClient, runPlan, runMark, runPrune } from './lib/notionMaterialSync.mjs';
 
 const [command, ...rest] = process.argv.slice(2);
 const flag = (name, fallback) => {
@@ -40,7 +42,15 @@ if (command === 'plan') {
 } else if (command === 'mark') {
   const n = await runMark({ client, inPath: updatesPath });
   console.log(`已更新 Notion ${n} 列`);
+} else if (command === 'prune') {
+  const days = Number(flag('days', '30'));
+  if (!Number.isFinite(days) || days < 1) {
+    console.error('--days 要是 1 以上的數字');
+    process.exit(1);
+  }
+  const n = await runPrune({ client, databaseId, days });
+  console.log(`已把 ${n} 列（已上線超過 ${days} 天）移到 Notion 垃圾桶`);
 } else {
-  console.error('用法：node scripts/sync-notion-materials.mjs plan|mark');
+  console.error('用法：node scripts/sync-notion-materials.mjs plan|mark|prune');
   process.exit(1);
 }

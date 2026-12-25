@@ -214,3 +214,47 @@ describe('runPlan / runMark（排程用的兩個步驟）', () => {
     expect(JSON.parse(fs.readFileSync(outPath, 'utf8'))).toEqual([]);
   });
 });
+
+describe('清掉已上線超過 N 天的列（移到 Notion 垃圾桶）', () => {
+  const ok = (body: unknown) => Promise.resolve(new Response(JSON.stringify(body), { status: 200 }));
+  // 2026-12-31 00:00 UTC
+  const NOW = Date.UTC(2026, 11, 31);
+
+  it('queryStaleDone：查狀態＝已上線、最後編輯早於 N 天前的列（會翻頁）', async () => {
+    const fetchMock = vi.fn()
+      .mockReturnValueOnce(ok({ data_sources: [{ id: 'ds1' }] }))
+      .mockReturnValueOnce(ok({ results: [{ id: 'old1' }], has_more: true, next_cursor: 'c2' }))
+      .mockReturnValueOnce(ok({ results: [{ id: 'old2' }], has_more: false }));
+    const client = createNotionClient({ token: 't', fetch: fetchMock });
+    const pages = await client.queryStaleDone('db1', { days: 30, now: NOW });
+
+    expect(pages.map((p) => p.id)).toEqual(['old1', 'old2']);
+    expect(JSON.parse(fetchMock.mock.calls[1][1].body).filter).toEqual({
+      and: [
+        { property: '狀態', select: { equals: '已上線' } },
+        { timestamp: 'last_edited_time', last_edited_time: { before: '2026-12-01T00:00:00.000Z' } },
+      ],
+    });
+  });
+
+  it('trashPage：把列移到垃圾桶（in_trash）', async () => {
+    const fetchMock = vi.fn().mockReturnValue(ok({}));
+    const client = createNotionClient({ token: 't', fetch: fetchMock });
+    await client.trashPage('p9');
+    const [url, init] = fetchMock.mock.calls[0];
+    expect(url).toBe('https://api.notion.com/v1/pages/p9');
+    expect(init.method).toBe('PATCH');
+    expect(JSON.parse(init.body)).toEqual({ in_trash: true });
+  });
+
+  it('runPrune：把查到的列逐一移到垃圾桶，回傳筆數', async () => {
+    const { runPrune } = await import('../../scripts/lib/notionMaterialSync.mjs');
+    const client = {
+      queryStaleDone: vi.fn().mockResolvedValue([{ id: 'a' }, { id: 'b' }]),
+      trashPage: vi.fn().mockResolvedValue({}),
+    };
+    expect(await runPrune({ client, databaseId: 'db', days: 30, now: NOW })).toBe(2);
+    expect(client.queryStaleDone).toHaveBeenCalledWith('db', { days: 30, now: NOW });
+    expect(client.trashPage.mock.calls.map((c) => c[0])).toEqual(['a', 'b']);
+  });
+});
