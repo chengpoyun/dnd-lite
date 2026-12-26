@@ -4,6 +4,8 @@ import { WelcomePage } from './components/WelcomePage';
 import { CharacterSheet } from './components/CharacterSheet';
 import { PageLoadingFallback } from './components/ui/PageLoadingFallback';
 import { SessionExpiredModal } from './components/SessionExpiredModal';
+import { AutoLearnModal } from './components/AutoLearnModal';
+import { useAutoLearn } from './hooks/useAutoLearn';
 import { useAppInitialization } from './hooks/useAppInitialization';
 import { useDragScroll } from './hooks/useDragScroll'
 
@@ -96,6 +98,7 @@ const AuthenticatedApp: React.FC = () => {
   } = useAppInitialization({ user, authLoading })
 
   // 應用程式狀態
+  const autoLearn = useAutoLearn(currentCharacter?.id, refetchCharacterStats)
   const [activeTab, setActiveTab] = useState<Tab>(Tab.CHARACTER)
 
   // 裝備頁 ↪ 跳轉道具頁：待自動開啟詳情的道具 id（ItemsPage 載入後開啟並清除）
@@ -846,6 +849,7 @@ const AuthenticatedApp: React.FC = () => {
                   onSaveSavingThrowProficiencies={saveSavingThrowProficiencies}
                   onSaveCharacterBasicInfo={saveCharacterBasicInfo}
                   onLevelOrClassesSaved={refetchCharacterStats}
+                  onClassesChanged={autoLearn.run}
                   onSyncMaxHpBasicFromFormula={syncMaxHpBasicFromFormula}
                   onSaveHP={saveHP}
                   onSaveAbilityScores={saveAbilityScores}
@@ -975,6 +979,7 @@ const AuthenticatedApp: React.FC = () => {
             </Suspense>
           )}
         </main>
+        <AutoLearnModal {...autoLearn.modalProps} />
       </div>
     )
   }

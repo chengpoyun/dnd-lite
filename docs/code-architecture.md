@@ -49,6 +49,8 @@
 - 實作上：角色表單儲存等級／職業後，在 `CharacterSheet` 的存檔流程結束時呼叫 `onLevelOrClassesSaved`（即 `refetchCharacterStats`）；refetch 期間會設 `isLoadingCharacter`，App 會顯示載入中並阻擋其他操作。
 - **新增依等級／職業計算的能力時**：只要加值仍經由 `collectSourceBonusesForCharacter` 寫入 `extra_data`，並維持「等級／職業存檔後呼叫 refetch」的流程，即可自動反映，無需再改其他邏輯。
 
+- **自動學習能力**：角色資料存檔後（refetch 之前）由 `hooks/useAutoLearn` 依 `utils/autoLearn.ts` 的規則學能力、更新次數；彈窗掛在 `App`，因為 refetch 期間 `CharacterSheet` 會被卸掉。
+
 ```mermaid
 flowchart TD
   App[App.tsx]

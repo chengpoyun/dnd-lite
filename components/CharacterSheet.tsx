@@ -50,6 +50,8 @@ interface CharacterSheetProps {
   onSaveCharacterBasicInfo?: (name: string, characterClass: string, level: number) => Promise<boolean>;
   /** 等級或職業存檔完成後呼叫，用來重新載入角色數據（更新 extra_data／statBonusSources 等）；載入期間會以 loading 阻擋操作 */
   onLevelOrClassesSaved?: () => Promise<void>;
+  /** 職業／等級／子職業存檔後（重新載入前）自動學能力 */
+  onClassesChanged?: (before: CharacterStats, after: CharacterStats) => Promise<void>;
   /** 將最大 HP 基礎值同步為公式值並寫入 DB（等級/職業變更後呼叫，使 refetch 後顯示正確） */
   onSyncMaxHpBasicFromFormula?: (maxHpBasic: number) => Promise<boolean>;
   /** 儲存 HP 變更到後端（可選，與 CombatView 共用同一 saveHP 時會寫入 DB） */
@@ -68,6 +70,7 @@ export const CharacterSheet: React.FC<CharacterSheetProps> = ({
   onSaveSavingThrowProficiencies,
   onSaveCharacterBasicInfo,
   onLevelOrClassesSaved,
+  onClassesChanged,
   onSyncMaxHpBasicFromFormula,
   onSaveHP,
   onSaveAbilityScores,
@@ -359,6 +362,9 @@ export const CharacterSheet: React.FC<CharacterSheetProps> = ({
       await onSyncMaxHpBasicFromFormula?.(newMaxHpBasic);
       
       setActiveModal(null);
+
+      // 4c. 依新的職業／等級自動學能力（先寫完再重新載入，豁免熟練等加值才會一起反映）
+      await onClassesChanged?.(stats, newStatsForHp);
 
       // 5. 重新載入角色數據（更新 extra_data.statBonusSources、max HP 公式等依等級／職業的數值）；載入期間會顯示 loading 阻擋操作
       await onLevelOrClassesSaved?.();

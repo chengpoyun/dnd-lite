@@ -267,6 +267,7 @@ export async function updateCharacterAbility(
     source?: AbilitySource;
     recovery_type?: '常駐' | '短休' | '長休';
     max_uses?: number;
+    current_uses?: number;
     /** 此角色版能力是否影響角色數值 */
     affects_stats?: boolean;
     /** 此角色版能力的數值加成定義（存入 character_abilities.stat_bonuses） */
@@ -282,6 +283,7 @@ export async function updateCharacterAbility(
   if (updates.source !== undefined) updateData.source_override = updates.source;
   if (updates.recovery_type !== undefined) updateData.recovery_type_override = updates.recovery_type;
   if (updates.max_uses !== undefined) updateData.max_uses = updates.max_uses;
+  if (updates.current_uses !== undefined) updateData.current_uses = updates.current_uses;
   if (updates.affects_stats !== undefined) updateData.affects_stats = updates.affects_stats;
   if (updates.stat_bonuses !== undefined) updateData.stat_bonuses = updates.stat_bonuses;
 
