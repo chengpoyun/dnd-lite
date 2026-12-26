@@ -31,6 +31,13 @@ describe('generalItemCatalog', () => {
     expect(result.length).toBe(all.length);
   });
 
+  it('物品庫已匯入：名稱不重複，保留原有條目並含隨機詞條表', async () => {
+    const names = (await getGeneralItems()).map((i) => i.name);
+    expect(names.length).toBeGreaterThanOrEqual(1824);
+    expect(new Set(names).size).toBe(names.length);
+    expect(names).toEqual(expect.arrayContaining(['食人魔力量手套', '控制土元素的石頭', '神器隨機詞條表']));
+  });
+
   describe('generalItemToCreateData', () => {
     it('基本欄位轉換正確', () => {
       const entry: GeneralItemDef = {
