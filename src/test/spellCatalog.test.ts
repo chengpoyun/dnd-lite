@@ -1,6 +1,6 @@
 /**
  * spellCatalog - 讀取 data/spells.json、依英文名查找、依關鍵字（可選限定環階）搜尋、轉成新增法術用的 payload
- * 用 nameEn 當唯一鍵，因為中文譯名偶有撞名（如「火焰箭」同時對應 Fire Bolt 與 Flame Arrows）。
+ * 用 nameEn 當唯一鍵（中文譯名會隨資料來源調整）。
  */
 import { describe, it, expect } from 'vitest';
 import {
@@ -33,12 +33,20 @@ describe('spellCatalog', () => {
     expect(await findSpellByNameEn('Not A Real Spell')).toBeUndefined();
   });
 
-  it('中文譯名撞名的兩個不同法術，nameEn 仍可正確區分', async () => {
-    const fireBolt = await findSpellByNameEn('Fire Bolt');
-    const flameArrows = await findSpellByNameEn('Flame Arrows');
-    expect(fireBolt?.name).toBe('火焰箭');
-    expect(flameArrows?.name).toBe('火焰箭');
-    expect(fireBolt?.level).not.toBe(flameArrows?.level);
+  it('中文名不撞名，敘述齊全且沒有殘留標記', async () => {
+    const list = await getSpells();
+    expect(new Set(list.map((s) => s.name)).size).toBe(list.length);
+    for (const s of list) {
+      expect(s.description, s.nameEn).not.toBe('');
+      expect(s.description + s.material, s.nameEn).not.toContain('{@');
+    }
+  });
+
+  it('2014／2024 效果不同的法術兩版都留，2014 版名稱加註', async () => {
+    expect((await findSpellByNameEn('Counterspell'))?.source).toBe("PHB'24");
+    expect((await findSpellByNameEn('Counterspell (2014)'))?.name).toMatch(/（2014）$/);
+    expect(await findSpellByNameEn('Fireball (2014)')).toBeUndefined();
+    expect((await getSpells()).length).toBe(755);
   });
 
   it('searchSpells 依名稱／英文名／描述關鍵字篩選，不限環階時搜全部', async () => {
