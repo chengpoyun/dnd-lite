@@ -1,7 +1,9 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import type { CharacterStats } from '../../types';
 import * as AbilityService from '../../services/abilityService';
-import { applyAutoLearn } from '../../services/autoLearn';
+import { applyAutoLearn, suggestMaxUses } from '../../services/autoLearn';
+import abilities from '../../data/abilities.json';
+import type { AbilityDef } from '../../types/ability';
 
 vi.mock('../../services/abilityService', () => ({
   getCharacterAbilities: vi.fn(),
@@ -56,5 +58,23 @@ describe('applyAutoLearn', () => {
     const none = { ...stats(1), class: '不存在', classes: [{ name: '不存在', level: 1, isPrimary: true, hitDie: 'd8' }] };
     const none2 = { ...none, level: 2, classes: [{ ...none.classes[0], level: 2 }] };
     expect(await applyAutoLearn('c1', none as never, none2 as never)).toBeNull();
+  });
+});
+
+describe('suggestMaxUses（手動學習時帶入的次數）', () => {
+  const def = (name: string) => (abilities as AbilityDef[]).find((a) => a.name === name)!;
+
+  it('依角色在該職業的等級與屬性算', () => {
+    expect(suggestMaxUses(def('野蠻人: 狂暴 (1級)'), stats(6))).toBe(4);
+  });
+
+  it('角色沒有該職業時，需要職業等級的算不出來就給 1', () => {
+    expect(suggestMaxUses(def('戰士: 回氣 (1級)'), stats(6))).toBe(1);
+    expect(suggestMaxUses(def('聖騎士: 聖療 (1級)'), stats(6))).toBe(1);
+  });
+
+  it('沒有次數資料的照舊：常駐 0、其他 1', () => {
+    expect(suggestMaxUses({ ...def('野蠻人: 狂暴 (1級)'), uses: undefined }, stats(6))).toBe(1);
+    expect(suggestMaxUses(def('戰士: 回氣次數表'), stats(6))).toBe(0);
   });
 });

@@ -3,7 +3,8 @@ import type { CharacterStats } from '../types';
 import { getEffectiveClasses } from '../utils/classUtils';
 import { getFinalAbilityModifier } from '../utils/characterAttributes';
 import { ABILITY_KEYS } from '../utils/characterConstants';
-import { planAutoLearn, type LearnContext } from '../utils/autoLearn';
+import { computeMaxUses, getAbilityClassName, planAutoLearn, type LearnContext } from '../utils/autoLearn';
+import type { AbilityDef } from '../types/ability';
 import { abilityToCreateData, getAbilities } from './abilityCatalog';
 import * as AbilityService from './abilityService';
 
@@ -48,6 +49,15 @@ const describeClasses = (stats: CharacterStats) =>
   getEffectiveClasses(stats)
     .map((c) => `${c.name} ${c.level}${c.subclassName ? `（${c.subclassName}）` : ''}`)
     .join(' / ');
+
+/** 手動學習時帶入的次數；角色沒有該職業、又得看職業等級時算不出來，給 1 */
+export function suggestMaxUses(def: AbilityDef, stats: CharacterStats): number {
+  const context = toContext(stats);
+  const className = getAbilityClassName(def);
+  const classLevel = context.classes.find((c) => c.name === className)?.level ?? 0;
+  if (!classLevel && typeof def.uses === 'object' && 'perLevel' in def.uses) return 1;
+  return computeMaxUses(def, classLevel, context);
+}
 
 export async function applyAutoLearn(
   characterId: string,

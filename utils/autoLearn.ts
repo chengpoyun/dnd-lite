@@ -63,6 +63,9 @@ function parseGrant(def: AbilityDef): Grant | null {
   };
 }
 
+/** 能力屬於哪個職業；不是職業能力時回傳 undefined */
+export const getAbilityClassName = (def: AbilityDef) => parseGrant(def)?.className;
+
 export function getQualifiedAbilities(catalog: AbilityDef[], classes: ClassInfo[]): QualifiedAbility[] {
   const grants = catalog.map(parseGrant).filter((g): g is Grant => g !== null);
   const key = (g: Grant) => `${g.className}-${g.subclass}`;

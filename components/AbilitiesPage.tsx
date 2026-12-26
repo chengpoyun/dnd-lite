@@ -40,9 +40,12 @@ import AbilityDetailModal from './AbilityDetailModal';
 import { ConfirmDeleteModal } from './ConfirmDeleteModal';
 import { LearnAbilityModal } from './LearnAbilityModal';
 import { AddPersonalAbilityModal } from './AddPersonalAbilityModal';
+import type { CharacterStats } from '../types';
 
 interface AbilitiesPageProps {
   characterId: string;
+  /** 手動學習時用來帶入使用次數 */
+  stats?: CharacterStats;
   /** 當角色能力異動後呼叫，以刷新角色數據（含加值列表） */
   onCharacterDataChanged?: () => void;
 }
@@ -94,7 +97,7 @@ function SortableAbilityCard({
   );
 }
 
-export default function AbilitiesPage({ characterId, onCharacterDataChanged }: AbilitiesPageProps) {
+export default function AbilitiesPage({ characterId, stats, onCharacterDataChanged }: AbilitiesPageProps) {
   const { showSuccess, showError } = useToast();
 
   const [characterAbilities, setCharacterAbilities] = useState<CharacterAbilityWithDetails[]>([]);
@@ -470,6 +473,7 @@ export default function AbilitiesPage({ characterId, onCharacterDataChanged }: A
         onClose={closeLearnModal}
         onLearnAbility={handleLearn}
         onCreateNew={handleOpenCreateModal}
+        stats={stats}
         learnedAbilityNames={characterAbilities.map(ca => AbilityService.getDisplayValues(ca).name)}
       />
     </div>

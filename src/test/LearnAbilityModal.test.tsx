@@ -3,6 +3,7 @@ import { render, screen, fireEvent, waitFor } from '@testing-library/react';
 import { LearnAbilityModal } from '../../components/LearnAbilityModal';
 import * as AbilityCatalog from '../../services/abilityCatalog';
 import type { AbilityDef } from '../../types/ability';
+import type { CharacterStats } from '../../types';
 
 vi.mock('../../services/abilityCatalog', async () => {
   const actual = await vi.importActual<typeof import('../../services/abilityCatalog')>(
@@ -115,5 +116,26 @@ describe('LearnAbilityModal - 確認畫面', () => {
     fireEvent.change(screen.getByPlaceholderText('輸入能力名稱（中文或英文）...'), { target: { value: '注' } });
     fireEvent.click(await screen.findByText('注法選項'));
     expect(screen.getByText(/第一行/)).toHaveClass('whitespace-pre-line');
+  });
+});
+
+describe('LearnAbilityModal - 自動帶入次數', () => {
+  it('選了能力後，最大使用次數依角色等級帶入', async () => {
+    vi.mocked(AbilityCatalog.searchAbilities).mockResolvedValue([
+      { name: '野蠻人: 狂暴 (1級)', nameEn: 'Rage', description: 'desc', source: '職業', recoveryType: '長休', uses: { byLevel: { '1': 2, '6': 4 } } },
+    ]);
+    const stats = {
+      level: 6,
+      classes: [{ name: '野蠻人', level: 6, isPrimary: true, hitDie: 'd12' }],
+      abilityScores: { str: 16, dex: 14, con: 14, int: 10, wis: 10, cha: 10 },
+    } as unknown as CharacterStats;
+
+    render(
+      <LearnAbilityModal isOpen onClose={vi.fn()} onLearnAbility={vi.fn()} onCreateNew={vi.fn()} learnedAbilityNames={[]} stats={stats} />
+    );
+    fireEvent.change(screen.getByPlaceholderText('輸入能力名稱（中文或英文）...'), { target: { value: '狂' } });
+    fireEvent.click(await screen.findByText('野蠻人: 狂暴 (1級)'));
+
+    expect(screen.getByRole('spinbutton')).toHaveValue(4);
   });
 });

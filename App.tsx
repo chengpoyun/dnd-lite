@@ -913,7 +913,7 @@ const AuthenticatedApp: React.FC = () => {
 
           {activeTab === Tab.ABILITIES && currentCharacter && (
             <Suspense fallback={<PageLoadingFallback message="載入特殊能力頁面..." />}>
-              <AbilitiesPage characterId={currentCharacter.id} onCharacterDataChanged={refetchCharacterStats} />
+              <AbilitiesPage characterId={currentCharacter.id} stats={stats} onCharacterDataChanged={refetchCharacterStats} />
             </Suspense>
           )}
 

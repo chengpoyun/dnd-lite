@@ -5,6 +5,8 @@ import { CatalogSearchInput } from './ui/CatalogSearchInput';
 import { useCatalogSearch } from '../hooks/useCatalogSearch';
 import type { AbilityDef } from '../types/ability';
 import { searchAbilities } from '../services/abilityCatalog';
+import { suggestMaxUses } from '../services/autoLearn';
+import type { CharacterStats } from '../types';
 import { getAbilitySourceBadgeClass, getAbilityRecoveryBadgeClass } from '../utils/abilityColors';
 import { MODAL_CONTAINER_CLASS } from '../styles/modalStyles';
 
@@ -15,6 +17,8 @@ interface LearnAbilityModalProps {
   onCreateNew: (initialName?: string) => void;
   /** 已擁有的能力名稱（本地目錄以名稱去重） */
   learnedAbilityNames: string[];
+  /** 有給就依角色等級／屬性帶入使用次數 */
+  stats?: CharacterStats;
 }
 
 export const LearnAbilityModal: React.FC<LearnAbilityModalProps> = ({
@@ -22,7 +26,8 @@ export const LearnAbilityModal: React.FC<LearnAbilityModalProps> = ({
   onClose,
   onLearnAbility,
   onCreateNew,
-  learnedAbilityNames
+  learnedAbilityNames,
+  stats
 }) => {
   const [searchText, setSearchText] = useState('');
 
@@ -54,12 +59,8 @@ export const LearnAbilityModal: React.FC<LearnAbilityModalProps> = ({
     if (learnedAbilityNames.includes(ability.name)) return;
     setSelectedAbility(ability);
     setIsConfirming(true);
-    // 根據恢復類型設定預設次數
-    if (ability.recoveryType === '常駐') {
-      setMaxUses(0);
-    } else {
-      setMaxUses(1);
-    }
+    // 帶入依角色算好的次數（仍可改）；沒有角色資料時依恢復類型
+    setMaxUses(stats ? suggestMaxUses(ability, stats) : ability.recoveryType === '常駐' ? 0 : 1);
   };
 
   const handleConfirmLearn = async () => {
