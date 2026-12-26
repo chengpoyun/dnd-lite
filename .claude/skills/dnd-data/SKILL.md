@@ -1,6 +1,6 @@
 ---
 name: dnd-data
-description: 新增或更新 dnd-lite 的遊戲資料（data/*.json）——職業能力、子職、種族、專長、法術、物品、MH素材／怪物素材，以及之後任何新的資料類別。使用者說「匯入」「新增資料」「更新法術／物品／專長／能力庫」、給了灰機 wiki 或 5e.tools 連結、規則書 PDF、素材照片，或提到 data/import/ 時，一律先讀這個 skill，即使只是補一兩筆。
+description: 新增或更新 dnd-lite 的遊戲資料（data/*.json）——職業能力、子職、種族、背景、專長、法術、物品、MH素材／怪物素材，以及之後任何新的資料類別。使用者說「匯入」「新增資料」「更新法術／物品／專長／能力庫」、給了灰機 wiki 或 5e.tools 連結、規則書 PDF、素材照片，或提到 data/import/ 時，一律先讀這個 skill，即使只是補一兩筆。
 ---
 
 # dnd-lite 資料新增
@@ -12,6 +12,7 @@ description: 新增或更新 dnd-lite 的遊戲資料（data/*.json）——職�
 | 職業能力、子職 | `data/abilities.json`（來源＝職業） | `references/abilities.md` |
 | 專長 | `data/abilities.json`（來源＝專長） | `references/feats.md` |
 | 種族特性 | `data/abilities.json`（來源＝種族） | `references/races.md` |
+| 背景 | `data/abilities.json`（來源＝背景） | `references/backgrounds.md` |
 | 法術 | `data/spells.json` | `references/spells.md` |
 | 物品、藥水 | `data/general-items.json` | `references/items.md` |
 | MH素材 | `data/mh-materials.json` | `references/mh-materials.md` |
@@ -53,12 +54,12 @@ description: 新增或更新 dnd-lite 的遊戲資料（data/*.json）——職�
 
 ## 產生器
 
-`scripts/{feats,races,spells,items}/build.cjs`，在專案根目錄用 `node` 執行，只寫預覽、不動資料檔。它們讀現有資料檔，沿用既有的名稱和順序，所以匯入後用同一批來源重跑應該得到一模一樣的結果——改產生器後用這點驗證。來源檔清掉之後要重新抓（`references/capture.md`）。
+`scripts/{feats,races,backgrounds,spells,items}/build.cjs`，在專案根目錄用 `node` 執行，只寫預覽、不動資料檔。它們讀現有資料檔，沿用既有的名稱和順序，所以匯入後用同一批來源重跑應該得到一模一樣的結果——改產生器後用這點驗證。來源檔清掉之後要重新抓（`references/capture.md`）。
 
-非 SRD 摘要在 `summaries/{feats,races,spells,items}.json`。缺摘要時產生器會寫 `data/import/{類別}-build/_raw/todo.json`：
+非 SRD 摘要在 `summaries/{feats,races,backgrounds,spells,items}.json`。缺摘要時產生器會寫 `data/import/{類別}-build/_raw/todo.json`：
 
 ```
-node .claude/skills/dnd-data/scripts/batch.cjs item|spell|feat|race
+node .claude/skills/dnd-data/scripts/batch.cjs item|spell|feat|race|background
 ```
 
 切成 `batch-NN.txt`，照著寫摘要加進 `summaries/`，重跑到「待寫摘要 0」。

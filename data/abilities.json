@@ -21264,5 +21264,2029 @@
     "recoveryType": "常駐",
     "affectsStats": false,
     "statBonuses": {}
+  },
+  {
+    "name": "侍僧",
+    "nameEn": "Acolyte",
+    "description": "屬性值提升：智力，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：魔法學徒（牧師）\n技能熟練：觀察, 宗教\n工具熟練：書法工具\n裝備：選擇 A 或 B：(A) 書法工具、祈禱書、聖徽、羊皮紙 (10 張）、法袍、8 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "宗教": 1
+      }
+    }
+  },
+  {
+    "name": "工匠(背景)",
+    "nameEn": "Artisan",
+    "description": "屬性值提升：力量，敏捷，智力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：工匠\n技能熟練：調查, 說服\n工具熟練：選擇一種工匠工具\n裝備：選擇 A 或 B：(A) 工匠工具（同上所選）、2 小包、旅行服裝、32 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "調查": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "騙子",
+    "nameEn": "Charlatan",
+    "description": "屬性值提升：敏捷，體質，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：熟習\n技能熟練：欺瞞, 巧手\n工具熟練：文書偽造工具\n裝備：選擇 A 或 B：(A) 文書偽造工具、戲服、高檔服裝、15 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "欺瞞": 1,
+        "巧手": 1
+      }
+    }
+  },
+  {
+    "name": "罪犯",
+    "nameEn": "Criminal",
+    "description": "屬性值提升：敏捷，體質，智力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：警覺\n技能熟練：巧手, 隱匿\n工具熟練：盜賊工具\n裝備：選擇 A 或 B：(A) 2把匕首、盜賊工具、撬棍、2個小包、旅行服裝、16 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "巧手": 1,
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "藝人",
+    "nameEn": "Entertainer",
+    "description": "屬性值提升：力量，敏捷，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：音樂家\n技能熟練：特技, 表演\n工具熟練：選擇一種樂器\n裝備：選擇 A 或 B：(A) 樂器（同上所選）、2套服裝、鏡子、香水、旅行服裝、11 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "特技": 1,
+        "表演": 1
+      }
+    }
+  },
+  {
+    "name": "農民",
+    "nameEn": "Farmer",
+    "description": "屬性值提升：力量，體質，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：健壯\n技能熟練：馴獸, 自然\n工具熟練：木匠工具\n裝備：選擇 A 或 B：(A) 鐮刀、木匠工具、醫療包、鐵壺、鏟子、旅行服裝，30 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "馴獸": 1,
+        "自然": 1
+      }
+    }
+  },
+  {
+    "name": "警衛",
+    "nameEn": "Guard",
+    "description": "屬性值提升：力量，智力，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：警覺\n技能熟練：運動, 察覺\n工具熟練：自選一套賭具\n裝備：選擇 A 或 B：(A) 矛、輕弩、20 弩箭、賭具（同上所選）、附蓋提燈、鐐銬、箭袋（譯註：原文如此）、旅行服裝、12 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "嚮導",
+    "nameEn": "Guide",
+    "description": "屬性值提升：敏捷，體質，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：魔法學徒（德魯伊）\n技能熟練：隱匿, 求生\n工具熟練：製圖工具\n裝備：選擇 A 或 B：(A) 短弓、20支箭、製圖工具、鋪蓋、箭袋、帳篷、旅行服裝、3 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "隱匿": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "隱士",
+    "nameEn": "Hermit",
+    "description": "屬性值提升：體質，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：醫療師\n技能熟練：醫術, 宗教\n工具熟練：草藥工具\n裝備：選擇 A 或 B：(A) 長棍、草藥工具、鋪蓋、書籍（哲學）、油燈、燃油 (3 扁瓶）、旅行服裝、16 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "醫術": 1,
+        "宗教": 1
+      }
+    }
+  },
+  {
+    "name": "商人",
+    "nameEn": "Merchant",
+    "description": "屬性值提升：體質，智力，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：幸運\n技能熟練：馴獸, 說服\n工具熟練：領航工具\n裝備：選擇 A 或 B：(A) 領航工具、2個小包、旅行服裝、22 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "馴獸": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "貴族",
+    "nameEn": "Noble",
+    "description": "屬性值提升：力量，智力，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：熟習\n技能熟練：歷史, 說服\n工具熟練：自選一套賭具\n裝備：選擇 A 或 B：(A) 賭具（同上所選）、高檔服裝、香水、29 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "智者",
+    "nameEn": "Sage",
+    "description": "屬性值提升：體質，智力，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：魔法學徒（法師）\n技能熟練：奧秘, 歷史\n工具熟練：書法工具\n裝備：選擇 A 或 B：(A) 長棍、書法工具、書籍（歷史）、羊皮紙 (8 張）、法袍、8 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "奧術": 1,
+        "歷史": 1
+      }
+    }
+  },
+  {
+    "name": "水手",
+    "nameEn": "Sailor",
+    "description": "屬性值提升：力量，敏捷，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：酒館鬥毆者\n技能熟練：特技, 察覺\n工具熟練：領航工具\n裝備：選擇 A 或 B：(A) 匕首、領航工具、繩索、旅行服裝、20 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "特技": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "抄寫員",
+    "nameEn": "Scribe",
+    "description": "屬性值提升：敏捷，智力，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：熟習\n技能熟練：調查, 察覺\n工具熟練：書法工具\n裝備：選擇 A 或 B：(A) 書法工具、高檔服裝、油燈、燃油 (3 瓶）、羊皮紙 (12 張）、23 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "調查": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "士兵",
+    "nameEn": "Soldier",
+    "description": "屬性值提升：力量，敏捷，體質（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：兇蠻打手\n技能熟練：運動, 威嚇\n工具熟練：自選一套賭具\n裝備：選擇 A 或 B：(A) 矛、短弓、20支箭、賭具（同上所選）、醫療包、箭袋、旅行服裝、14 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "威嚇": 1
+      }
+    }
+  },
+  {
+    "name": "流浪者",
+    "nameEn": "Wayfarer",
+    "description": "屬性值提升：敏捷，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：幸運\n技能熟練：觀察, 隱匿\n工具熟練：盜賊工具\n裝備：選擇 A 或 B：(A) 2把匕首、盜賊工具、賭具（任意）、鋪蓋、2個小包、旅行服裝、16 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "狂歡客",
+    "nameEn": "Carouser",
+    "description": "屬性值提升：敏捷，智力，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：無休狂宴\n技能熟練：欺瞞與說服\n工具熟練：自選一套賭具\n裝備：選擇 A 或 B：(A) 匕首、賭具（同上所選）、高檔服裝、玻璃瓶、鏡子、香水、小包、火絨盒、19GP；或(B)50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "欺瞞": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "吸血鬼皈依者",
+    "nameEn": "Vampire Devotee",
+    "description": "屬性值提升：力量、體質、魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：吸血鬼玩物\n技能熟練：隱匿和說服\n工具熟練：廚師工具\n裝備：選擇 A 或 B：(A) 廚師工具、高檔服裝、2 玻璃瓶、醫療包、香水、油燈、燃油 (3 扁瓶）、水袋、19 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "說服": 1,
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "吸血鬼倖存者",
+    "nameEn": "Vampire Survivor",
+    "description": "屬性值提升：敏捷，體質，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：吸血鬼獵人\n技能熟練：觀察和宗教\n工具熟練：木雕工具\n裝備：選擇 A 或 B：(A) 木雕工具、撬棍、附蓋提燈、聖徽 (聖物匣)、聖水、鏡子、燃油 (3 扁瓶）、火絨盒、旅行服裝、水袋、4 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "宗教": 1
+      }
+    }
+  },
+  {
+    "name": "第九翎羽特工",
+    "nameEn": "Agent of the Ninth Quill",
+    "description": "屬性值提升：敏捷，智力，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：奧法滲透者\n技能熟練：奧秘和巧手\n工具熟練：盜賊工具\n裝備：選擇 A 或 B：(A) 匕首、輕錘、盜賊工具、鐵釘(組)、繩索、旅行服裝，17 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "奧術": 1,
+        "巧手": 1
+      }
+    }
+  },
+  {
+    "name": "瑰寶秘社間諜",
+    "nameEn": "Bejeweled Conclave Spy",
+    "description": "屬性值提升：敏捷，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：奧法雄辯家\n技能熟練：欺瞞和察覺\n工具熟練：易容工具\n裝備：選擇 A 或 B：(A) 易容工具、高檔服裝、香水，5 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "欺瞞": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "寰宇黎明實驗體",
+    "nameEn": "Cosmic Dawn Experiment",
+    "description": "屬性值提升：力量，敏捷，體質（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：萬化本質\n技能熟練：運動和求生\n工具熟練：選擇一種工匠工具\n裝備：選擇 A 或 B：(A) 工匠工具（同上）、背包、法袍、旅行服裝，30 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "亡陵誓盟新晉者",
+    "nameEn": "Covenant of the Grave Recruit",
+    "description": "屬性值提升：力量，智力，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：奧法殯葬師\n技能熟練：歷史和醫術\n工具熟練：草藥工具\n裝備：選擇 A 或 B：(A) 匕首、草藥工具、書籍（解剖學）、鏟子，16 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "醫術": 1
+      }
+    }
+  },
+  {
+    "name": "熔爐追風者",
+    "nameEn": "Crucible Storm Chaser",
+    "description": "屬性值提升：力量，體質，智力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：奧法超負荷\n技能熟練：運動和自然\n工具熟練：玻璃匠工具\n裝備：選擇 A 或 B：(A) 玻璃匠工具、背包、繩索、旅行服裝，15 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "自然": 1
+      }
+    }
+  },
+  {
+    "name": "魔寵訓練家",
+    "nameEn": "Familiar Trainer",
+    "description": "屬性值提升：體質，智力，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：魔寵密友\n技能熟練：馴獸和奧秘\n工具熟練：自選一套賭具\n裝備：選擇 A 或 B：(A) 長棍、賭具（同上）、鋪蓋、鈴鐺、細線、火絨盒、旅行服裝、水袋，44 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "馴獸": 1,
+        "奧術": 1
+      }
+    }
+  },
+  {
+    "name": "織界者門徒",
+    "nameEn": "Horizon Weaver Initiate",
+    "description": "屬性值提升：敏捷，體質，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：穿界者\n技能熟練：特技和求生\n工具熟練：織布工具\n裝備：選擇 A 或 B：(A) 短弓、20支箭、織布工具、地圖、箭袋、繩索、旅行服裝，18 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "特技": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "幻影馬戲團藝人",
+    "nameEn": "Phantasmic Circus Trouper",
+    "description": "屬性值提升：敏捷，體質，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：奧法藝術家\n技能熟練：欺瞞和表演\n工具熟練：易容工具\n裝備：選擇 A 或 B：(A) 易容工具、賭具（任意）、戲服、鏡子、旅行服裝，12 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "欺瞞": 1,
+        "表演": 1
+      }
+    }
+  },
+  {
+    "name": "先知學徒",
+    "nameEn": "Seer Apprentice",
+    "description": "屬性值提升：智力，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：奧法預言家\n技能熟練：歷史和觀察\n工具熟練：領航工具\n裝備：選擇 A 或 B：(A) 領航工具、8 根蠟燭、墨水、墨水筆、羊皮紙（9 張）、小包、火絨盒、旅行服裝，11 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "觀察": 1
+      }
+    }
+  },
+  {
+    "name": "庇護之手受護者",
+    "nameEn": "Ward of the Sheltering Hands",
+    "description": "屬性值提升：體質，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：奧法護佑者\n技能熟練：觀察和醫術\n工具熟練：廚師工具\n裝備：選擇 A 或 B：(A) 廚師工具、毯子、醫療包、油燈、燃油（3 扁瓶）、火絨盒、旅行服裝、水袋，40 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "醫術": 1
+      }
+    }
+  },
+  {
+    "name": "異種後裔",
+    "nameEn": "Aberrant Heir",
+    "description": "屬性值提升：力量、體質、魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：異種龍紋\n技能熟練：歷史和威嚇\n工具熟練：易容工具\n裝備：選擇 A 或 B：(A) 匕首、易容工具、戲服、旅行服裝，16 GP；或(B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "威嚇": 1
+      }
+    }
+  },
+  {
+    "name": "考古學家",
+    "nameEn": "Archaeologist",
+    "description": "屬性值提升：敏捷，智力，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：熟習\n技能熟練：歷史和求生\n工具熟練：製圖工具\n裝備：選擇 A 或 B：(A) 製圖工具、牛眼提燈、地圖、地圖或卷軸匣、鏟子、帳篷、旅行服裝和 17GP；或(B) 50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "家族代理人",
+    "nameEn": "House Agent",
+    "description": "屬性值提升：力量，智力，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：幸運\n技能熟練：調查和說服\n工具熟練：選擇一種工匠工具\n裝備：選擇 A 或 B：(A) 工匠工具（同上），高檔服裝，20 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "調查": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "坎尼斯家族後裔",
+    "nameEn": "House Cannith Heir",
+    "description": "屬性值提升：力量，敏捷，智力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：創造龍紋\n技能熟練：調查和巧手\n工具熟練：選擇一種工匠工具\n裝備：選擇 A 或 B：(A) 工匠工具（同上），撬棍，高檔服裝，2 小包，17 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "調查": 1,
+        "巧手": 1
+      }
+    }
+  },
+  {
+    "name": "鄧奈斯家族後裔",
+    "nameEn": "House Deneith Heir",
+    "description": "屬性值提升：力量，體質，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：哨戒龍紋\n技能熟練：觀察和察覺\n工具熟練：自選一套賭具\n裝備：選擇 A 或 B：（A）矛，短弓，20支箭，賭具（同上），高檔服裝，醫療包，箭袋，1 GP；或（B）50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "伽蘭達家族後裔",
+    "nameEn": "House Ghallanda Heir",
+    "description": "屬性值提升：敏捷，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：招待龍紋\n技能熟練：觀察與說服\n工具熟練：廚師工具\n裝備：選擇 A 或 B：(A) 廚師工具、高檔服裝、鐵壺、油燈、燃油（5 瓶）、香水，26 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "喬拉斯科家族後裔",
+    "nameEn": "House Jorasco Heir",
+    "description": "屬性值提升：敏捷，體質，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：醫療龍紋\n技能熟練：醫術和隱匿\n工具熟練：草藥工具\n裝備：選擇 A 或 B：(A) 草藥工具、高檔服裝、醫療包，25 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "醫術": 1,
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "昆達拉克家族後裔",
+    "nameEn": "House Kundarak Heir",
+    "description": "屬性值提升：力量，體質，智力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：守禦龍紋\n技能熟練：奧秘和調查\n工具熟練：盜賊工具\n裝備：選擇 A 或 B：(A) 盜賊工具, 高檔服裝, 10 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "奧術": 1,
+        "調查": 1
+      }
+    }
+  },
+  {
+    "name": "黎蘭達家族後裔",
+    "nameEn": "House Lyrandar Heir",
+    "description": "屬性值提升：力量，敏捷，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：暴風龍紋\n技能熟練：特技和自然\n工具熟練：領航工具\n裝備：選擇 A 或 B：(A) 領航工具、高檔服裝、10 GP；或(B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "特技": 1,
+        "自然": 1
+      }
+    }
+  },
+  {
+    "name": "梅丹尼家族後裔",
+    "nameEn": "House Medani Heir",
+    "description": "屬性值提升：敏捷，智力，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：偵測龍紋\n技能熟練：觀察和調查\n工具熟練：易容工具\n裝備：選擇 A 或 B：(A) 易容工具, 高檔服裝, 10 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "調查": 1
+      }
+    }
+  },
+  {
+    "name": "歐瑞恩家族後裔",
+    "nameEn": "House Orien Heir",
+    "description": "屬性值提升：敏捷，體質，智力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：通行龍紋\n技能熟練：特技和運動\n工具熟練：製圖工具\n裝備：選擇 A 或 B：(A) 製圖工具、高檔服裝、地圖、地圖或卷軸匣，18 GP；或(B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "特技": 1,
+        "運動": 1
+      }
+    }
+  },
+  {
+    "name": "費亞蘭家族後裔",
+    "nameEn": "House Phiarlan Heir",
+    "description": "屬性值提升：敏捷，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：陰影龍紋\n技能熟練：欺瞞與隱匿\n工具熟練：易容工具\n裝備：選擇 A 或 B：(A) 易容工具, 高檔服裝, 10 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "欺瞞": 1,
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "西維斯家族後裔",
+    "nameEn": "House Sivis Heir",
+    "description": "屬性值提升：智力，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：抄錄龍紋\n技能熟練：歷史和察覺\n工具熟練：書法工具\n裝備：選擇 A 或 B：(A) 書法工具、高檔服裝、墨水、5 支墨水筆、紙張（30 張）、羊皮紙（9 張）、8 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "撒剌釋克家族後裔",
+    "nameEn": "House Tharashk Heir",
+    "description": "屬性值提升：體質，智力，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：探尋龍紋\n技能熟練：察覺和求生\n工具熟練：自選一套賭具\n裝備：選擇 A 或 B：(A) 賭具（同上），攀爬工具，高檔服裝，捕獵陷阱，鐐銬，2 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "察覺": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "蘇蘭尼家族後裔",
+    "nameEn": "House Thuranni Heir",
+    "description": "屬性值提升：敏捷，智力，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：陰影龍紋\n技能熟練：表演和隱匿\n工具熟練：選擇一種樂器\n裝備：選擇 A 或 B：(A) 樂器（同上），戲服，高檔服裝，13 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "表演": 1,
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "瓦達利斯家族後裔",
+    "nameEn": "House Vadalis Heir",
+    "description": "屬性值提升：體質，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：畜牧龍紋\n技能熟練：馴獸和自然\n工具熟練：草藥工具\n裝備：選擇 A 或 B：(A) 草藥工具, 高檔服裝, 捕網, 29 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "馴獸": 1,
+        "自然": 1
+      }
+    }
+  },
+  {
+    "name": "偵探",
+    "nameEn": "Inquisitive",
+    "description": "屬性值提升：體質，智力，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：警覺\n技能熟練：觀察和調查\n工具熟練：盜賊工具\n裝備：選擇 A 或 B：(A) 盜賊工具、牛眼提燈、撬棍、燃油（10 瓶）、旅行服裝，10 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "調查": 1
+      }
+    }
+  },
+  {
+    "name": "瓊達斯海盜",
+    "nameEn": "Chondathan Freebooter",
+    "description": "屬性值提升：力量，敏捷，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：熟習\n技能熟練：運動與巧手\n工具熟練：織布工具\n裝備：選擇 A 或 B：（A）匕首、織布工具、背包、滾珠、籃子、鋪蓋、吊桶、口糧（3 日份）、繩索、信號笛、旅行服裝，38GP；或（B）50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "巧手": 1
+      }
+    }
+  },
+  {
+    "name": "死魔法區住民",
+    "nameEn": "Dead Magic Dweller",
+    "description": "屬性值提升：力量，體質，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：醫療師\n技能熟練：醫術與求生\n工具熟練：皮匠工具\n裝備：選擇 A 或 B：(A) 巨棒、皮匠工具、鋪蓋、毯子、醫療包、長杆、口糧（3 日份）、帳篷、火絨盒、5 支火把、旅行服裝、水袋、32 GP；或(B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "醫術": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "龍巫教信徒",
+    "nameEn": "Dragon Cultist",
+    "description": "屬性值提升：敏捷，體質，智力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：新晉龍巫教徒\n技能熟練：欺瞞與隱匿\n工具熟練：書法工具\n裝備：選擇 A 或 B：(A) 書法工具、匕首、玻璃瓶、油燈、鐐銬、燃油（5 瓶）、2 個小包、法袍、繩索，30GP；或(B) 50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "欺瞞": 1,
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "翠綠閒庭庇護者",
+    "nameEn": "Emerald Enclave Caretaker",
+    "description": "屬性值提升：體質，智力，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：翠綠閒庭新羽\n技能熟練：自然與求生\n工具熟練：草藥工具\n裝備：選擇 A 或 B：（A）短弓，20支箭，草藥工具，鋪蓋，毯子，小包，帳篷，旅行服裝，13GP；或（B）50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "自然": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "焰拳傭兵",
+    "nameEn": "Flaming Fist Mercenary",
+    "description": "屬性值提升：力量、體質、魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：健壯\n技能熟練：威嚇與察覺\n工具熟練：鐵匠工具\n裝備：選擇 A 或 B：(A) 硬頭錘、鐵匠工具、高檔服裝、鐐銬、便攜式攻城錘，4GP；或(B) 50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "威嚇": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "巨靈接觸者",
+    "nameEn": "Genie Touched",
+    "description": "屬性值提升：敏捷，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：魔法學徒（法師）\n技能熟練：察覺與說服\n工具熟練：玻璃匠工具\n裝備：選擇 A 或 B：(A) 輕錘、玻璃匠工具、高檔服裝、油燈、燃油（3 扁瓶）、水袋，2GP；或(B) 50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "察覺": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "豎琴手",
+    "nameEn": "Harper",
+    "description": "屬性值提升：敏捷，智力，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：豎琴手特工\n技能熟練：表演與巧手\n工具熟練：易容工具\n裝備：選擇 A 或 B：(A) 易容工具、鋪蓋、戲服、爪鉤、繩索、旅行服裝，14 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "表演": 1,
+        "巧手": 1
+      }
+    }
+  },
+  {
+    "name": "冰上釣客",
+    "nameEn": "Ice Fisher",
+    "description": "屬性值提升：力量，敏捷，體質（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：警覺\n技能熟練：馴獸與運動\n工具熟練：木雕工具\n裝備：選擇 A 或 B：（A）木雕工具、籃子、滑輪組、鏈條、捕獵陷阱、捕網、長杆、口糧（3 天份）、旅行服裝，32GP；或（B）50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "馴獸": 1,
+        "運動": 1
+      }
+    }
+  },
+  {
+    "name": "臂鎧騎士",
+    "nameEn": "Knight of the Gauntlet",
+    "description": "屬性值提升：力量，智力，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：新鍛臂鎧\n技能熟練：運動與醫術\n工具熟練：鐵匠工具\n裝備：選擇 A 或 B：（A）矛，鐵匠工具，牛眼提燈，聖徽，鐐銬，燃油（5 扁瓶），火絨盒，旅行服裝，9GP；或（B）50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "醫術": 1
+      }
+    }
+  },
+  {
+    "name": "領主聯盟臣屬",
+    "nameEn": "Lords' Alliance Vassal",
+    "description": "屬性值提升：力量，智力，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：領主聯盟特工\n技能熟練：觀察與說服\n工具熟練：書法工具\n裝備：選擇 A 或 B：(A) 2 支標槍，書法工具，高檔服裝，墨水，5 支墨水筆，羊皮紙（9 張），13 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "月井朝聖者",
+    "nameEn": "Moonwell Pilgrim",
+    "description": "屬性值提升：體質，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：魔法學徒（德魯伊）\n技能熟練：自然與表演\n工具熟練：畫家工具\n裝備：選擇 A 或 B：（A）長棍、畫家工具、鋪蓋、鈴鐺、小包、法袍、細線、旅行服裝、水袋，38GP；或（B）50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "自然": 1,
+        "表演": 1
+      }
+    }
+  },
+  {
+    "name": "穆爾霍蘭德盜墓者",
+    "nameEn": "Mulhorandi Tomb Raider",
+    "description": "屬性值提升：敏捷，體質，智力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：幸運\n技能熟練：調查與宗教\n工具熟練：石匠工具\n裝備：選擇 A 或 B：（A）匕首、輕錘、石匠工具、背包、鋪蓋、撬棍、梯子、長杆、2 個小包、繩索、細線、火絨盒、5 支火把、旅行服裝、水袋 26GP；或（B）50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "調查": 1,
+        "宗教": 1
+      }
+    }
+  },
+  {
+    "name": "迷鎖守衛者",
+    "nameEn": "Mythalkeeper",
+    "description": "屬性值提升：智力，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：工匠\n技能熟練：奧秘與歷史\n工具熟練：珠寶匠工具\n裝備：選擇 A 或 B：（A）長棍、珠寶匠工具、香水、小包、法袍、鏟子、細線、水袋，16GP；或（B）50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "奧術": 1,
+        "歷史": 1
+      }
+    }
+  },
+  {
+    "name": "紫龍騎士侍從",
+    "nameEn": "Purple Dragon Squire",
+    "description": "屬性值提升：力量、感知、魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：紫龍新兵\n技能熟練：馴獸與觀察\n工具熟練：領航工具\n裝備：選擇 A 或 B：(A) 矛、領航工具、高檔服裝，9 GP；或(B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "馴獸": 1,
+        "觀察": 1
+      }
+    }
+  },
+  {
+    "name": "萊瑟曼流浪者",
+    "nameEn": "Rashemi Wanderer",
+    "description": "屬性值提升：力量、體質、魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：健壯\n技能熟練：威嚇與察覺\n工具熟練：製圖工具\n裝備：選擇 A 或 B：(A) 製圖工具, 背包, 鋪蓋, 附蓋提燈, 燃油 (3 扁瓶), 繩索, 火絨盒, 旅行服裝, 水袋, 23GP；或(B) 50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "威嚇": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "影宗放逐者",
+    "nameEn": "Shadowmasters Exile",
+    "description": "屬性值提升：敏捷，智力，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：兇蠻打手\n技能熟練：特技與隱匿\n工具熟練：盜賊工具\n裝備：選擇 A 或 B：(A) 2 把匕首、盜賊工具、鐵蒺藜、戲服、爪鉤、鐵釘(組)、鏡子、2 個小包、繩索、旅行服裝、3GP；或(B) 50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "特技": 1,
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "咒火學徒",
+    "nameEn": "Spellfire Initiate",
+    "description": "屬性值提升：體質，智力，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：咒火火花\n技能熟練：奧秘與察覺\n工具熟練：自選一套賭具\n裝備：選擇 A 或 B：(A) 賭具（同上所選），奧術法器（水晶或魔杖），2 個小包，旅行服裝，36 GP；或(B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "奧術": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "散塔林會傭兵",
+    "nameEn": "Zhentarim Mercenary",
+    "description": "屬性值提升：力量，敏捷，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：散塔林會暴徒\n技能熟練：威嚇與察覺\n工具熟練：文書偽造工具\n裝備：選擇 A 或 B：(A) 短棒、匕首、文書偽造工具、高檔服裝、附蓋提燈、燃油（3 扁瓶）、2 個小包、細線、火絨盒、11 GP；或(B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "威嚇": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "洛溫專家",
+    "nameEn": "Lorwyn Expert",
+    "description": "屬性值提升：力量，體質，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：驕陽之子\n技能熟練：運動和自然\n工具熟練：製圖工具\n裝備：選擇 A 或 B：(A) 長棍、製圖工具、背包、籃子、羊皮紙（4 張）、繩索、旅行服裝，29 金幣；或(B) 50 金幣",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "自然": 1
+      }
+    }
+  },
+  {
+    "name": "影原專家",
+    "nameEn": "Shadowmoor Expert",
+    "description": "屬性值提升：敏捷，智力，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：影原咒者\n技能熟練：特技和欺瞞\n工具熟練：玻璃匠工具\n裝備：選擇 A 或 B：(A) 匕首、玻璃匠工具、背包、捕獵陷阱、油燈、燃油（3 扁瓶）、旅行服裝、水袋，8 GP；或(B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "特技": 1,
+        "欺瞞": 1
+      }
+    }
+  },
+  {
+    "name": "身敗名裂的神經調校師",
+    "nameEn": "Discredited Neural Tuner",
+    "description": "屬性值提升：力量，敏捷，智力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：匯靈低語或任一黑暗贈禮專長\n技能熟練：醫術和自然\n工具熟練：修補工具（對應工程師工具箱）\n裝備：選擇 A 或 B：(A) 修補工具（作為工程師工具包）；或(B) 50 GP（作為 50 美元）",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "醫術": 1,
+        "自然": 1
+      }
+    }
+  },
+  {
+    "name": "人造心智",
+    "nameEn": "Fabricated Mind",
+    "description": "屬性值提升：敏捷，智力，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：靈魂迴響或任一黑暗贈禮專長\n技能熟練：欺瞞和觀察\n工具熟練：文書偽造工具\n裝備：選擇 A 或 B：(A) 文書偽造工具，高檔服裝，墨水，2 支墨水筆，3 根鐵釘(組)，7 GP（作為 7 美元）；或(B) 50 GP（作為 50 美元）",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "欺瞞": 1,
+        "觀察": 1
+      }
+    }
+  },
+  {
+    "name": "變異通勤者",
+    "nameEn": "Mutated Commuter",
+    "description": "屬性值提升：體質，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：異變內構或任一黑暗贈禮專長\n技能熟練：奧秘和調查\n工具熟練：自選一套賭具\n裝備：選擇 A 或 B：(A) 賭具（同上），書籍（恐怖小說），扁瓶，鎖，信號笛，旅行服裝，以及 11 GP（作為 11 美元）；或(B) 50 GP（作為 50 美元）",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "奧術": 1,
+        "調查": 1
+      }
+    }
+  },
+  {
+    "name": "重構逃亡者",
+    "nameEn": "Reconstructed Runaway",
+    "description": "屬性值提升：力量，體質，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：共生存在或任一黑暗贈禮專長\n技能熟練：運動與醫術\n工具熟練：鐵匠工具（作為焊接工具）\n裝備：選擇 A 或 B：(A) 鐵匠工具（作為焊接工具），牛眼提燈（作為手電筒），鐵蒺藜，鏈條，撬棍，爪鉤，燃油（3 個扁瓶；作為 3 個手電筒電池），9 GP（作為 9 美元）；或 (B) 50 GP（作為 50 美元）",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "醫術": 1
+      }
+    }
+  },
+  {
+    "name": "噩夢纏身者",
+    "nameEn": "Haunted One",
+    "description": "屬性值提升：體質，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：生還者或任一黑暗贈禮專長\n技能熟練：奧秘和求生\n工具熟練：自選一套賭具\n裝備：選擇 A 或 B：(A) 賭具（同上），撬棍，聖水（1 扁瓶），鏡子，燃油（2 小瓶），信號笛，火絨盒，旅行服裝，5 火把，水袋，以及 14 GP；或 (B) 50 GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "奧術": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "調查員",
+    "nameEn": "Investigator",
+    "description": "屬性值提升：智力，感知，魅力（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：銳眼或任一黑暗贈禮專長\n技能熟練：觀察和調查\n工具熟練：易容工具\n裝備：選擇 A 或 B：（A）易容工具、鐐銬、鏟子、旅行服裝、3 個小瓶和 16GP；或（B）50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "調查": 1
+      }
+    }
+  },
+  {
+    "name": "迷霧漫遊者",
+    "nameEn": "Mist Wanderer",
+    "description": "屬性值提升：敏捷，體質，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：任一黑暗贈禮專長（推薦迷霧行者）\n技能熟練：求生和隱匿\n工具熟練：選擇一種工匠工具\n裝備：選擇 A 或 B：（A）工匠工具（同上），油燈，燃油（5 扁瓶），小包，繩索，火絨盒，旅行服裝，以及 30GP；或（B）50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "求生": 1,
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "降靈師",
+    "nameEn": "Spirit Medium",
+    "description": "屬性值提升：體質，智力，感知（其中一項 +2、另一項 +1，或三項各 +1）\n起源專長：任一黑暗贈禮專長（推薦匯靈低語）\n技能熟練：觀察和宗教\n工具熟練：自選一套賭具\n裝備：選擇 A 或 B：（A）匕首、賭具（同上）、籃子、鈴鐺、8 根蠟燭、墨水、墨水筆、紙張（5 張）、火絨盒、旅行服裝以及 32GP；或（B）50GP",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "宗教": 1
+      }
+    }
+  },
+  {
+    "name": "侍僧(2014)",
+    "nameEn": "Acolyte",
+    "description": "技能熟練：觀察, 宗教\n語言：任選兩項\n裝備：一枚聖徽（出任神職時的禮物），一本禱告經書籍或經輪，5 根薰香，祭袍，一套普通服裝，以及一個裝著 15 gp 的小包\n背景特性「信仰庇護」：作為一名侍僧，你與同一信仰的同志互相尊重，並且可以隨時主持相應神的神聖儀式。當你與冒險同伴遇到你所信仰神的神廟，聖壇或其他機構時，你們可能會得到免費的治療和照料，但你必須為法術提供必須的材料成分。那些與同一信仰的同志會支持你（但僅限你）最基本的生活需求。\n你可能還會與信仰相同的某神廟保持聯繫，並在該處留有一住宿地。這裡可能是你曾服務過的神廟，而你仍與其團體關係良好；又或者可能是一座你在其中找到新歸宿的神廟。靠近這座神廟時，你可以召來祭司提供幫助，而只要你所要求的協助風險不高，你就能一直與該神廟保持良好的關係。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "宗教": 1
+      }
+    }
+  },
+  {
+    "name": "騙子(2014)",
+    "nameEn": "Charlatan",
+    "description": "技能熟練：欺瞞, 巧手\n工具熟練：易容工具, 文書偽造工具\n裝備：一套高檔服裝，一套易容工具，一些你自選的行騙道具（十個裝滿五顏六色液體的塞口瓶子，一套作弊骰子，一套暗號紙牌，或者一枚捏造的公爵璽戒），以及一個裝有 15 gp 的小包\n背景特性「虛假身份」：擁有一個附證件與熟人的假身分（需喬裝）。只要看過範本和筆跡，還能偽造官方文件與私人信函。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "欺瞞": 1,
+        "巧手": 1
+      }
+    }
+  },
+  {
+    "name": "罪犯(2014)",
+    "nameEn": "Criminal",
+    "description": "技能熟練：欺瞞, 隱匿\n工具熟練：一種賭具, 盜賊工具\n裝備：撬棍, 一套深色普通服裝包括一個兜帽，以及一個腰帶小包，內含 15 gp\n背景特性「罪犯接頭人」：有一名可靠的接頭人連結犯罪網絡，相隔很遠也知道如何互通消息（透過信使、可收買的商隊主管、水手等）。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "欺瞞": 1,
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "藝人(2014)",
+    "nameEn": "Entertainer",
+    "description": "技能熟練：特技, 表演\n工具熟練：易容工具, 一種樂器\n裝備：樂器（任選其一），一個仰慕者的恩惠（情書、一縷頭髮或小飾品），表演服裝，以及一個裝有 15 gp 的小包\n背景特性「人見人愛」：總能找到表演場地；只要每晚演出，可在當地免費取得簡樸或舒適水準的食宿。在演出過的城鎮被認出時，通常受到善待。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "特技": 1,
+        "表演": 1
+      }
+    }
+  },
+  {
+    "name": "平民英雄",
+    "nameEn": "Folk Hero",
+    "description": "技能熟練：馴獸, 求生\n工具熟練：一種工匠工具, 載具 (陸運)\n裝備：一套工匠工具（你任選一種），一把鏟子，一口鐵壺，一套普通服裝，一個裝著 10GP 的小包\n背景特性「好客鄉民」：在平民中總能找到藏身、休息或療養的地方（除非他們認為你危險）。他們會掩護你躲避官府或追兵，但不會為你犧牲性命。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "馴獸": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "公會工匠",
+    "nameEn": "Guild Artisan",
+    "description": "技能熟練：觀察, 說服\n工具熟練：一種工匠工具\n語言：任選其一\n裝備：一套工匠工具（你選擇的一個），一封來自你公會的介紹信，一套旅行服裝，以及一個腰帶小包，裡面有 15 gp\n背景特性「公會成員」：公會成員會在需要時提供食宿、必要時料理後事；部分城鎮有會館可結識客戶、夥伴或僱工。被控罪名時，只要你能舉證或罪名尚可辯護，公會會支持你。高層可取得政治影響力，維持這些人脈需向公會捐獻金錢或魔法物品。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "隱士(2014)",
+    "nameEn": "Hermit",
+    "description": "技能熟練：醫術, 宗教\n工具熟練：草藥工具\n語言：任選其一\n裝備：一個裝滿了你的學習或祈禱筆記的卷軸匣，一條冬季毯子，一套普通服裝，一個草藥工具，以及 5 gp\n背景特性「研究發現」：長期隱居讓你得知一項獨特而重大的祕密（宇宙或神祇的真相、無人知曉的地點、被遺忘的史實、遠古遺物等），內容與 DM 商定。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "醫術": 1,
+        "宗教": 1
+      }
+    }
+  },
+  {
+    "name": "貴族(2014)",
+    "nameEn": "Noble",
+    "description": "技能熟練：歷史, 說服\n工具熟練：一種賭具\n語言：任選其一\n裝備：一套高檔服裝，一枚璽戒，一份家譜卷軸，以及一個裝有 25 gp 的錢包\n背景特性「特權地位」：貴族出身讓你受到優待：上流社會接納你、人們認為你哪裡都能去、平民盡力配合，必要時可求見當地貴族。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "化外之民",
+    "nameEn": "Outlander",
+    "description": "技能熟練：運動, 求生\n工具熟練：一種樂器\n語言：任選其一\n裝備：一根法杖，一個捕獵陷阱，你殺死的動物的戰利品，一套旅行服裝,，以及一個裝有 10 gp 的腰帶小包\n背景特性「漂泊者」：擅長記憶地圖和地形，總能回想起周遭地勢與聚落的大致分布。所在地有漿果、小獵物、水源等時，每天可為自己和至多 5 人取得食物和水。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "智者(2014)",
+    "nameEn": "Sage",
+    "description": "技能熟練：奧秘, 歷史\n語言：任選兩項\n裝備：一瓶黑色墨水，一支羽毛筆，一把小刀，一封來自已故同事的信，提出了一個你尚未能回答的問題，一套普通服裝，以及一個裝有 10 gp 的腰帶小包\n背景特性「研究員」：想查某項知識時，即使不知道內容，也知道去哪裡或找誰取得（圖書館、抄寫室、學院、智者等）。有些祕密 DM 可判定極難甚至無法取得。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "奧術": 1,
+        "歷史": 1
+      }
+    }
+  },
+  {
+    "name": "水手(2014)",
+    "nameEn": "Sailor",
+    "description": "技能熟練：運動, 察覺\n工具熟練：領航工具, 載具 (水上)\n裝備：一根挽纜栓（短棒），絲繩(50尺)，兔腳或穿孔小石頭一類的護身符（或從第 5 章的飾品列表中擲骰決定），一套普通服裝，以及一個裝有 10 gp 的小包\n背景特性「船家路子」：需要時可為隊伍取得免費搭船（舊船或熟人的船）。行程和日期無法完全照你的意思，抵達時間由 DM 決定，航行中你們要幫忙做船上工作。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "士兵(2014)",
+    "nameEn": "Soldier",
+    "description": "技能熟練：運動, 威嚇\n工具熟練：一種賭具、載具 (陸運)\n裝備：一枚軍銜徽記，一件從某個倒下的敵人身上得到的戰利品（一把匕首，毀壞的武器或是軍旗碎片），一套骰子組或一組整副紙牌，一套普通普通服裝，以及一個裝有 10 gp 的小包\n背景特性「軍銜」：舊部隊的士兵仍承認你的軍階，位階較低者會聽令。可臨時徵用簡單裝備或馬匹，並通行承認你軍階的友軍營地與堡壘。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "威嚇": 1
+      }
+    }
+  },
+  {
+    "name": "流浪兒",
+    "nameEn": "Urchin",
+    "description": "技能熟練：巧手, 隱匿\n工具熟練：易容工具、盜賊工具\n裝備：一把小刀，一張你所成長城市的地圖，一隻寵物鼠，一件紀念你父母的紀念品，一套普通普通服裝和一個裝有 10 gp 的小包\n背景特性「城中秘密」：熟知城市的祕密小路。非戰鬥時，你帶同伴在市內兩地移動的速度是平常的 2 倍。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "巧手": 1,
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "貴族（騎士）",
+    "nameEn": "Variant Noble (Knight)",
+    "description": "技能熟練：歷史, 說服\n工具熟練：一種賭具\n語言：任選其一\n裝備：一套高檔服裝，一枚璽戒，一份家譜卷軸，以及一個裝有 25 gp 的錢包\n背景特性「家僕」：有 3 名忠於家族的僕從可當隨從或信使（一名可為管家），其中一名換成隨你修習騎士之道的扈從。他們不替你戰鬥、不進明顯危險的地方（如地下城），經常虐待或威脅他們會讓他們離開。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "水手（海盜）",
+    "nameEn": "Variant Sailor (Pirate)",
+    "description": "技能熟練：運動, 察覺\n工具熟練：領航工具, 載具 (水上)\n裝備：一根挽纜栓（短棒），絲繩(50尺)，兔腳或穿孔小石頭一類的護身符（或從第 5 章的飾品列表中擲骰決定），一套普通服裝，以及一個裝有 10 gp 的小包\n背景特性「惡名」：人們懼怕你的惡名。在文明地區犯輕罪（吃霸王餐、踢壞店門之類）通常沒人敢告官。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "星界浪客",
+    "nameEn": "Astral Drifter",
+    "description": "技能熟練：觀察, 宗教\n語言：兩項你選擇的語言（推薦天界語或吉斯語）\n裝備：一套旅行服裝，一本日記，一支墨水筆，一瓶墨水，以及一個裝有 10 gp 的小包\n背景特性「神性之遇」：獲得魔法學徒專長（職業只能選牧師）。\n你曾在星界海與一位流浪神短暫相遇，得知一個祕密或宇宙知識，內容與 DM 商定；遇到哪位神擲 d10 或自行挑選。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "宗教": 1
+      }
+    }
+  },
+  {
+    "name": "荒宇人",
+    "nameEn": "Wildspacer",
+    "description": "技能熟練：運動, 求生\n工具熟練：領航工具, vehicles (space)\n裝備：一個纏索栓（短棒），一套旅行服裝，一個爪鉤，一根50尺長的麻繩，以及一個裝有 10 gp 的小包\n背景特性「荒宇適性」：獲得健壯專長。\n失重狀態不會讓你的近戰攻擊檢定有劣勢。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "名人冒險家的後裔",
+    "nameEn": "Celebrity Adventurer's Scion",
+    "description": "技能熟練：察覺, 表演\n工具熟練：易容工具\n語言：任選兩項\n裝備：易容工具，一套高檔服裝和一個 30gp 的小包\n背景特性「攀親帶故」：你認識各地許多權貴，可能從戰役中的重要人物那裡爭取到小幫助（DM 決定）。平民敬重你，你的出身和故事可能換到免費的一餐或住處。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "察覺": 1,
+        "表演": 1
+      }
+    }
+  },
+  {
+    "name": "失敗商人",
+    "nameEn": "Failed Merchant",
+    "description": "技能熟練：調查, 說服\n工具熟練：一種工匠工具\n語言：任選一個\n裝備：一套工匠工具, 商用天平, 一套高檔服裝，以及一個裝有 10 gp 的小包\n背景特性「供應鏈」：你和批發商、供應商及其他商人保有聯繫，找物品或消息時可以動用。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "調查": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "賭徒",
+    "nameEn": "Gambler",
+    "description": "技能熟練：欺瞞, 觀察\n工具熟練：一套賭具\n語言：任選一個\n裝備：一套賭具，一個幸運符，一套高檔服裝，以及一個腰帶小包，內含 15 gp\n背景特性「永遠別告訴我賠率」：進行賭博類遊戲，或在休整活動中盤算勝率時，可依 DM 判斷得知哪個選擇最有利、哪個機會好得不真實。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "欺瞞": 1,
+        "觀察": 1
+      }
+    }
+  },
+  {
+    "name": "起訴人",
+    "nameEn": "Plaintiff",
+    "description": "技能熟練：醫術, 說服\n工具熟練：一種工匠工具\n語言：任選一個\n裝備：一套工匠工具, 高檔服裝，20 gp\n背景特性「法律術語」：熟悉當地法律制度。即使法律不站在你這邊，也能用艱澀術語唬住不懂的人，藉由威嚇或欺瞞取得幫助或特殊待遇。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "醫術": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "競爭對手實習生",
+    "nameEn": "Rival Intern",
+    "description": "技能熟練：歷史, 調查\n工具熟練：一種工匠工具\n語言：任選一個\n裝備：一套工匠工具、來自您之前僱主的分類帳，其中包含一小段有用資訊、一套高級高檔服裝、包含 10gp 的小包\n背景特性「內部線人」：你與前僱主或工作中接觸過的團體有聯繫，可向聯絡人打聽消息（能得知多少由 DM 決定）。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "調查": 1
+      }
+    }
+  },
+  {
+    "name": "無面者",
+    "nameEn": "Faceless",
+    "description": "技能熟練：欺瞞, 威嚇\n工具熟練：易容工具\n語言：任選其一\n裝備：易容工具，一套戲服，一個裝有 10 gp 的小包\n背景特性「雙重人格」：夥伴和世人多半以為你的偽裝就是本人。戴上偽裝時別人認不出真實的你，卸下後你就不再是那個身分，可隨時在兩者間切換、互相掩護。若有人察覺兩者的關聯，偽裝可能失效。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "欺瞞": 1,
+        "威嚇": 1
+      }
+    }
+  },
+  {
+    "name": "巨人養子",
+    "nameEn": "Giant Foundling",
+    "description": "技能熟練：威嚇, 求生\n語言：巨人語與另一項你自選的語言\n裝備：一個背包,一套旅行服裝,一塊讓你想起家的石頭或小花，以及一個裝有 10 gp 的小包\n背景特性「巨人打擊」：獲得巨人打擊專長。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "威嚇": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "符文雕刻者",
+    "nameEn": "Rune Carver",
+    "description": "技能熟練：歷史, 察覺\n工具熟練：一套工匠工具\n語言：巨人語\n裝備：一套工匠工具（任選其一），一把小刀，一塊磨刀石，一套普通普通服裝，以及一個包含 10 gp 的小包\n背景特性「符文塑形者」：獲得符文塑形者專長。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "受寵者",
+    "nameEn": "Rewarded",
+    "description": "技能熟練：觀察, 說服\n語言：任選其一\n裝備：一瓶黑色墨水，一支墨水筆，五捲紙，一套賭具（與你所選熟練項一致），一個璽戒，一套高檔服裝，以及一個裝著 18gp 的小包\n工具熟練：自選一種賭具（例如紙牌或三龍牌）\n背景特性「命運寵兒」：獲得幸運、魔法學徒、熟習三個專長中的一個（自選，反映改變你人生的好運）。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "受難者",
+    "nameEn": "Ruined",
+    "description": "技能熟練：隱匿, 求生\n語言：任選其一\n裝備：一個有裂縫的沙漏，一副生鏽的鐐銬，一個半空的瓶子，一個捕獵陷阱，一套賭具（與你所選熟練項一致），一套旅行服裝，以及一個裝著 13gp 的小包\n工具熟練：一套你自選的賭具（比如撲克牌或三龍牌組）\n背景特性「百折不撓」：獲得警覺、熟習、健壯三個專長中的一個（自選，反映你如何撐過那場重大不幸）。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "隱匿": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "索蘭尼亞騎士",
+    "nameEn": "Knight of Solamnia",
+    "description": "技能熟練：運動, 求生\n語言：任選兩項\n裝備：一個軍階徽記，一副紙牌，一套普通衣物，以及一個裝有 10gp 的腰包\n背景特性「索蘭尼亞扈從」：獲得索蘭尼亞扈從專長。\n在索蘭尼亞所屬的堡壘或營地可免費食宿。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "高等術法會大法師",
+    "nameEn": "Mage of High Sorcery",
+    "description": "技能熟練：奧秘, 歷史\n語言：任選兩項\n裝備：一瓶有色墨水，一支墨水筆，一套普通衣物，以及一個裝有 10gp 的腰包\n背景特性「高等術法入門」：獲得高等術法入門專長。\n在高等術法塔可無限期免費取得儉樸食宿，也能在組織成員家借住一晚。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "奧術": 1,
+        "歷史": 1
+      }
+    }
+  },
+  {
+    "name": "笑面人",
+    "nameEn": "Grinner",
+    "description": "技能熟練：欺瞞, 表演\n工具熟練：一種樂器, 盜賊工具\n裝備：一套高檔服裝，一個易容工具，一個你選擇的樂器，一枚繪有笑面圖案的鍍金戒指，以及一個裝有 15 gp 的小包\n背景特性「傻笑歌謠」：在集會海岸或敦達裡安帝國人口過萬的城市，到最大的酒館或旅店演奏傻笑歌謠表明身分，當地的金色笑面同志會聯絡你並庇護你和你信任的同伴（太危險時 DM 可決定不提供）。\n叛徒和特務也可能認得這首歌，須謹慎使用。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "欺瞞": 1,
+        "表演": 1
+      }
+    }
+  },
+  {
+    "name": "沃什塔克特工",
+    "nameEn": "Volstrucker Agent",
+    "description": "技能熟練：欺瞞, 隱匿\n工具熟練：毒藥工具\n語言：任選其一\n裝備：一套普通服裝，一件帶兜帽的黑色斗篷，一套毒藥工具，以及一個裝有 10 gp 的小包\n背景特性「影子網絡」：用特殊奧術墨水寫信，署上某位沃什塔克成員後投入火中，信燒盡後會出現在對方手上。每封信墨水花費 10 GP。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "欺瞞": 1,
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "家族代理人(2014)",
+    "nameEn": "House Agent",
+    "description": "技能熟練：調查, 說服\n工具熟練：家族工具熟練表中的兩種工具\n裝備：一套高檔服裝，家族璽戒，身份證明文件，以及一個裝有 20 枚金幣的錢包\n背景特性「家族聯繫」：可在家族據點為自己和朋友取得食宿；出家族任務時通常提供必要的補給和交通。你在家族中有老朋友、導師和對手，他們願意幫多少取決於你目前的地位。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "調查": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "俄佐立官員",
+    "nameEn": "Azorius Functionary",
+    "description": "技能熟練：觀察, 威嚇\n語言：任選兩項\n裝備：一枚俄佐立徽章，一支記載著對你來說非常重要的法律條文的卷軸，一瓶一瓶藍墨水，一支筆，一套高檔服裝，以及一條腰帶小包內裝有 10gp（俄佐立發行的 1 齊諾硬幣）\n背景特性「法律權威」：你有權在拉尼卡執法，人們在你面前會收斂、認為你哪裡都能去。出示俄佐立徽記可盤問任何平民；濫權可能受懲戒甚至革職。\n公會法術（需有施法或契約魔法特性，加入你的法術列表）：\n戲法：交友術、傳訊術\n1 環：命令術、誘捕打擊\n2 環：秘法鎖、安定心神、定身術\n3 環：鷹眼術、法術反制\n4 環：強迫術、預言術\n5 環：支配類人",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "威嚇": 1
+      }
+    }
+  },
+  {
+    "name": "波洛斯教團兵",
+    "nameEn": "Boros Legionnaire",
+    "description": "技能熟練：運動, 威嚇\n工具熟練：一種賭具\n語言：在天界語、龍語、哥布林語或牛頭人語中選擇一種\n裝備：一枚波洛斯徽章、一根天使翅膀的羽毛、一片破碎的波洛斯戰旗（一次著名戰役中留下來的紀念品）、一套普通服裝、以及一個裝有 2 gp（波洛斯鑄造的 1 齊諾硬幣）的錢袋小包\n背景特性「教團駐地」：可向任一波洛斯駐軍借用簡易武器，在任一波洛斯要塞安全休息並接受治療。每週領 1 GP，並在駐地有宿舍，足以維持窮困生活水準。\n公會法術（需有施法或契約魔法特性，加入你的法術列表）：\n戲法：火焰箭、聖火術\n1 環：光導箭、英雄氣概\n2 環：援助術、灼熱射線\n3 環：希望信標、致盲斬\n4 環：防死結界、火牆術\n5 環：焰擊術",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "威嚇": 1
+      }
+    }
+  },
+  {
+    "name": "底密爾特務",
+    "nameEn": "Dimir Operative",
+    "description": "技能熟練：欺瞞, 隱匿\n工具熟練：易容工具\n語言：任選其一\n裝備：一枚底密爾徽章，三把小刀，一套深色的普通服裝，以及本章描述的你的次要公會的起始裝備\n背景特性「虛假身份」：你在另一個公會有一套完整的假身分（文件、人脈、偽裝），也可隨時拋棄、混入無公會的民眾。潛入的原因與 DM 商定。\n公會法術（需有施法或契約魔法特性，加入你的法術列表）：\n戲法：思想編碼、法師之手\n1 環：易容術、睡眠術\n2 環：偵測思想、行動無蹤\n3 環：氣化形體、融身入石、迴避偵測\n4 環：秘法眼、行動自如\n5 環：篡改記憶",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "欺瞞": 1,
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "葛加理成員",
+    "nameEn": "Golgari Agent",
+    "description": "技能熟練：自然, 求生\n工具熟練：毒藥工具\n語言：從精靈語、巨人語和刻洛語中選擇一項\n裝備：一個葛加理徽章，一套毒藥工具，一隻寵物甲蟲或蜘蛛，一套普通服裝，以及一個裝有價值 10gp 各種錢幣的腰帶小包\n背景特性「地底城通路」：熟悉地下通路，可避開人群、障礙和監視。不在戰鬥時，你帶隊在城內兩地移動的速度是平常的 2 倍（通路中可能有危險）。\n公會法術（需有施法或契約魔法特性，加入你的法術列表）：\n戲法：舞光術、維生術\n1 環：糾纏術、致病射線\n2 環：防護毒素、衰弱射線、蛛行術\n3 環：活化死屍、植物滋長\n4 環：巨蟲術、擒抱藤\n5 環：死雲術、疫病蟲群",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "自然": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "古魯反抗者",
+    "nameEn": "Gruul Anarch",
+    "description": "技能熟練：馴獸, 運動\n工具熟練：草藥工具\n語言：從龍語、巨人語、哥布林語和木族語中選擇一個\n裝備：一個古魯徽章，一個捕獵陷阱，一套草藥工具，一個野豬顱骨，一件獸皮斗篷，一套旅行服裝，以及一個裝有 10gp（俄佐立 1 齊諾錢幣）的腰帶小包\n背景特性「瓦礫區難民」：能在城中廢墟與荒蕪地帶為自己和隊友找到藏身休息處，每天可為自己和至多 5 人找到食物和乾淨的水。\n公會法術（需有施法或契約魔法特性，加入你的法術列表）：\n戲法：火焰箭、燃火術\n1 環：強令對決、動物交談、雷鳴波\n2 環：野獸感官、粉碎音波\n3 環：咒喚獸群、箭如雨下\n4 環：支配野獸、石膚術\n5 環：湮滅波",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "馴獸": 1,
+        "運動": 1
+      }
+    }
+  },
+  {
+    "name": "伊捷工程師",
+    "nameEn": "Izzet Engineer",
+    "description": "技能熟練：奧秘, 調查\n工具熟練：一種工匠工具\n語言：在龍語，哥布林語和維多肯語中任選一種\n裝備：一枚伊捷徽章，一套工匠工具, 一個失敗實驗焦黑扭曲的殘骸，一把錘子，一套滑輪組，一套普通服裝，以及一個裝有 5 金幣（俄佐立 1 齊諾硬幣）的腰帶小包\n背景特性「城市基建」：了解建築結構（包括牆後的材質），也能找到某棟建築的藍圖，得知入口、結構弱點或密室。取得或使用這些資訊若觸法，公會不會保你。\n公會法術（需有施法或契約魔法特性，加入你的法術列表）：\n戲法：燃火術、電爪\n1 環：混亂箭、造水術/枯水術、隱形僕役\n2 環：灼熱金屬、魔繩術\n3 環：召雷術、元素武器、守衛刻文\n4 環：咒喚微元素群、預言術、歐提路克彈力法球\n5 環：活化物件、召喚元素（5e）",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "奧術": 1,
+        "調查": 1
+      }
+    }
+  },
+  {
+    "name": "歐佐夫議員",
+    "nameEn": "Orzhov Representative",
+    "description": "技能熟練：威嚇, 宗教\n語言：任選兩項\n裝備：一枚歐佐夫的徽章，一根由十枚金幣組成的一尺長的鏈子、法袍、一套高檔服裝，和一個裝有 1PP(一枚歐佐夫鑄造的價值 10 齊諾硬幣）的小包\n背景特性「利用」：可指使公會中位階比你低的成員幫忙（傳話、短程載送、善後等），是否合理、有沒有人能辦由 DM 決定；地位越高，能動用的人越多、越有力。\n公會法術（需有施法或契約魔法特性，加入你的法術列表）：\n戲法：交友術、神導術\n1 環：命令術、幻術文字\n2 環：注目術、衰弱射線、誠實之域\n3 環：降咒、死者交談、靈體衛士\n4 環：枯萎術、防死結界、李歐蒙秘藏箱\n5 環：指使術",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "威嚇": 1,
+        "宗教": 1
+      }
+    }
+  },
+  {
+    "name": "拉鐸司邪教徒",
+    "nameEn": "Rakdos Cultist",
+    "description": "技能熟練：特技, 表演\n工具熟練：一種樂器\n語言：深淵語與巨人語中選擇一個\n裝備：一個拉鐸司徽章，一把樂器（任選其一），一套戲服，一個由鑄鐵製成的附蓋提燈，10 尺長的滿是釘刺的鏈條，一個火絨盒，10 支火把，一套普通服裝，一個裝有 10 gp（混合了俄佐立和波洛斯 1 齊諾錢幣）的腰帶小包，以及一瓶紅色的甜果汁\n背景特性「戲劇天賦」：選擇或擲 d8 決定你偏好的拉鐸司表演風格（雜技、戲火、木偶、小丑等）。\n背景特性「劣跡昭著」：人們怕惹怒拉鐸司。只要沒被執法者看見，吃飯不付錢、闖進店家之類的輕罪通常沒人敢告發。\n公會法術（需有施法或契約魔法特性，加入你的法術列表）：\n戲法：火焰箭、惡言相加\n1 環：燃燒之手、不和諧低語、地獄斥責\n2 環：瘋狂冠冕、注目術、熾焰法球\n3 環：恐懼術、加速術\n4 環：困惑術、火牆術\n5 環：支配類人",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "特技": 1,
+        "表演": 1
+      }
+    }
+  },
+  {
+    "name": "瑟雷尼亞祀徒",
+    "nameEn": "Selesnya Initiate",
+    "description": "技能熟練：自然, 說服\n工具熟練：一種工匠工具或一種樂器\n語言：從精靈語、象族語或木族語中選擇一種\n裝備：一枚瑟雷尼亞徽章，一個醫療包，一套長袍，一套普通服裝，以及一個裝有 5gp 的腰帶小包（俄佐立 1 齊諾硬幣）\n背景特性「盟會庇護所」：可在任一瑟雷尼亞盟地休息藏身並受成員保護（他們不會為此冒生命危險；若你威脅到盟地則除外），也可免費接受治療照料（法術材料自備）。\n公會法術（需有施法或契約魔法特性，加入你的法術列表）：\n戲法：德魯伊伎倆、交友術\n1 環：化獸為友、魅惑類人\n2 環：援助術、動物信使、安定心神、守護之鏈\n3 環：植物滋長、植物交談\n4 環：生命靈光、咒喚微元素群\n5 環：啟蒙術、問道自然",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "自然": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "析米克科學家",
+    "nameEn": "Simic Scientist",
+    "description": "技能熟練：奧秘, 醫術\n語言：任選兩項\n裝備：一枚析米克徽章，一套平民服裝，一本書籍研究筆記，一支墨水筆，一瓶一瓶墨魚汁，一瓶油瓶（由鯨脂製成），一瓶小瓶強酸（從消化液中提取），一瓶魚鱗，一瓶海藻，一瓶水母刺，一瓶不明黏液，以及一個腰帶小包裝有 10gp（俄佐立鑄造的 1 齊諾硬幣）\n背景特性「研究員」：需要某項魔法或科學知識時，即使不知道內容，也知道去哪裡或找誰打聽。取得資訊可能要付出賄賂或人情，有些知識 DM 可判定極難甚至無法取得。\n公會法術（需有施法或契約魔法特性，加入你的法術列表）：\n戲法：酸液飛濺、德魯伊伎倆\n1 環：偵測毒性和疾病、腳底抹油、跳躍術\n2 環：變身術、強化屬性、變巨/縮小術\n3 環：氣化形體、水下呼吸、風牆術\n4 環：行動自如、變形術\n5 環：造物術",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "奧術": 1,
+        "醫術": 1
+      }
+    }
+  },
+  {
+    "name": "漁民",
+    "nameEn": "Fisher",
+    "description": "技能熟練：歷史, 求生\n語言：任選其一\n裝備：漁具，一個捕網，一個最喜歡的魚餌或者塗油的皮製涉水靴，一套旅行服裝，以及一個裝有 10 gp 的小包\n背景特性「捕獲水產」：用釣具進行屬性檢定有優勢。能接觸有生物的水域時，捕魚可維持中等生活水準，每天的漁獲足以餵飽自己和至多 10 人。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "水兵",
+    "nameEn": "Marine",
+    "description": "技能熟練：運動, 求生\n工具熟練：載具（水上, 陸地）\n裝備：一把屬於已故戰友的匕首，一面印有你所屬船隻或公司標誌的摺疊旗幟，一套旅行服裝，以及一個裝有 10 金幣的小包腰帶\n背景特性「穩步前進」：每天可行進平常的兩倍時間（至多 16 小時）才受急行軍影響。只要有安全航線，就能自動找到它讓船靠岸。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "船木工",
+    "nameEn": "Shipwright",
+    "description": "技能熟練：歷史, 察覺\n工具熟練：木匠工具, 載具 (水上)\n裝備：一套備受喜愛的木匠工具，一本空白的書籍，1盎司墨水，一支墨水筆，一套旅行服裝，以及一個裝有 10 gp 的皮革小包\n背景特性「我來修好它！」：有木匠工具和木材時可修理水上載具，恢復船體生命值＝5 × 熟練加值。該載具拖上岸完全修好之前，不能再用此法修補。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "走私犯",
+    "nameEn": "Smuggler",
+    "description": "技能熟練：運動, 欺瞞\n工具熟練：載具 (水上)\n裝備：一件精緻的皮背心或一雙皮靴，一套普通服裝，以及一個裝有 15 gp 的皮製小包\n背景特性「灰色地帶」：有走私者網絡在緊急時幫你。在特定城鎮（DM 決定），你和同伴可免費住安全屋（簡陋生活水準），並可要求保密你們的行蹤。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "欺瞞": 1
+      }
+    }
+  },
+  {
+    "name": "運動員(背景)",
+    "nameEn": "Athlete",
+    "description": "技能熟練：特技, 運動\n語言：任選其一\n工具熟練：載具 (陸運)\n裝備：一個青銅鐵餅或皮球，一件幸運護身符或過去的獎盃，一套旅行服裝，以及一個裝有 10 gp 的小包\n背景特性「勝利的回聲」：在你贏過比賽的地區受人欽佩。到訪離成長地 100 哩內的聚落時，有 50% 機率找到願意提供消息或臨時住處的仰慕者。\n冒險之餘參加比賽可維持舒適生活水準。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "特技": 1,
+        "運動": 1
+      }
+    }
+  },
+  {
+    "name": "門鎮守衛",
+    "nameEn": "Gate Warden",
+    "description": "技能熟練：說服, 求生\n語言：自選兩門語言（推薦選擇深淵語、天界語或煉獄語）\n裝備：一輪不知道對應什麼鎖的鑰匙串，一本空白的書籍，一根墨水筆或羽毛筆，一瓶黑墨水，一套旅行服裝，以及一個裝有 10gp 的小包\n背景特性「位面注能」：獲得外層位面後裔專長。在你成長的社區裡，知道哪裡有免費的儉樸食宿。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "說服": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "位面哲學家",
+    "nameEn": "Planar Philosopher",
+    "description": "技能熟練：奧秘，與你的派系有關的一項技能（見下方印記城派系偏好表）或你自選的一項技能\n語言：任選兩項\n裝備：一把傳送門鑰匙（例如一包金色茶葉，或是位面野獸之牙），一份闡述你指導哲學的宣言，一套符合你派系風格的普通服裝，以及一個裝著來自不同位面和不同世界的錢幣（這些錢幣的價值相當於 10gp）的小包\n背景特性「信念之力」：獲得外層位面後裔專長。組織成員會在據點或家中提供免費的儉樸食宿。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "奧術": 1
+      }
+    }
+  },
+  {
+    "name": "城市守衛",
+    "nameEn": "City Watch",
+    "description": "技能熟練：運動, 觀察\n語言：任選兩項\n裝備：一件你所屬單位風格、標示你軍銜的制服，一個用來召喚幫手的號角，一副鐐銬，以及一個裝有 10 gp 的小包\n背景特性「守衛者之眼」：熟悉當地法律與罪犯，容易找到守衛哨站和犯罪巢穴（在前者較受歡迎）。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "觀察": 1
+      }
+    }
+  },
+  {
+    "name": "宗族工匠",
+    "nameEn": "Clan Crafter",
+    "description": "技能熟練：歷史, 觀察\n工具熟練：一種工匠工具\n語言：矮人語，或如果你已經熟悉矮人語了就自選一門語言\n裝備：一套你熟練的工匠工具，一把用來在你的作品上刻下你所習藝的工匠宗族符號的鑿子，一套旅行服裝，以及一個裝著 5 gp 和一塊價值 10 gp 寶石的小包\n背景特性「矮人的尊敬」：在盾矮人或金矮人居住地通常可免費食宿，矮人們還會爭相提供最好的招待與幫助。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "觀察": 1
+      }
+    }
+  },
+  {
+    "name": "與世隔絕的學者",
+    "nameEn": "Cloistered Scholar",
+    "description": "技能熟練：歷史，外加從奧秘、自然、宗教之中你選擇的一項\n語言：任選兩項\n裝備：代表你學院的長袍，一套書寫工具（一個小小包，裝著羽毛筆、墨水、摺疊起來的羊皮紙，以及一把小拆信刀），一本從學院中借出閱讀的書籍，以及一個裝著 10 gp 的小包\n背景特性「圖書館使用權」：可免費自由使用所屬圖書館的大部分區域（極珍貴、涉及魔法或機密的藏書除外），熟悉學院人事與行政；在費倫其他圖書館也常受禮遇。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1
+      }
+    }
+  },
+  {
+    "name": "朝臣",
+    "nameEn": "Courtier",
+    "description": "技能熟練：觀察, 說服\n語言：任選兩項\n裝備：一套高檔服裝和一個裝有 5 gp 的小包\n背景特性「宮廷官員」：熟悉官場運作，能調閱所到宮廷或政府的檔案並了解內部情形：誰是實權人物、該找誰幫忙、正在上演哪些陰謀。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "派系特工",
+    "nameEn": "Faction Agent",
+    "description": "技能熟練：觀察，外加一項你自選的、適合你派系的智力、感知或魅力技能\n語言：任選兩項\n裝備：一枚標示你所屬派系的徽章或標誌，一份派系重要文獻的手抄本（若是隱秘派系則為一冊密碼本），一套普通服裝，以及一個裝有 15 gp 的小包\n背景特性「避風港」：知道祕密網絡的暗號，成員可提供安全屋、免費食宿或協助打探消息；他們不會為你冒生命危險或暴露身分。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1
+      }
+    }
+  },
+  {
+    "name": "遠行者",
+    "nameEn": "Far Traveler",
+    "description": "技能熟練：觀察, 察覺\n工具熟練：任一樂器或賭具，由你選擇，很可能是你故鄉本土的東西\n語言：任選一個\n裝備：一套旅行服裝，任一你熟練的樂器或賭具，來自你家鄉的粗糙地圖，描繪了你在費倫的位置，一件價值 10 gp 的小型珠寶，其風格體現了你家鄉的工藝，以及一個裝有 5 gp 的小包\n背景特性「眾目焦點」：異鄉人的氣質引人注目，可藉此接觸到原本難以接近的貴族、學者、商界巨頭等（他們想聽你家鄉的事）。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "繼承人",
+    "nameEn": "Inheritor",
+    "description": "技能熟練：求生，再加上奧秘、歷史或宗教中的一項\n語言：任選一個\n工具熟練：你可以選擇一套賭具或者一件樂器\n裝備：你的繼承遺產，一套旅行服裝，你為本背景工具熟練所選的工具（賭具或樂器），以及一個裝有 15 gp 的小包\n背景特性「繼承遺產」：擁有一件遺產，來歷和性質由你與 DM 商定（可能是小型魔法物品、能力會隨時間增長，或滿足條件才顯現原貌）。擲 d8：1 文件；2-3 飾品；4 服裝；5 珠寶；6 奧術書或配方書；7 故事、歌謠、詩或祕密；8 紋身或身上的印記。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "教團騎士",
+    "nameEn": "Knight of the Order",
+    "description": "技能熟練：說服，以及依你的騎士團所需，從奧秘、歷史、自然和宗教中選擇的一項\n工具熟練：你可以選擇一套賭具或者一件樂器\n語言：任選一個\n裝備：一套旅行服裝，一枚代表你在騎士團中地位或階位的圖章、旗幟或印信，以及一個裝有 10 gp 的小包\n背景特性「騎士的敬重」：可從騎士團成員和認同其目標者取得庇護與援助（住宿、餐食、治療，偶爾有冒險的幫助，如助戰或偷渡出城）。宗教、市政、理念型騎士團的支持來源各依其性質。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "老傭兵",
+    "nameEn": "Mercenary Veteran",
+    "description": "技能熟練：運動, 說服\n工具熟練：一種賭具、載具 (陸運)\n裝備：一套你所屬傭兵團的制服（質量相當於旅行服裝），一枚標示你軍階的徽章，一套你自選的賭具，以及一個裝有你上一筆軍餉餘額（10 gp）的小包\n背景特性「傭兵生涯」：看徽記就能認出傭兵團，知道其指揮官名聲和最近的僱主；語言相通的地方都能找到傭兵聚集處。冒險之餘接傭兵工作可維持舒適生活水準。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "城市獵人",
+    "nameEn": "Urban Bounty Hunter",
+    "description": "技能熟練：從欺瞞，觀察，說服，以及隱匿中選擇兩項\n工具熟練：從一種賭具、一種樂器或盜賊工具中選擇兩項\n裝備：一套適合你執行任務的服裝，以及一個裝有 20 gp 的小包\n背景特性「耳目眾多」：你造訪的每座城市都有一名聯絡人（黑道、街頭或上流社會），提供當地人事與地理情報。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "烏斯伽部族成員",
+    "nameEn": "Uthgardt Tribe Member",
+    "description": "技能熟練：運動, 求生\n語言：任選一個\n工具熟練：一種樂器或工匠工具\n裝備：一個捕獵陷阱，一個圖騰信物或一組標示你對烏特加之忠誠和部族圖騰的紋身，一套旅行服裝，以及一個裝有 10 gp 的小包\n背景特性「烏斯伽之傳承」：熟悉部族領地與北地地形資源；在野外覓食可取得平常 2 倍的食物和水。可向同胞及部族盟友（德魯伊結社、游牧精靈、豎琴手、第一結社祭司等）求取款待。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "深水人貴族",
+    "nameEn": "Waterdhavian Noble",
+    "description": "技能熟練：歷史, 說服\n語言：任選一個\n工具熟練：一種賭具或樂器\n裝備：一套高檔服裝，一枚璽戒或一枚胸針，一份家系族譜，一皮囊上等茲沙酒或紅酒，以及一個裝有 20 gp 的錢包\n背景特性「保持風度」：在深水城及北地，憑名字和印章即可記帳由家族支付：每天免付 2 GP 就能過舒適生活，富裕或貴族生活的花費也減少這個數額。不能過得更儉樸來換現金。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "衡鑑學生",
+    "nameEn": "Lorehold Student",
+    "description": "技能熟練：歷史, 宗教\n語言：任選兩項\n裝備：一瓶黑色墨水，一根墨水筆，一把錘子，一盞附蓋提燈，一個火絨盒，一本歷史冊，一套校服，以及一個裝有 15 gp 的小包\n背景特性「衡鑑學徒」：獲得斯翠海文學徒專長（必須選衡鑑學院）。\n若有施法或契約魔法特性，下列法術加入你的施法職業法術列表：\n1 環：通曉語言、鑑定術\n2 環：借鑑才學、物件定位術\n3 環：死者交談、靈體衛士\n4 環：秘法眼、塑石術\n5 環：焰擊術、通曉傳奇",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "宗教": 1
+      }
+    }
+  },
+  {
+    "name": "粹麗學生",
+    "nameEn": "Prismari Student",
+    "description": "技能熟練：特技, 表演\n工具熟練：一種樂器或工匠工具\n語言：任選其一\n裝備：一瓶黑色墨水，一根墨水筆，一套工匠工具或一件樂器（由你選擇的），一套校服，以及一個裝有 10 gp 的小包\n背景特性「粹麗學徒」：獲得斯翠海文學徒專長（必須選粹麗學院）。\n若有施法或契約魔法特性，下列法術加入你的施法職業法術列表：\n1 環：繁綵球、雷鳴波\n2 環：熾焰法球、動力短行\n3 環：加速術、水上行走\n4 環：行動自如、火牆術\n5 環：寒冰錐、召喚元素（5e）",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "特技": 1,
+        "表演": 1
+      }
+    }
+  },
+  {
+    "name": "量析學生",
+    "nameEn": "Quandrix Student",
+    "description": "技能熟練：奧秘, 自然\n工具熟練：一種工匠工具\n語言：任選其一\n裝備：一瓶黑色墨水，一根墨水筆，一把算盤，一本奧秘原理書籍，一套校服，以及一個裝有 15 gp 的小包\n背景特性「量析學徒」：獲得斯翠海文學徒專長（必須選量析學院）。\n若有施法或契約魔法特性，下列法術加入你的施法職業法術列表：\n1 環：糾纏術、光導箭\n2 環：變巨/縮小術、渦旋翹曲\n3 環：活力靈光、加速術\n4 環：操控水體、行動自如\n5 環：原力法陣、穿牆術",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "奧術": 1,
+        "自然": 1
+      }
+    }
+  },
+  {
+    "name": "銀毫學生",
+    "nameEn": "Silverquill Student",
+    "description": "技能熟練：威嚇, 說服\n語言：任選兩項\n裝備：一瓶黑色墨水，一根墨水筆，一本詩集，一套校服，以及一個裝有 15 gp 的小包\n背景特性「銀毫學徒」：獲得斯翠海文學徒專長（必須選銀毫學院）。\n若有施法或契約魔法特性，下列法術加入你的施法職業法術列表：\n1 環：不和諧低語、銀光銳語\n2 環：安定心神、黑暗術\n3 環：希望信標、晝明術\n4 環：強迫術、困惑術\n5 環：支配類人、拉瑞心靈聯結",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "威嚇": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "靡華學生",
+    "nameEn": "Witherbloom Student",
+    "description": "技能熟練：自然, 求生\n工具熟練：草藥工具\n語言：任選其一\n裝備：一瓶黑色墨水，一根墨水筆，一本植物圖鑑，一個鐵壺，一套草藥工具，一套校服，以及一個裝有 15 gp 的小包\n背景特性「靡華學徒」：獲得斯翠海文學徒專長（必須選靡華學院）。\n若有施法或契約魔法特性，下列法術加入你的施法職業法術列表：\n1 環：療傷術、致傷術\n2 環：次級復原術、靡葉生華\n3 環：回生術、吸血鬼之觸\n4 環：枯萎術、防死結界\n5 環：防活物護罩、高等復原術",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "自然": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "人類學家",
+    "nameEn": "Anthropologist",
+    "description": "技能熟練：觀察, 宗教\n語言：任選兩項\n裝備：一本被皮帶綁住的日記，一瓶一瓶墨水，一支墨水筆，一套旅行服裝，一個飾品，和一個裝有 10 gp 的小包\n背景特性「老練的語言學家」：觀察某類人生物與同族互動至少 1 天後，能用學到的關鍵詞和手勢，與你完全不懂其語言的類人生物做初步溝通。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "觀察": 1,
+        "宗教": 1
+      }
+    }
+  },
+  {
+    "name": "考古學家(2014)",
+    "nameEn": "Archaeologist",
+    "description": "技能熟練：歷史, 求生\n工具熟練：製圖工具或領航工具\n語言：任選其一\n裝備：一個木製箱子，裡面裝有一座廢墟或地下城的地圖，一盞牛眼提燈，一把礦工鎬，一套旅行服裝，一把鏟子，一座雙人帳篷，一件在挖掘點發現的飾品，和一個裝有 25gp 的小包\n背景特性「歷史學識」：進入廢墟或地下城時，能辨認其建造目的和建造者種族；能判定超過一百年的藝術品價值。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "歷史": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "噩夢纏身者(2014)",
+    "nameEn": "Haunted One",
+    "description": "技能熟練：從奧秘、調查、宗教或求生中選擇兩項\n語言：選擇兩門語言，其中一門必須是深淵語、天界語、深潛語、龍語、煉獄語、原初語、木族語或地底通用語\n裝備：怪物獵手套裝（包含一個箱子，一個撬棍，一個錘子，三根木樁，一個聖徽，一瓶聖水瓶，一副手銬，一面鋼面鏡，一瓶油瓶，一個火絨盒，和 3 支火把），一套普通服裝，一個具有特殊意義的飾品（選擇一個或在恐怖飾品表上擲骰），以及 1 銀幣\n背景特性「黑暗之心」：看進你眼中的人知道你經歷過常人難以想像的恐怖。平民雖畏懼你，仍盡力幫助、敬重你；只要你不危害他們，甚至願意在你孤立時拿起武器與你並肩。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "調查員(2014)",
+    "nameEn": "Investigator",
+    "description": "技能熟練：從觀察、調查或察覺中選擇兩項\n工具熟練：易容工具、盜賊工具\n裝備：一個放大鏡，過去案例中的證據（從本章後文的恐怖飾品中選擇或隨機投擲一個恐怖飾品），一套一套普通服裝，以及 10GP\n背景特性「官方調查」：靠口才、毅力和官方文件，能接觸與所查案件相關的地點或人物；無關的人會替你轉達請求或不加阻撓。當地執法者把你看作麻煩人物或自己人。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精界迷失者",
+    "nameEn": "Feylost",
+    "description": "技能熟練：欺瞞, 求生\n工具熟練：一種樂器\n語言：你選擇的精靈語, 侏儒語, 哥布林語,或木族語之一\n裝備：一件樂器（由你選擇），一套一套旅行者服裝，三個小飾品（每個通過擲骰在妖精荒野飾品表上決定），以及一個裝有 8 gp 的小包\n背景特性「妖精荒野連接」：妖精荒野的居民認得你的舉止和知識、視你為同胞；在妖精荒野迷路或需要幫助時，友善的精類傾向幫你。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "欺瞞": 1,
+        "求生": 1
+      }
+    }
+  },
+  {
+    "name": "巫光僱工",
+    "nameEn": "Witchlight Hand",
+    "description": "技能熟練：表演, 巧手\n工具熟練：易容工具或一種樂器\n語言：任選其一\n裝備：一套易容工具或一件由你選擇的樂器，一套卡牌，一套嘉年華制服或戲服，一件妖精荒野飾品)，和一個裝著 8gp 的小包\n背景特性「嘉年華班底」：巫光嘉年華提供免費的簡樸食宿；只要不打擾表演者或惹事，可免費遊覽園內各項奇景。",
+    "source": "背景",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "表演": 1,
+        "巧手": 1
+      }
+    }
   }
 ]
