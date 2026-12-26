@@ -1,22 +1,17 @@
----
-name: dnd-class-abilities
-description: 把 D&D 各職業的特性整理成 dnd-lite 的能力資料（data/abilities.json）。使用者提到整理／新增／匯入「職業能力」「職業特性」「子職能力」，或要接著做下一個職業（野蠻人、法師、戰士…）時使用。
----
-
 # 職業能力整理
+
+共用流程、敘述規則、版控規則見 `../SKILL.md`；這裡只寫職業能力特有的部分。`data/abilities.json` 就是成品（含自己寫的摘要），沒有整批重建的產生器，修改是直接改條目。
 
 ## 流程（一次一個職業）
 
-**一律先拿 JSON，以 JSON 為底稿整理；JSON 沒有的部分才回網頁查。不可憑記憶寫。**
+**先拿 JSON，以 JSON 為底稿整理；JSON 沒有的部分才回網頁查。**
 
-1. **抓 JSON**：確認 `data/import/huijiwiki-classes/{版本}/{職業簡中名}/` 有匯出檔；沒有就先到灰機 wiki 該職業頁按「導出JSON數據」。
-2. **SRD 職業特性用腳本直接產全文**：`node .claude/skills/dnd-class-abilities/scripts/srd.cjs`（先看報告，沒問題加 `--write`）。它只覆寫已存在的項目，報告裡 `waiting` 是缺巢狀內文的項目。
+1. **抓 JSON**：確認 `data/import/huijiwiki-classes/{版本}/{職業簡中名}/` 有匯出檔；沒有就照 `capture.md` 抓。
+2. **SRD 全文用腳本產**：`node .claude/skills/dnd-data/scripts/class/srd.cjs`（先看報告，沒問題加 `--write`）。它只覆寫已存在的項目。
 3. **缺的回網頁查**（見下表），再整理其餘項目。
-4. **產出預覽** `data/import/ability-preview-{英文職業名}.md` 給使用者看。回報：各分類數量、自己做的判斷、缺漏、仍標「待補」的項目。
-   - 子職不在 `SUBCLASSES_BY_CLASS`（`types/index.ts`）裡的，**直接加**，不用問（先寫測試，見 `src/test/classUtils.test.ts`）。
-5. **等使用者明確說要匯入**。預覽階段不動 `data/abilities.json`。
-6. **匯入**：先寫會失敗的測試 → 加進 `data/abilities.json`（`JSON.stringify(x, null, 2) + '\n'`，名稱不可和現有的重複）→ `npm test`、`npx tsc --noEmit` → 版號 + `CHANGELOG.md`（CRLF）→ commit。使用者說「push 上去」才 push。
-7. **清理**：`data/import/` 的來源檔要等資料已匯入且 push 之後才能刪。`huijiwiki-classes/` 是所有職業共用的，全部做完前保留。
+4. **預覽** `data/import/ability-preview-{英文職業名}.md`，回報各分類數量、判斷、缺漏、仍標「待補」的項目。
+   - 子職不在 `SUBCLASSES_BY_CLASS`（`types/index.ts`）裡的直接加，不用問（先寫測試，見 `src/test/classUtils.test.ts`）。
+5. 使用者同意後才匯入（`../SKILL.md` 步驟 5）。名稱不可和現有的重複。
 
 ## 資料來源
 
@@ -49,19 +44,19 @@ for(const r of document.querySelectorAll('.dnd-title-row')){
 document.body.replaceChildren(box); JSON.stringify(found)
 ```
 
-讀到的文字用 `scripts/pull.py` 從 session 紀錄撈成 `sub-2024.txt`／`sub-2014.txt`，不用手抄（用法見檔頭）。
+讀到的文字用 `scripts/class/pull.py` 從 session 紀錄撈成 `sub-2024.txt`／`sub-2014.txt`，不用手抄（用法見檔頭）。
 
 ### SRD 全文怎麼產
 
-`node .claude/skills/dnd-class-abilities/scripts/srd.cjs [--write]` 依名稱覆蓋現有條目：職業特性讀匯出 JSON；子選項內文讀 `data/import/ability-build/_raw/refs.json`（`{"簡中名|版本": "內文"}`，值為 `false` 代表略過）；SRD 子職讀 `_raw/subclasses.json`（灰機頁面抓下的原文）。報告裡的 `waiting` 是缺子選項內文、`noEntry` 是找不到對應條目，跑完要看。
+`node .claude/skills/dnd-data/scripts/class/srd.cjs [--write]` 依名稱覆蓋現有條目：職業特性讀匯出 JSON；子選項內文讀 `data/import/ability-build/_raw/refs.json`（`{"簡中名|版本": "內文"}`，值為 `false` 代表略過）；SRD 子職讀 `_raw/subclasses.json`（灰機頁面抓下的原文）。報告裡的 `waiting` 是缺子選項內文、`noEntry` 是找不到對應條目，跑完要看。
 
 ## 整理規則
 
 **一項能力一筆**，欄位：`name, nameEn, description, source, recoveryType, affectsStats, statBonuses`。
 
 ### 版本範圍
-- 以 2024 為主。2014 版**規則不同**才另列；只是用字不同就不重複。
 - 第三方子職不做。魔獸世界已從規則書 PDF 匯入（2.21.0），不重做。
+- 只是用字不同就不另列 2014 版。
 
 ### 名稱
 | 類型 | 格式 |
@@ -74,13 +69,9 @@ document.body.replaceChildren(box); JSON.stringify(found)
 子職名用 app 裡 `SUBCLASSES_BY_CLASS` 的寫法（例：wiki 的「兽心道途」= app 的「荒野之心道途」）。
 
 ### 敘述
-- **SRD 內容全文收錄**（CC-BY-4.0）。
-- **SRD 以外用自己的話寫**：規則要寫齊（數值、次數、豁免、條件、選項），只省背景描述，不整段照搬原書譯文（有版權，且 app 部署在公開網址）。使用者提供自己的書檔時才可照原文收。寫的時候一定要開著原文對。
-- 繁體中文；技能與專有名詞的英文保留。
-- 用 app 的用語：技能名照 `utils/characterConstants.ts` 的 `SKILLS_MAP`（生存→求生、洞悉→觀察）。
 - **表格獨立成一筆能力**：原文「見○○特性表中××一欄」→ 建 `{職業}: ××表`，敘述改成 `「{職業}: ××表」`。2014 表格數值不同才另列一份。敘述裡的大型隨機表（如狂野魔法表）也拆成獨立能力。
 - 子選項（圖騰動物、風暴環境等）要列在該特性裡；出自其他書的選項標註書名。
-- 簡轉繁後要通讀一遍，常錯：併／並、用于、信息（資訊）、鏈接（連結）、雕／鵰。新發現的加進 `lib.cjs` 的 `FIXES`。
+- 召喚物／夥伴的數據（鋼鐵守衛、龍獸、野火靈魄等）直接寫在該特性敘述裡；JSON 沒有，從 5e.tools 取。
 
 ### 其他欄位
 - `source`：`職業`。
@@ -90,19 +81,13 @@ document.body.replaceChildren(box); JSON.stringify(found)
 ### 不列
 屬性值提升、傳奇恩惠、「選擇子職／子職特性」佔位、生命骰、起始裝備、兼職規則。
 
-## 重新核對用的輔助腳本
-
-放在 `data/import/ability-build/_raw/`（不進版控，不見了照下列用途重寫）：
+## 輔助腳本（`scripts/class/`）
 
 | 腳本 | 用途 |
 |---|---|
-| `dump.cjs <簡中名>` | 把匯出 JSON 與子職原文整理成 `digest-<名>.txt` |
-| `apply.cjs <職業>` | 依 `../<職業>/update.txt`（`# 前綴` 標題行；`等級|標題|敘述`）按名稱覆寫敘述 |
+| `dump.cjs <簡中名>` | 把匯出 JSON 與子職原文整理成 `data/import/ability-build/_raw/digest-<名>.txt` |
+| `apply.cjs <職業>` | 依 `data/import/ability-build/<職業>/update.txt`（`# 前綴` 標題行；`等級|標題|敘述`）按名稱覆寫敘述 |
 | `add.cjs <名稱> <插在誰後面> <敘述檔>` | 新增一筆 |
 | `tablecheck.cjs` | 表格條目逐格比對 `classTableGroups`（剩下的 DIFF 多半是寫法不同，逐一看） |
 
-召喚物／夥伴的數據（鋼鐵守衛、龍獸、野火靈魄等）直接寫在該特性敘述裡；JSON 沒有，從 5e.tools 取。
-
-## 環境
-
-`scripts/lib.cjs` 需要 `opencc-js`，裝在本資料夾的 `node_modules/`（不進版控）。不見了的話，徵得使用者同意後執行 `npm install --prefix .claude/skills/dnd-class-abilities opencc-js --no-save`。
+`data/import/` 裡舊的 `update.txt`、`abilities.txt`、`build.cjs` 可能是改寫前的全文版本，不要套用或重跑；要用 `apply.cjs` 就寫新的 `update.txt`。

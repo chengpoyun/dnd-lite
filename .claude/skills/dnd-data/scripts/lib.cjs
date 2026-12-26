@@ -1,4 +1,4 @@
-// 職業能力產生器的共用部分（規則見 ../SKILL.md）
+// 各資料產生器的共用部分（規則見 ../SKILL.md）
 const fs = require('fs');
 const path = require('path');
 const ROOT = path.resolve(__dirname, '../../../..');

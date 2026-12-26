@@ -1,8 +1,8 @@
 // 把 JSON 裡標為 SRD（2024: srd52、2014: srd）的職業特性全文，寫回 data/abilities.json 的對應項目。
-// 在專案根目錄：node .claude/skills/dnd-class-abilities/scripts/srd.cjs [--write]
+// 在專案根目錄：node .claude/skills/dnd-data/scripts/class/srd.cjs [--write]
 // 巢狀子特性／選項 JSON 沒有內文，從 data/import/ability-build/_raw/refs.json（{ "簡中名|版本": "簡中全文" }）補；缺的那項整筆不覆寫。
 const fs = require('fs');
-const lib = require('./lib.cjs');
+const lib = require('../lib.cjs');
 
 const APP = { 战士: '戰士', 圣武士: '聖騎士', 游侠: '遊俠', 牧师: '牧師', 德鲁伊: '德魯伊', 法师: '法師', 术士: '術士', 魔契师: '咒術師', 游荡者: '遊蕩者', 吟游诗人: '吟遊詩人', 武僧: '武僧', 奇械师: '奇械師' };
 const ABILITY = { str: '力量', dex: '敏捷', con: '體質', int: '智力', wis: '感知', cha: '魅力' };
