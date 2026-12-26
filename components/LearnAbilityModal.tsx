@@ -107,7 +107,7 @@ export const LearnAbilityModal: React.FC<LearnAbilityModalProps> = ({
                   {selectedAbility.recoveryType}
                 </span>
               </div>
-              <p className="text-sm text-slate-400">
+              <p className="text-sm text-slate-400 whitespace-pre-line break-words">
                 {selectedAbility.description}
               </p>
             </div>

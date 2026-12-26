@@ -103,3 +103,17 @@ describe('LearnAbilityModal - keyword gating', () => {
     expect(onLearnAbility).not.toHaveBeenCalled();
   });
 });
+
+describe('LearnAbilityModal - 確認畫面', () => {
+  it('能力敘述保留原本的換行', async () => {
+    vi.mocked(AbilityCatalog.searchAbilities).mockResolvedValue([
+      { name: '注法選項', nameEn: '', description: '第一行\n第二行', source: '職業', recoveryType: '常駐' },
+    ]);
+    render(
+      <LearnAbilityModal isOpen onClose={vi.fn()} onLearnAbility={vi.fn()} onCreateNew={vi.fn()} learnedAbilityNames={[]} />
+    );
+    fireEvent.change(screen.getByPlaceholderText('輸入能力名稱（中文或英文）...'), { target: { value: '注' } });
+    fireEvent.click(await screen.findByText('注法選項'));
+    expect(screen.getByText(/第一行/)).toHaveClass('whitespace-pre-line');
+  });
+});

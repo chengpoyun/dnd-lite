@@ -134,3 +134,7 @@ npm run dev    # 開發伺服器 http://localhost:3000
 - **測試方式或慣例**：更新 [docs/testing.md](docs/testing.md)。
 - **版本紀錄**：發版或重大變更時更新 [CHANGELOG.md](CHANGELOG.md)。
 - 在 PR 或 Issue 中可提醒：是否需同步更新上述文件。
+
+## 資料出處
+
+能力目錄含有 System Reference Document 5.1 / 5.2 的內容（© Wizards of the Coast LLC，依 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode) 授權；中文翻譯取自灰機 wiki）。

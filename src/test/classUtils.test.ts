@@ -191,9 +191,22 @@ describe('classUtils - D&D 5E 職業工具函數', () => {
       expect(getSubclassesForClass('戰士')).toContain('冠軍')
     })
 
+    it('包含 2024 擴充書的官方子職', () => {
+      expect(getSubclassesForClass('遊蕩者')).toContain('三神門徒')
+      expect(getSubclassesForClass('遊俠')).toContain('凜冬行者')
+      expect(getSubclassesForClass('聖騎士')).toContain('巨靈貴族之誓')
+      expect(getSubclassesForClass('吟遊詩人')).toContain('皓月學院')
+      expect(getSubclassesForClass('術士')).toContain('咒火術法')
+      expect(getSubclassesForClass('奇械師')).toContain('製圖師')
+    })
+
     it('包含暗影領域與黑鋒之誓', () => {
       expect(getSubclassesForClass('牧師')).toContain('暗影領域')
       expect(getSubclassesForClass('聖騎士')).toContain('黑鋒之誓')
+    })
+
+    it('包含圖騰武者道途與狂野魔法道途', () => {
+      expect(getSubclassesForClass('野蠻人')).toEqual(expect.arrayContaining(['圖騰武者道途', '狂野魔法道途']))
     })
 
     it('未知職業回傳空陣列', () => {
