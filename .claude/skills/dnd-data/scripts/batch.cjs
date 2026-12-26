@@ -1,5 +1,5 @@
 // 把產生器留下的待寫摘要清單切成一批批好讀的文字檔
-// node .claude/skills/dnd-data/scripts/batch.cjs item|spell|feat
+// node .claude/skills/dnd-data/scripts/batch.cjs item|spell|feat|race
 const fs = require('fs');
 const { ROOT } = require('./lib.cjs');
 const dir = `${ROOT}/data/import/${process.argv[2]}-build/_raw`;

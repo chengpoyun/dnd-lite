@@ -16219,5 +16219,5050 @@
     "recoveryType": "長休",
     "affectsStats": false,
     "statBonuses": {}
+  },
+  {
+    "name": "人狼裔-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人狼裔-野性撲擊",
+    "nameEn": "Feral Pounce",
+    "description": "你的徒手打擊造成揮砍傷害。自己回合內以攻擊動作徒手打擊命中時，可同時套用傷害與推撞兩種效果；每回合限一次。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人狼裔-尖嘯",
+    "nameEn": "Howl",
+    "description": "以附贈動作嚎叫，15 尺內你指定的生物進行感知豁免（DC 8＋體質調整值＋熟練加值），失敗者攻擊檢定與豁免具有劣勢，直到你下回合開始。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人狼裔-狼人本能",
+    "nameEn": "Werewolf Instincts",
+    "description": "擁有察覺、隱匿或求生熟練（擇一）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類-適應力",
+    "nameEn": "Resourceful",
+    "description": "你獲得英雄激勵（每當你完成長休時）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類-嫻熟",
+    "nameEn": "Skillful",
+    "description": "你自選一個技能並獲得其熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類-多用",
+    "nameEn": "Versatile",
+    "description": "你獲得一個自選的起源專長（參見第五章：專長）。推薦選擇熟習。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "化獸者-野獸本能",
+    "nameEn": "Bestial Instincts",
+    "description": "從特技、運動、威嚇、求生中擇一獲得熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "化獸者-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "化獸者-化形",
+    "nameEn": "Shifting",
+    "description": "以附贈動作化形 1 分鐘（或以附贈動作解除），獲得 2×熟練加值臨時生命值。次數等同熟練加值，完成長休後恢復。化形增益擇一（選擇種族時決定）：\n• 獸皮：臨時生命值再加 1d6，化形期間 AC +1。\n• 長牙：化形時及之後回合可用附贈動作以獠牙徒手打擊，命中造成 1d6＋力量調整值穿刺傷害。\n• 迅捷：速度增加 10 尺；生物在 5 尺內結束回合時，可用反應移動至多 10 尺，不引發藉機攻擊。\n• 獵食：感知檢定具有優勢；你未失能時，30 尺內生物對你的攻擊無法具有優勢。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "幻身靈-幻身靈本能",
+    "nameEn": "Changeling Instincts",
+    "description": "從欺瞞、觀察、威嚇、表演、說服中擇兩項獲得熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "幻身靈-變形",
+    "nameEn": "Shape-Shifter",
+    "description": "以一個動作改變外貌與聲音（膚色、髮長、性別、身高體重，體型可在中型與小型間切換），可偽裝成其他可玩種族，但遊戲數據不變。不能複製沒見過的個體，肢體配置須相同，衣物裝備不變。變形期間魅力檢定具有優勢，直到用一個動作恢復原形。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半血裔-速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為35尺，攀爬速度等同步行速度。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半血裔-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半血裔-蛛行",
+    "nameEn": "Spider Climb",
+    "description": "你有等同速度的攀爬速度。3 級起可在垂直表面和天花板上自由移動，雙手保持空閒。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半血裔-不死之痕",
+    "nameEn": "Trace of Undeath",
+    "description": "你具有黯蝕傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半血裔-吸血啃咬",
+    "nameEn": "Vampiric Bite",
+    "description": "徒手打擊造成傷害時可改用獠牙，造成 1d4＋體質調整值穿刺傷害。對非構裝、非亡靈生物造成此傷害時可擇一增幅：恢復等同該傷害的生命值；或 1 分鐘內下一次屬性檢定或攻擊檢定獲得等同該傷害的加值。增幅次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半身人-勇氣",
+    "nameEn": "Brave",
+    "description": "你在避免或結束恐慌狀態進行的豁免時具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半身人-半身人靈巧",
+    "nameEn": "Halfling Nimbleness",
+    "description": "你可以穿越任何體型比你大的生物所在空間，但你不能在其內停下。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半身人-幸運",
+    "nameEn": "Luck",
+    "description": "當你在D20 檢定中的d20擲出 1 時，你可以重新擲骰，但你必須使用重骰的結果。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半身人-天生善匿",
+    "nameEn": "Naturally Stealthy",
+    "description": "在有比你體型至少比你大 1 級的生物遮蔽你的情況下，你也可以執行躲藏動作。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "巫咒之子-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "巫咒之子-神秘信物",
+    "nameEn": "Eerie Token",
+    "description": "以附贈動作剪下頭髮或指甲製成魔法信物，持續到你完成長休（期間只能有這一個）。\n• 遠程傳信：在信物 10 哩內時，以魔法動作向持有者心靈傳送至多 25 個英文單詞長度的訊息。\n• 遙遠視野：在信物 10 哩內時，以魔法動作透過信物看與聽 1 分鐘（可無需動作結束，失能時中止），結束後信物摧毀。\n另外你始終準備著易容術和妖術，可不耗法術位各施展一次，完成長休後恢復；也能用法術位施展。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "侏儒-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你擁有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "侏儒-侏儒狡黠",
+    "nameEn": "Gnomish Cunning",
+    "description": "你進行的智力、感知、魅力豁免檢定均具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "侏儒-侏儒血系",
+    "nameEn": "Gnomish Lineage",
+    "description": "你屬於一支侏儒血系，並因此獲得了超自然能力。選擇以下選項之一；無論你選擇哪一個，智力、感知、魅力是你使用此特性施展法術的施法能力（在選擇血系時選擇）：\n• 森林侏儒。你知曉次級幻象戲法。你也始終準備著動物交談法術，你可以不消耗法術位施展此法術，次數等於你的熟練加值，完成長休後，你重獲全部已消耗的使用次數。你也可以用任何你擁有的法術位施展那道法術。\n• 岩石侏儒。你知曉修復術和魔法伎倆這兩道戲法。此外，你可以花費 10 分鐘時間，通過施展魔法伎倆法術來創造一個微型發條裝置（AC 為 5，HP 為 1），比如一件玩具、一個打火機、一個音樂盒。當你創造這個設備時，你可以從魔法伎倆戲法中選擇一個效果來決定它的功能；你與其他生物可以使用附贈動作觸碰該裝置來啟動它，此時該裝置就會產生對應的效果。如果選擇的效果存在選項，則在創建時選擇其中一項應用。例如，如果你選擇了法術中的那個點燃與熄滅的效果，你就需要決定設備是用來點火還是熄火的——一臺設備無法同時做到兩個功能。你同時最多擁有三臺這樣的裝置，每一個都會在被創造出來的 8 小時後解體消失。你也可以用操作動作，觸摸你的一臺設備將其拆除。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "波尬-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是類人生物；需要類哥布林身分的先決條件或效果對你適用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "波尬-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "波尬-妖精血統",
+    "nameEn": "Fey Ancestry",
+    "description": "避免或結束魅惑狀態的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "波尬-以小博大",
+    "nameEn": "Fury of the Small",
+    "description": "用攻擊或法術對體型比你大的生物造成傷害時，可追加等同熟練加值的傷害；每回合限一次。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "波尬-迅捷逃逸",
+    "nameEn": "Nimble Escape",
+    "description": "你在自己的回合可以用附贈動作執行撤離或躲藏。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "炎身-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "炎身-火焰抗性",
+    "nameEn": "Fire Resistance",
+    "description": "你具有火焰傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "炎身-烈焰之觸",
+    "nameEn": "Reach to the Blaze",
+    "description": "你知曉戲法燃火術。3 級起可施展燃燒之手，5 級起可不需材料施展火焰刀，各一次，完成長休後恢復；也能用對應環階的法術位施展。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "阿斯莫-天界抗性",
+    "nameEn": "Celestial Resistance",
+    "description": "你具有黯蝕與光耀傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "阿斯莫-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "阿斯莫-治癒之手",
+    "nameEn": "Healing Hands",
+    "description": "以一個魔法動作觸碰一個生物，擲等同熟練加值數量的 d4，該生物恢復總和的生命值；完成長休前限一次。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "阿斯莫-光輝掌者",
+    "nameEn": "Light Bearer",
+    "description": "你知曉戲法光亮術，施法屬性為魅力。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "阿斯莫-天界啟示",
+    "nameEn": "Celestial Revelation",
+    "description": "3 級起，可用附贈動作轉變 1 分鐘（可無需動作提前結束）；完成長休前限一次。你每回合一次，攻擊或法術造成傷害時可追加等同熟練加值的傷害（死靈環繞為黯蝕，其他兩項為光耀）。轉變時擇一：\n• 天堂飛翼：獲得等同速度的飛行速度。\n• 內耀輝光：發出 10 尺明亮光照與再 10 尺微光；你每回合結束時，10 尺內每個生物受到等同熟練加值的光耀傷害。\n• 死靈環繞：雙眼變黑、背生無法飛行的翼。10 尺內看得見你的非盟友須通過魅力豁免（DC 8＋熟練加值＋魅力調整值），否則恐慌到你下回合結束。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "洛溫幻身靈-自我塑形",
+    "nameEn": "Shape Self",
+    "description": "以一個動作把身體重塑成兩足類人或四足野獸的形狀；類人形狀時可穿同體型類人生物的衣物與護甲。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "洛溫幻身靈-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 120 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "洛溫幻身靈-歡樂模仿",
+    "nameEn": "Delightful Imitator",
+    "description": "你擁有表演或欺瞞熟練（擇一）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "洛溫幻身靈-莫測詭移",
+    "nameEn": "Unpredictable Movement",
+    "description": "擲先攻時，只要該次檢定沒有劣勢，就能立即移動一半速度。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "洛溫仙靈-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是精類生物。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "洛溫仙靈-仙靈魔法",
+    "nameEn": "Fairy Magic",
+    "description": "你知曉戲法德魯伊伎倆。3 級起可施展妖火，5 級起可施展變巨/縮小術，各一次，完成長休後恢復；也能用對應環階的法術位施展。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "洛溫仙靈-飛行",
+    "nameEn": "Flight",
+    "description": "你有等同步行速度的飛行速度；穿著中甲或重甲時不能使用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "洛溫仙靈-仙靈血系",
+    "nameEn": "Faerie Lineage",
+    "description": "依出身擇一：洛溫沒有額外特質；暗影荒原獲得 120 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "科拉瓦-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "科拉瓦-妖精血統",
+    "nameEn": "Fey Ancestry",
+    "description": "避免或結束魅惑狀態的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "科拉瓦-妖精贈禮",
+    "nameEn": "Fey Gift",
+    "description": "你知曉戲法交友術；每次完成長休可換成牧師、德魯伊或法師法術列表中的另一個戲法。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "科拉瓦-昏睡抗力",
+    "nameEn": "Lethargy Resilience",
+    "description": "避免或結束昏迷狀態的豁免失敗時可改為成功；使用後要完成 1d4 次長休才能再用。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "科拉瓦-多才多藝",
+    "nameEn": "Skill Versatility",
+    "description": "獲得一項自選技能或工具熟練，每次完成長休時可更換。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "重生者-死裡逃生",
+    "nameEn": "Escaped Death",
+    "description": "你的死亡豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "重生者-永固不朽",
+    "nameEn": "Everlasting",
+    "description": "不會因脫水、飢餓或窒息獲得力竭。不需睡眠，魔法也無法使你入睡；保持清醒靜止 4 小時即可完成長休。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "重生者-往昔學識",
+    "nameEn": "Knowledge from a Past Life",
+    "description": "獲得一項自選技能熟練。屬性檢定失敗時可加擲 1d6，可能轉為成功；次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "重生者-奇異耐性",
+    "nameEn": "Strange Endurance",
+    "description": "從寒冷、黯蝕、毒素中擇一獲得抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你擁有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林-邪魔遺贈",
+    "nameEn": "Fiendish Legacy",
+    "description": "你承載著一份給予了你超自然能力的邪魔遺贈。從邪魔遺贈表格中選擇其一。你獲得該遺贈的 1 級好處。\n當你到達 3 級和 5 級時，你分別學會一道表格上更高級的法術；你時刻準備著這道習得的法術，且可以不消耗法術位施展此法術一次，當你完成一次長休時，你重獲施展該道法術的能力。你也可以用任何你擁有的相應環階法術位施展該道法術。\n邪魔遺贈\n遺贈｜1 級｜3 級｜5 級\n深淵語｜你獲得對毒素傷害的抗性。你習得戲法毒氣噴濺。｜致病射線｜定身術\n幽冥｜你獲得對黯蝕傷害的抗性。你習得戲法顫慄之觸。｜虛假生命｜衰弱射線\n煉獄語｜你獲得對火焰傷害的抗性。你習得戲法火焰箭。｜地獄斥責｜黑暗術",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林-異界存在",
+    "nameEn": "Otherworldly Presence",
+    "description": "你習得戲法奇術。用此特質施展它時，這道法術使用與你的邪魔遺贈特性使用相同的施法屬性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "矮人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你擁有 120 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "矮人-矮人體魄",
+    "nameEn": "Dwarven Resilience",
+    "description": "你具有毒素傷害的抗性。此外，你為避免/結束中毒狀態所做的豁免檢定具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "矮人-矮人剛毅",
+    "nameEn": "Dwarven Toughness",
+    "description": "你的生命值上限加 1，且此後每次升級時再加 1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "矮人-石中精妙",
+    "nameEn": "Stonecunning",
+    "description": "以一個附贈動作，你獲得 60 尺震顫感知，持續 10 分鐘。你必須位於岩石表面上或是觸碰著岩石的表面才能使用此震顫感知，不過其可以是天然的岩石，也可以是加工過的岩石。\n你可以使用此附贈動作的次數等於你的熟練加值，完成長休後你重獲全部已消耗的使用次數。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "歌利亞-速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為35尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "歌利亞-巨人先祖",
+    "nameEn": "Giant Ancestry",
+    "description": "你是巨人的後裔。選擇以下好處之一——它們是來自你祖先的超自然恩惠；你可以使用所選恩惠的次數等於你的熟練加值，完成長休後，你重獲全部已消耗的使用次數。\n• 雲之遠跡（雲巨人）。以一個附贈動作，你可以魔法性地傳送到 30 尺內一處你可見的未佔據空間中。\n• 火之燃燒（火巨人）。當你以攻擊檢定擊中目標並對其造成傷害時，你可以對該目標額外造成1d10火焰傷害。\n• 霜之刺骨（霜巨人）。當你以攻擊檢定擊中目標並對其造成傷害時，你可以對該目標額外造成1d6寒冷傷害，並其速度降低 10 尺，持續至你的下一回合開始。\n• 山之翻撞（山丘巨人）。當你以攻擊檢定擊中一個體型不超過大型的生物並對其造成傷害時，你可以令其陷入倒地狀態。\n• 石之堅韌（石巨人）。當你受到傷害時，你可以用反應擲一枚1d12。此次所受傷害減少擲骰結果 + 你的體質調整值點。\n• 嵐之暴鳴（風暴巨人）。當你被你 60 尺內的生物造成傷害時，你可以使用反應對該生物造成1d8雷鳴傷害。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "歌利亞-大型形態",
+    "nameEn": "Large Form",
+    "description": "從第 5 級開始，你可以用附贈動作將自己體型變為大型（只要你所處的空間大小足夠）。轉變持續 10 分鐘，或者直到你主動結束（無需動作）。在這段時間內，你進行的力量檢定具有優勢，你的速度增加 10 尺。使用此特質後，直到你完成一次長休為止都不能再次使用。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "歌利亞-強力構築",
+    "nameEn": "Powerful Build",
+    "description": "你為讓自己結束受擒狀態所進行的屬性檢定具有優勢。此外，計算自己的載重時，你視為大一級的體型。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你擁有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈-精靈血系",
+    "nameEn": "Elven Lineage",
+    "description": "你屬於一支精靈血系，並因此獲得了超自然能力。從精靈血系表格中選擇其一。你獲得該血系的 1 級好處。\n當你到達 3 級和 5 級時，你分別習得一道表格上更高級的法術；你時刻準備著這道習得的法術，且可以不消耗法術位施展此法術一次，當你完成一次長休時，你重獲施展該道法術的能力。你也可以用任何你擁有的相應環階法術位施展該道法術。\n當你選擇血系時，選擇智力、感知、或魅力之一，該屬性即是你用此特質施展法術時的施法屬性。\n精靈血系\n血系｜1 級｜3 級｜5 級\n卓爾｜你的黑暗視覺提升至 120 尺。你習得戲法舞光術。｜妖火｜黑暗術\n高等精靈｜你知曉戲法魔法伎倆。每當你完成長休時，你可以將它替換為另一道法師法術列表中的戲法。｜偵測魔法｜迷蹤步\n木精靈｜你的速度提升至 35 尺。你知曉戲法德魯伊伎倆。｜大步奔行｜行動無蹤",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈-妖精血統",
+    "nameEn": "Fey Ancestry",
+    "description": "你在進行避免或結束魅惑狀態的豁免時具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈-敏銳感官",
+    "nameEn": "Keen Senses",
+    "description": "你具有觀察、察覺或求生之一技能的熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈-出神",
+    "nameEn": "Trance",
+    "description": "你不需要睡覺，魔法也無法使你陷入睡眠。利用出神冥想，你可以僅用 4 小時完成長休，且在這期間保持意識清醒。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈-精靈血系（洛溫）",
+    "nameEn": "Elven Lineage",
+    "description": "選擇智力、感知或魅力作為施法屬性，並擇一血系：\n• 洛溫：知曉荊棘之鞭（每次完成長休可換成另一個德魯伊戲法）；3 級習得命令術、5 級習得沉默術。\n• 暗影荒原：黑暗視覺提升至 120 尺、知曉點點星芒；3 級習得英雄氣概、5 級習得遺體防腐。\n習得的法術視為已準備，可不耗法術位各施展一次，完成長休後恢復；也能用法術位施展。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "潔英-勇氣",
+    "nameEn": "Brave",
+    "description": "你在避免或結束恐慌狀態進行的豁免時具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "潔英-半身人靈巧",
+    "nameEn": "Halfling Nimbleness",
+    "description": "你可以穿越任何體型比你大的生物所在空間，但你不能在其內停下。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "潔英-幸運",
+    "nameEn": "Luck",
+    "description": "當你在D20 檢定中的d20擲出 1 時，你可以重新擲骰，但你必須使用重骰的結果。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "潔英-天生善匿",
+    "nameEn": "Naturally Stealthy",
+    "description": "在有比你體型至少比你大 1 級的生物遮蔽你的情況下，你也可以執行躲藏動作。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "潔英-潔英血系",
+    "nameEn": "Kithkin Lineage",
+    "description": "依出身擇一：洛溫沒有額外特質；暗影荒原獲得 120 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戰俑-構裝堅韌",
+    "nameEn": "Construct Resilience",
+    "description": "你具有毒素傷害抗性，避免或結束中毒狀態的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戰俑-內嵌防護",
+    "nameEn": "Integrated Protection",
+    "description": "AC +1。你活著時，穿戴的護甲無法違反你的意願被脫下。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "combatStats": {
+        "ac": 1
+      }
+    }
+  },
+  {
+    "name": "戰俑-哨兵式休息",
+    "nameEn": "Sentry's Rest",
+    "description": "不需睡眠，魔法也無法使你入睡；保持靜止 6 小時即可完成長休，期間保持清醒。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戰俑-專業設計",
+    "nameEn": "Specialized Design",
+    "description": "獲得一項自選技能熟練與一項自選工具熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戰俑-不知疲倦",
+    "nameEn": "Tireless",
+    "description": "不會因脫水、飢餓或窒息獲得力竭。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔-龍族血統",
+    "nameEn": "Draconic Ancestry",
+    "description": "你的血脈可以追溯到某種巨龍祖先。從龍族血統表格中選擇一種龍。你選擇的龍種將會影響你的吐息武器和傷害抗性特質，以及你的外表。\n龍族血統\n龍｜傷害類型\n黑｜強酸\n藍｜閃電\n黃銅｜火焰\n青銅｜閃電\n赤銅｜強酸\n金｜火焰\n綠｜毒素\n紅｜火焰\n銀｜寒冷\n白｜寒冷",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔-吐息武器",
+    "nameEn": "Breath Weapon",
+    "description": "每當你在自己回合內進行攻擊動作時，你可以將其中一次攻擊替換為釋放魔法性的能量，覆蓋 15 尺錐狀區域或 30 尺長 5 尺寬的線狀區域（每次吐息時選擇其範圍）。區域內的生物必須進行一次敏捷豁免檢定（DC8+你的體質調整值+你的熟練加值）。豁免失敗的生物受到1d10傷害，傷害類型為你龍族血統特質所選龍種對應的類型。豁免成功的生物只受到一半傷害。此傷害會在你達到特定等級時提升1d10：5 級（2d10），11 級（3d10）和 17 級（4d10）。\n你可以使用此吐息武器的次數等於你的熟練加值，完成一次長休後，你重獲全部已消耗的使用次數。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔-傷害抗性",
+    "nameEn": "Damage Resistance",
+    "description": "根據你龍族血統特質所選龍種，你獲得對應的傷害類型的傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你擁有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔-龍族飛翼",
+    "nameEn": "Draconic Flight",
+    "description": "到達 5 級後，你可以引導體內龍之魔法的能力，讓自己暫時獲得飛行能力。以一個附贈動作，你的後背臨時伸出兩片靈體飛翼，持續 10 分鐘，陷入失能狀態時或你主動收起它時（無需動作）它將提前消失。飛翼存在期間，你獲得飛行速度（等於你的速度）。你的翅膀看起來像是和你吐息武器相同的能量凝聚而成。使用此特質後，直到你完成一次長休為止你都不能再次使用它。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "霜身-冷火魔法",
+    "nameEn": "Cold Fire Magic",
+    "description": "你知曉戲法冷凍射線。3 級習得冰刃、5 級習得火焰刀，始終準備，可不耗法術位各施展一次（完成長休後恢復），也能用法術位施展；以此特性施展的火焰刀改為寒冷傷害。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "霜身-寒冷抗性",
+    "nameEn": "Cold Resistance",
+    "description": "你具有寒冷傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "霜身-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "離夢人-雙重心靈",
+    "nameEn": "Dual Mind",
+    "description": "你的感知與魅力豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "離夢人-精神戒訓",
+    "nameEn": "Mental Discipline",
+    "description": "你具有心靈傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "離夢人-心靈連結",
+    "nameEn": "Mind Link",
+    "description": "你有距離為等級 ×10 尺的心靈感應。以心靈感應交談時，可用一個魔法動作讓對方也能以心靈感應回話 1 小時（或用另一個魔法動作結束）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "離夢人-夢境隔絕",
+    "nameEn": "Severed from Dreams",
+    "description": "你不能成為託夢術的目標。每次完成長休時獲得一項自選技能熟練，持續到下次長休完成。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "獸人-激昂衝鋒",
+    "nameEn": "Adrenaline Rush",
+    "description": "你能用以一個附贈動作執行疾走動作。而當你這麼做時，你還會獲得等同於你熟練加值的臨時生命值。\n你可以使用此特質次數等於你的熟練加值，完成短或長休時，你重獲全部已消耗的使用次數。",
+    "source": "種族",
+    "recoveryType": "短休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "獸人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你擁有 120 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "獸人-堅韌不屈",
+    "nameEn": "Relentless Endurance",
+    "description": "當你生命值降至 0 而沒有立即死亡時，可以改為使生命值降至 1。此特質一經使用，直至完成長休你都無法再次使用。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人馬-速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為40尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人馬-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是精類生物。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人馬-衝鋒",
+    "nameEn": "Charge",
+    "description": "朝目標直線移動至少 30 尺並在同回合以近戰武器命中後，可立即用附贈動作以蹄擊攻擊該目標一次。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人馬-馬體構造",
+    "nameEn": "Equine Build",
+    "description": "計算載重和可推、拉的重量時視為大一級體型。需手腳並用的攀爬對你很困難：攀爬每移動 1 尺要多花 4 尺移動力。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人馬-蹄擊",
+    "nameEn": "Hooves",
+    "description": "你的馬蹄可用於徒手打擊，命中造成 1d6＋力量調整值鈍擊傷害。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人馬-自然親和",
+    "nameEn": "Natural Affinity",
+    "description": "從馴獸、醫術、自然、求生中擇一獲得熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人魚-速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為10尺，游泳速度40尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人魚-水陸兩棲",
+    "nameEn": "Amphibious",
+    "description": "你在空氣和水中都能呼吸。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-守護龍紋人類: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "體質 +2、感知 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "con": 2,
+        "wis": 1
+      }
+    }
+  },
+  {
+    "name": "人類(2014)-守護龍紋人類: 哨戒直覺",
+    "nameEn": "Sentinel's Intuition",
+    "description": "感知（觀察）與感知（察覺）檢定可加擲 1d4。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-守護龍紋人類: 衛護之盾",
+    "nameEn": "Guardian's Shield",
+    "description": "可施展護盾術一次，完成長休後恢復。施法屬性為感知。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-守護龍紋人類: 警戒哨衛",
+    "nameEn": "Vigilant Guardian",
+    "description": "5 尺內看得見的生物被攻擊命中時，可用反應和它交換位置，由你承受該次命中；完成長休前限一次。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-守護龍紋人類: 龍紋法術",
+    "nameEn": "Spells of the Mark",
+    "description": "若你有施法或契約魔法特性，下列法術加入你的職業法術列表：\n1 環：強令對決、虔誠護盾\n2 環：守護之鏈、誠實之域\n3 環：法術反制、防護能量\n4 環：防死結界、信仰守衛\n5 環：畢格比之手",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-畜牧龍紋人類: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "感知 +2；另外從力量、敏捷、體質、智力、魅力中任選1項，各 +1（自行調整）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "wis": 2
+      }
+    }
+  },
+  {
+    "name": "人類(2014)-畜牧龍紋人類: 野性直覺",
+    "nameEn": "Wild Intuition",
+    "description": "感知（馴獸）與智力（自然）檢定可加擲 1d4。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-畜牧龍紋人類: 原初聯結",
+    "nameEn": "Primal Connection",
+    "description": "可不需材料施展化獸為友與動物交談；施展其中任一個後，完成短休或長休前不能再用此特性施展該法術。施法屬性為感知。",
+    "source": "種族",
+    "recoveryType": "短休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-畜牧龍紋人類: 大點而已",
+    "nameEn": "The Bigger They Are",
+    "description": "3 級起，你的化獸為友和動物交談可指定智力 3 以下的野獸或怪物。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-畜牧龍紋人類: 龍紋法術",
+    "nameEn": "Spells of the Mark",
+    "description": "若你有施法或契約魔法特性，下列法術加入你的職業法術列表：\n1 環：化獸為友、動物交談\n2 環：野獸感官、安定心神\n3 環：希望信標、咒喚獸群\n4 環：生命靈光、支配野獸\n5 環：啟蒙術",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-探索龍紋人類: 黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-探索龍紋人類: 獵手直覺",
+    "nameEn": "Hunter's Intuition",
+    "description": "感知（察覺）與感知（求生）檢定可加擲 1d4。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-探索龍紋人類: 探尋魔法",
+    "nameEn": "Finder's Magic",
+    "description": "可施展獵人印記，3 級起加上物件定位術；施展其中任一個後，完成長休前不能再用此特性施展該法術。施法屬性為感知。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-探索龍紋人類: 龍紋法術",
+    "nameEn": "Spells of the Mark",
+    "description": "若你有施法或契約魔法特性，下列法術加入你的職業法術列表：\n1 環：妖火、大步奔行\n2 環：動植物定位術、物件定位術\n3 環：鷹眼術、植物交談\n4 環：預言術、生物定位術\n5 環：問道自然",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-通行龍紋人類: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "敏捷 +2；另外從力量、體質、智力、感知、魅力中任選1項，各 +1（自行調整）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "dex": 2
+      }
+    }
+  },
+  {
+    "name": "人類(2014)-通行龍紋人類: 信使極速",
+    "nameEn": "Courier's Speed",
+    "description": "你的步行速度為 35 尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-通行龍紋人類: 直覺行動",
+    "nameEn": "Intuitive Motion",
+    "description": "敏捷（特技）檢定，或操作、維護陸地載具的屬性檢定，可加擲 1d4。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-通行龍紋人類: 魔法通行",
+    "nameEn": "Magical Passage",
+    "description": "可施展迷蹤步一次，完成長休後恢復。施法屬性為敏捷。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-通行龍紋人類: 龍紋法術",
+    "nameEn": "Spells of the Mark",
+    "description": "若你有施法或契約魔法特性，下列法術加入你的職業法術列表：\n1 環：腳底抹油、跳躍術\n2 環：迷蹤步、行動無蹤\n3 環：閃現術、魅影駒\n4 環：任意門、行動自如\n5 環：傳送法陣",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-創造龍紋人類: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "智力 +2；另外從力量、敏捷、體質、感知、魅力中任選1項，各 +1（自行調整）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "int": 2
+      }
+    }
+  },
+  {
+    "name": "人類(2014)-創造龍紋人類: 工匠直覺",
+    "nameEn": "Artisan's Intuition",
+    "description": "智力（奧術）鑑定，或使用工匠工具的屬性檢定，可加擲 1d4。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-創造龍紋人類: 匠師天賦",
+    "nameEn": "Maker's Gift",
+    "description": "獲得一種自選工匠工具熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-創造龍紋人類: 法術匠人",
+    "nameEn": "Spellsmith",
+    "description": "你知曉戲法修復術。可施展魔化武器，且持續 1 小時、不需專注；完成長休前限一次。施法屬性為智力。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-創造龍紋人類: 龍紋法術",
+    "nameEn": "Spells of the Mark",
+    "description": "若你有施法或契約魔法特性，下列法術加入你的職業法術列表：\n1 環：鑑定術、譚森浮碟術\n2 環：不滅明焰、魔化武器\n3 環：箭如雨下、元素武器\n4 環：鬼斧神工、塑石術\n5 環：造物術",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-變體人類: 技能",
+    "nameEn": "Skills",
+    "description": "獲得一項自選技能熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "人類(2014)-變體人類: 專長",
+    "nameEn": "Feat",
+    "description": "獲得一個自選專長。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "大哥布林-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是類人生物；需要類哥布林身分的先決條件或效果對你適用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "大哥布林-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "大哥布林-妖精血統",
+    "nameEn": "Fey Ancestry",
+    "description": "避免或結束魅惑狀態的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "大哥布林-妖精贈禮",
+    "nameEn": "Fey Gift",
+    "description": "可用附贈動作執行協助，次數等同熟練加值，完成長休後恢復。3 級起每次如此協助時擇一：\n• 好客：你和受助者各獲得 1d6＋熟練加值臨時生命值。\n• 通行：你和受助者步行速度增加 10 尺，直到你下回合開始。\n• 惡意：直到你下回合開始，受助者第一次命中的目標，1 分鐘內下一次攻擊檢定具有劣勢。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "大哥布林-集眾之運",
+    "nameEn": "Fortune from the Many",
+    "description": "攻擊、屬性或豁免檢定失敗時，可加上 30 尺內看得見的盟友數量（最多 +3）。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素裔-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素裔-土元素裔: 地面行走",
+    "nameEn": "Earth Walk",
+    "description": "以步行速度在泥土或地板上移動時，可通過困難地形而不耗費額外移動力。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素裔-土元素裔: 混入大地",
+    "nameEn": "Merge with Stone",
+    "description": "你知曉戲法劍刃防護，可照常施展，或以附贈動作施展（次數等同熟練加值，長休恢復）。5 級起可不需材料施展行動無蹤一次，完成長休後恢復；也能用 2 環以上法術位施展。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素裔-水元素裔: 速度",
+    "nameEn": "Speed",
+    "description": "你有等同步行速度（30 尺）的游泳速度。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素裔-水元素裔: 強酸抗性",
+    "nameEn": "Acid Resistance",
+    "description": "你具有強酸傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素裔-水元素裔: 水陸兩棲",
+    "nameEn": "Amphibious",
+    "description": "你在空氣和水中都能呼吸。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素裔-水元素裔: 呼喚波浪",
+    "nameEn": "Call to the Wave",
+    "description": "你知曉戲法酸液飛濺。3 級起可施展造水術/枯水術，5 級起可不需材料施展水上行走，各一次，完成長休後恢復；也能用對應環階的法術位施展。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素裔-火元素裔: 火焰抗性",
+    "nameEn": "Fire Resistance",
+    "description": "你具有火焰傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素裔-火元素裔: 烈焰之觸",
+    "nameEn": "Reach to the Blaze",
+    "description": "你知曉戲法燃火術。3 級起可施展燃燒之手，5 級起可不需材料施展火焰刀，各一次，完成長休後恢復；也能用對應環階的法術位施展。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素裔-氣元素裔: 速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為35尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素裔-氣元素裔: 無盡氣息",
+    "nameEn": "Unending Breath",
+    "description": "你未失能時可以無限屏住呼吸。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素裔-氣元素裔: 閃電抗性",
+    "nameEn": "Lightning Resistance",
+    "description": "你具有閃電傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "元素裔-氣元素裔: 融入清風",
+    "nameEn": "Mingle with the Wind",
+    "description": "你知曉戲法電爪。3 級起可施展羽落術，5 級起可施展浮空術，皆不需材料、各限一次，完成長休後恢復；也能用對應環階的法術位施展。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "天狗-複製專家",
+    "nameEn": "Expert Duplication",
+    "description": "抄寫或仿造自己或他人的作品時，製作完全相同複製品的屬性檢定具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "天狗-天狗回想",
+    "nameEn": "Kenku Recall",
+    "description": "獲得兩項自選技能熟練。使用你熟練的技能做屬性檢定時，可在擲骰前讓它具有優勢；次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "天狗-擬聲",
+    "nameEn": "Mimicry",
+    "description": "你能精確模仿聽過的聲音（含嗓音）。聽到的生物須通過感知（觀察）檢定（DC 8＋熟練加值＋魅力調整值）才能識破。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "幻身靈(2014)-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是精類生物。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "幻身靈(2014)-變形生物",
+    "nameEn": "Shapechanger",
+    "description": "以一個動作改變外貌與聲音（膚色、髮長、身高體重，體型可在中型與小型間切換），可看起來像其他種族，但遊戲數據不變。不能複製沒見過的個體，基本肢體須相同，衣物裝備不變。維持到你用一個動作恢復原形或死亡。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "牛頭人(2014)-角擊",
+    "nameEn": "Horns",
+    "description": "你的雙角可用於徒手打擊，命中造成 1d6＋力量調整值穿刺傷害。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "牛頭人(2014)-猛抵衝撞",
+    "nameEn": "Goring Rush",
+    "description": "在自己回合執行疾走並移動至少 20 尺後，可立即用附贈動作以角擊進行一次近戰攻擊。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "牛頭人(2014)-角錘",
+    "nameEn": "Hammering Horns",
+    "description": "自己回合中以攻擊動作的近戰攻擊命中生物後，可用附贈動作以角推撞：目標須在 5 尺內且最多比你大一級，力量豁免（DC 8＋熟練加值＋力量調整值）失敗被推離 10 尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "牛頭人(2014)-迷宮追憶",
+    "nameEn": "Labyrinthine Recall",
+    "description": "你永遠知道哪邊是北方；用於導航或追蹤的感知（求生）檢定具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "仙靈-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是精類生物。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "仙靈-仙靈魔法",
+    "nameEn": "Fairy Magic",
+    "description": "你知曉戲法德魯伊伎倆。3 級起可施展妖火，5 級起可施展變巨/縮小術，各一次，完成長休後恢復；也能用對應環階的法術位施展。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "仙靈-飛行",
+    "nameEn": "Flight",
+    "description": "你有等同步行速度的飛行速度；穿著中甲或重甲時不能使用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半羊人-速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為35尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半羊人-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是精類生物。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半羊人-頂撞",
+    "nameEn": "Ram",
+    "description": "你的雙角可用於徒手打擊，命中造成 1d6＋力量調整值鈍擊傷害。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半羊人-魔法抗性",
+    "nameEn": "Magic Resistance",
+    "description": "對抗法術的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半羊人-歡喜之躍",
+    "nameEn": "Mirthful Leaps",
+    "description": "跳遠或跳高時可擲 1d8，距離增加擲出的尺數（立定跳也適用），同樣消耗移動力。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半羊人-貪歡者",
+    "nameEn": "Reveler",
+    "description": "你擁有表演與說服熟練，以及一項自選樂器熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "表演": 1,
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "半血裔(2014)-先祖傳承",
+    "nameEn": "Ancestral Legacy",
+    "description": "若你是從另一種族轉為此血統，可保留原本的技能熟練與攀爬、飛行、游泳速度；若沒有可保留的（或創角即選此血統），改為獲得兩項自選技能熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半血裔(2014)-亡靈本質",
+    "nameEn": "Deathless Nature",
+    "description": "你不需要呼吸。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半血裔(2014)-吸血啃咬",
+    "nameEn": "Vampiric Bite",
+    "description": "獠牙是你熟練的簡易近戰天生武器，攻擊與傷害使用體質調整值，命中造成 1d4 穿刺傷害；你的生命值剩一半以下時，啃咬攻擊具有優勢。命中非構裝、非亡靈生物時可擇一強化：恢復等同穿刺傷害的生命值；或下一次屬性檢定或攻擊檢定獲得等同該傷害的加值。強化次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半身人(2014)-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "敏捷 +2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "dex": 2
+      }
+    }
+  },
+  {
+    "name": "半身人(2014)-速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為25尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半身人(2014)-招待龍紋半身人: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "魅力 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "cha": 1
+      }
+    }
+  },
+  {
+    "name": "半身人(2014)-招待龍紋半身人: 永恆款待",
+    "nameEn": "Ever Hospitable",
+    "description": "魅力（說服）檢定，或使用釀酒工具、廚師工具的屬性檢定，可加擲 1d4。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半身人(2014)-招待龍紋半身人: 掌櫃魔法",
+    "nameEn": "Innkeeper's Magic",
+    "description": "你知曉戲法魔法伎倆。可施展淨化飲食與隱形僕役各一次，完成長休後恢復。施法屬性為魅力。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半身人(2014)-招待龍紋半身人: 龍紋法術",
+    "nameEn": "Spells of the Mark",
+    "description": "若你有施法或契約魔法特性，下列法術加入你的職業法術列表：\n1 環：神莓術、睡眠術\n2 環：援助術、安定心神\n3 環：造糧術、李歐蒙小屋\n4 環：淨化靈光、魔鄧肯私人密室\n5 環：聖居",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半身人(2014)-鬼智半身人: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "感知 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "wis": 1
+      }
+    }
+  },
+  {
+    "name": "半身人(2014)-鬼智半身人: 鬼靈言語",
+    "nameEn": "Silent Speech",
+    "description": "你能與 30 尺內一個生物心靈傳訊（一次一個），對方須和你有共通語言才聽得懂。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半身人(2014)-敦實半身人: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "體質 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "con": 1
+      }
+    }
+  },
+  {
+    "name": "半身人(2014)-敦實半身人: 敦實體魄",
+    "nameEn": "Stout Resilience",
+    "description": "抵抗毒素的豁免具有優勢，並具有毒素傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半身人(2014)-輕足半身人: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "魅力 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "cha": 1
+      }
+    }
+  },
+  {
+    "name": "半身人(2014)-蓮源半身人: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "感知 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "wis": 1
+      }
+    }
+  },
+  {
+    "name": "半身人(2014)-蓮源半身人: 樹林之子",
+    "nameEn": "Child of the Wood",
+    "description": "你知曉戲法德魯伊伎倆。3 級起可施展糾纏術，5 級起可施展荊棘叢生，各一次，完成長休後恢復，且不需任何成分。施法屬性為感知。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半身人(2014)-蓮源半身人: 林行者",
+    "nameEn": "Timberwalk",
+    "description": "追蹤你的屬性檢定具有劣勢；穿越非魔法植物和灌木構成的困難地形不耗額外移動力。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半身人(2014)-醫療龍紋半身人: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "感知 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "wis": 1
+      }
+    }
+  },
+  {
+    "name": "半身人(2014)-醫療龍紋半身人: 醫學直覺",
+    "nameEn": "Medical Intuition",
+    "description": "感知（醫術）檢定，或使用草藥工具的屬性檢定，可加擲 1d4。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半身人(2014)-醫療龍紋半身人: 治癒之觸",
+    "nameEn": "Healing Touch",
+    "description": "可施展療傷術，3 級起加上次級復原術；施展其中任一個後，完成長休前不能再用此特性施展該法術。施法屬性為感知。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半身人(2014)-醫療龍紋半身人: 龍紋法術",
+    "nameEn": "Spells of the Mark",
+    "description": "若你有施法或契約魔法特性，下列法術加入你的職業法術列表：\n1 環：療傷術、治療之語\n2 環：次級復原術、治療禱言\n3 環：活力靈光、團體治療之語\n4 環：淨化靈光、生命靈光\n5 環：高等復原術",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半精靈-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "魅力 +2；另外從力量、敏捷、體質、智力、感知中任選2項，各 +1（自行調整）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "cha": 2
+      }
+    }
+  },
+  {
+    "name": "半精靈-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "得益於你的精靈血系，你在黑暗和微光光照中有著超出常人的視力。在微光光照下，你身邊 60 尺內可以視為等同於明亮光照。而在黑暗中，該範圍內可視為等同於微光光照。你無法在黑暗中分辨顏色，只能看到有灰度的黑白畫面。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半精靈-妖精血統",
+    "nameEn": "Fey Ancestry",
+    "description": "你進行對抗魅惑的豁免時具有優勢，並且不會因魔法效應而陷入睡眠。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半精靈-多才多藝",
+    "nameEn": "Skill Versatility",
+    "description": "你獲得兩項自選技能的熟練項。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半精靈-偵測龍紋半精靈: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "感知 +2；另外從力量、敏捷、體質、智力、魅力中任選1項，各 +1（自行調整）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "wis": 2
+      }
+    }
+  },
+  {
+    "name": "半精靈-偵測龍紋半精靈: 推理直覺",
+    "nameEn": "Deductive Intuition",
+    "description": "智力（調查）與感知（觀察）檢定可加擲 1d4。（取代多才多藝）",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半精靈-偵測龍紋半精靈: 魔法偵測",
+    "nameEn": "Magical Detection",
+    "description": "可施展偵測魔法和偵測毒性和疾病，3 級起加上識破隱形，皆不需材料；施展其中任一個後，完成長休前不能再用此特性施展該法術。施法屬性為感知。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半精靈-偵測龍紋半精靈: 龍紋法術",
+    "nameEn": "Spells of the Mark",
+    "description": "若你有施法或契約魔法特性，下列法術加入你的職業法術列表：\n1 環：偵測善惡、偵測毒性和疾病\n2 環：偵測思想、尋找陷阱\n3 環：鷹眼術、迴避偵測\n4 環：秘法眼、預言術\n5 環：通曉傳奇",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半精靈-暴風龍紋半精靈: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "敏捷 +1、魅力 +2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "dex": 1,
+        "cha": 2
+      }
+    }
+  },
+  {
+    "name": "半精靈-暴風龍紋半精靈: 風騎直覺",
+    "nameEn": "Windwright's Intuition",
+    "description": "敏捷（特技）檢定，或任何使用領航工具的屬性檢定，可加擲 1d4。（取代多才多藝）",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半精靈-暴風龍紋半精靈: 暴風恩惠",
+    "nameEn": "Storm's Boon",
+    "description": "你具有閃電傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半精靈-暴風龍紋半精靈: 逆風行事",
+    "nameEn": "Headwinds",
+    "description": "你知曉戲法舞風術。3 級起可施展造風術一次，完成長休後恢復。施法屬性為魅力。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半精靈-暴風龍紋半精靈: 龍紋法術",
+    "nameEn": "Spells of the Mark",
+    "description": "若你有施法或契約魔法特性，下列法術加入你的職業法術列表：\n1 環：羽落術、雲霧術\n2 環：造風術、浮空術\n3 環：雪雨暴、風牆術\n4 環：咒喚微元素群、操控水體\n5 環：召喚元素（5r）",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半獸人-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "力量 +2、體質 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "str": 2,
+        "con": 1
+      }
+    }
+  },
+  {
+    "name": "半獸人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "得益於你的獸人血統，你在黑暗和微光光照下有超出常人的視力。在微光光照下，你身邊 60 尺內可以視為等同於明亮光照。而在黑暗中，該範圍內可視為等同於微光光照。你無法在黑暗中分辨顏色，只能看到有灰度的黑白畫面。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半獸人-兇惡",
+    "nameEn": "Menacing",
+    "description": "你獲得威嚇技能的熟練項。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "威嚇": 1
+      }
+    }
+  },
+  {
+    "name": "半獸人-堅韌不屈",
+    "nameEn": "Relentless Endurance",
+    "description": "當你生命值降至 0 而沒有立即死亡時，可以改為使生命值降至 1。此特質生效後必須完成一次長休後才能再次生效。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "半獸人-兇蠻攻擊",
+    "nameEn": "Savage Attacks",
+    "description": "使用近戰武器攻擊造成重擊時，你可以額外擲一個該武器的傷害骰，並將其數值加入到重擊的額外傷害中。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "穴蜥人-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "力量 +2、體質 +2、智力 -4、魅力 -4。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "str": 2,
+        "con": 2,
+        "int": -4,
+        "cha": -4
+      }
+    }
+  },
+  {
+    "name": "穴蜥人-變色皮膚",
+    "nameEn": "Chameleon Skin",
+    "description": "躲藏的敏捷（隱匿）檢定具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "穴蜥人-惡臭",
+    "nameEn": "Stench",
+    "description": "非穴蜥人生物在自己回合開始時位於你 5 尺內，須通過 DC 12 體質豁免，否則中毒到其下回合開始；成功者 1 小時內免疫所有穴蜥人的惡臭。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "穴蜥人-日照敏感",
+    "nameEn": "Sunlight Sensitivity",
+    "description": "身處日照下時，攻擊檢定與依賴視覺的感知（察覺）檢定具有劣勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "穴蜥人-天生護甲",
+    "nameEn": "Natural Armor",
+    "description": "你的 AC +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "combatStats": {
+        "ac": 1
+      }
+    }
+  },
+  {
+    "name": "穴蜥人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "吉斯洋基人-星界知識",
+    "nameEn": "Astral Knowledge",
+    "description": "每次完成長休後，獲得一項自選技能熟練，以及一項自選武器或工具熟練（限玩家手冊所列），持續到下次長休完成。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "吉斯洋基人-吉斯洋基靈能",
+    "nameEn": "Githyanki Psionics",
+    "description": "你知曉法師之手（生成的手為隱形）。3 級起可施展跳躍術，5 級起可施展迷蹤步，各一次，完成長休後恢復；也能用對應環階的法術位施展。以此特性施法不需任何成分。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "吉斯洋基人-心靈抗性",
+    "nameEn": "Psychic Resilience",
+    "description": "你具有心靈傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "吉斯澤萊人-吉斯澤萊靈能",
+    "nameEn": "Githzerai Psionics",
+    "description": "你知曉法師之手（生成的手為隱形）。3 級起可施展護盾術，5 級起可施展偵測思想，各一次，完成長休後恢復；也能用對應環階的法術位施展。以此特性施法不需任何成分。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "吉斯澤萊人-精神戒訓",
+    "nameEn": "Mental Discipline",
+    "description": "避免或結束魅惑、恐慌狀態的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "吉斯澤萊人-心靈抗性",
+    "nameEn": "Psychic Resilience",
+    "description": "你具有心靈傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "地底侏儒-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是類人生物；需要侏儒身分的先決條件或效果對你適用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "地底侏儒-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 120 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "地底侏儒-斯涅布力贈禮",
+    "nameEn": "Gift of the Svirfneblin",
+    "description": "3 級起可施展易容術，5 級起可不需材料施展迴避偵測，各一次，完成長休後恢復；也能用對應環階的法術位施展。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "地底侏儒-侏儒魔法抗性",
+    "nameEn": "Gnomish Magic Resistance",
+    "description": "對抗法術的智力、感知、魅力豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "地底侏儒-斯涅布力偽裝",
+    "nameEn": "Svirfneblin Camouflage",
+    "description": "進行敏捷（隱匿）檢定時可使其具有優勢。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "灰矮人-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是類人生物；需要矮人身分的先決條件或效果對你適用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "灰矮人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 120 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "灰矮人-灰矮人魔法",
+    "nameEn": "Duergar Magic",
+    "description": "3 級起可不需材料對自己施展變巨/縮小術，5 級起可對自己施展隱形術，各一次，完成長休後恢復；也能用對應環階的法術位施展。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "灰矮人-矮人體魄",
+    "nameEn": "Dwarven Resilience",
+    "description": "避免或結束中毒狀態的豁免具有優勢，並具有毒素傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "灰矮人-靈能堅韌",
+    "nameEn": "Psionic Fortitude",
+    "description": "避免或結束魅惑、震懾狀態的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "自動侏儒-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是構裝生物。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "自動侏儒-裝甲外殼",
+    "nameEn": "Armored Casing",
+    "description": "未著甲時，你的 AC 為 13＋敏捷調整值。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "自動侏儒-鑄訂成功",
+    "nameEn": "Built for Success",
+    "description": "進行攻擊、屬性或豁免檢定時，可在看到 d20 結果後、效果結算前加擲 1d4 加入檢定。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "自動侏儒-可被再生構造",
+    "nameEn": "Healing Machine",
+    "description": "修復術施展在你身上時，你可以花費一枚生命骰，恢復擲值＋體質調整值的生命值（至少 1）。療傷術、治療之語、團體治療傷勢、團體治療之語與維生術也能對你生效。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "自動侏儒-機械本質",
+    "nameEn": "Mechanical Nature",
+    "description": "你具有毒素傷害抗性、免疫疾病，抵抗麻痺與中毒的豁免具有優勢；不需飲食與呼吸。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "自動侏儒-哨兵式休息",
+    "nameEn": "Sentry's Rest",
+    "description": "長休時以 6 小時靜止的待機狀態代替睡眠，期間反應遲緩但保有意識。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "自動侏儒-專業設計",
+    "nameEn": "Specialized Design",
+    "description": "從玩家手冊中自選兩項工具熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "佛丹人-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "體質 +1、魅力 +2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "con": 1,
+        "cha": 2
+      }
+    }
+  },
+  {
+    "name": "佛丹人-黑血療愈",
+    "nameEn": "Black Blood Healing",
+    "description": "短休結束時花費生命骰擲出 1 或 2 可重擲，須採用新結果。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "佛丹人-有限感應",
+    "nameEn": "Limited Telepathy",
+    "description": "你能與 30 尺內看得見的生物心靈傳訊，不需共通語言，但對方至少要懂一種語言；只能傳遞簡單想法。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "佛丹人-說服力",
+    "nameEn": "Persuasive",
+    "description": "你擁有說服熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "說服": 1
+      }
+    }
+  },
+  {
+    "name": "佛丹人-心靈感應洞悉",
+    "nameEn": "Telepathic Insight",
+    "description": "你的感知與魅力豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "坎德人-無畏",
+    "nameEn": "Fearless",
+    "description": "避免或結束恐慌狀態的豁免具有優勢。該豁免失敗時可改為成功，完成長休前限一次。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "坎德人-坎德天賦",
+    "nameEn": "Kender Curiosity",
+    "description": "從觀察、調查、巧手、隱匿、求生中擇一獲得熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "坎德人-嘲諷",
+    "nameEn": "Taunt",
+    "description": "以附贈動作挑釁 60 尺內聽得見並聽得懂的生物，目標進行感知豁免（DC 8＋熟練加值＋智力、感知或魅力調整值，選擇種族時決定），失敗則到你下回合開始前，對你以外的生物攻擊具有劣勢。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "巫咒之子(2014)-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是精類生物。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "巫咒之子(2014)-先祖傳承",
+    "nameEn": "Ancestral Legacy",
+    "description": "若你是從另一種族轉為此血統，可保留原本的技能熟練與攀爬、飛行、游泳速度；若沒有可保留的（或創角即選此血統），改為獲得兩項自選技能熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "巫咒之子(2014)-神秘信物",
+    "nameEn": "Eerie Token",
+    "description": "以附贈動作取下自己的頭髮、指甲或牙齒製成信物，魔力持續到你完成長休。\n• 心靈傳信：以一個動作向 10 哩內持有信物的生物傳送至多 25 個英文單詞長度的訊息。\n• 遙遠視野：在信物 10 哩內時，以一個動作透過信物看與聽 1 分鐘（可無需動作結束，失能時中止），期間你對本體周圍目盲且耳聾，結束後信物摧毀。\n製作後須完成長休才能再做一個。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "巫咒之子(2014)-巫咒魔法",
+    "nameEn": "Hex Magic",
+    "description": "可施展易容術與妖術各一次，完成長休後恢復；也能用法術位施展。施法屬性為智力、感知或魅力（獲得血統時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "侏儒(2014)-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "智力 +2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "int": 2
+      }
+    }
+  },
+  {
+    "name": "侏儒(2014)-速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為25尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "侏儒(2014)-侏儒狡黠",
+    "nameEn": "Gnome Cunning",
+    "description": "你進行對抗魔法的智力、感知和魅力豁免時具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "侏儒(2014)-抄錄龍紋侏儒: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "魅力 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "cha": 1
+      }
+    }
+  },
+  {
+    "name": "侏儒(2014)-抄錄龍紋侏儒: 天才文員",
+    "nameEn": "Gifted Scribe",
+    "description": "智力（歷史）檢定，或使用書法工具的屬性檢定，可加擲 1d4。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "侏儒(2014)-抄錄龍紋侏儒: 文員洞見",
+    "nameEn": "Scribe's Insight",
+    "description": "你知曉戲法傳訊術。可施展通曉語言一次，完成短休或長休後恢復；3 級起可施展魔嘴術一次，完成長休後恢復。施法屬性為智力。",
+    "source": "種族",
+    "recoveryType": "短休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "侏儒(2014)-抄錄龍紋侏儒: 龍紋法術",
+    "nameEn": "Spells of the Mark",
+    "description": "若你有施法或契約魔法特性，下列法術加入你的職業法術列表：\n1 環：通曉語言、幻術文字\n2 環：動物信使、沉默術\n3 環：短訊術、巧言術\n4 環：秘法眼、困惑術\n5 環：託夢術",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "侏儒(2014)-岩石侏儒: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "體質 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "con": 1
+      }
+    }
+  },
+  {
+    "name": "侏儒(2014)-岩石侏儒: 巧匠學識",
+    "nameEn": "Artificer's Lore",
+    "description": "當你進行關於魔法物品、鍊金物品或是工藝元件的智力（歷史）檢定時，你可以在檢定中加上雙倍的熟練加值，而非你平時的熟練加值。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "侏儒(2014)-岩石侏儒: 修補匠",
+    "nameEn": "Tinker",
+    "description": "你擁有工匠工具（修補工具）的熟練項。使用這些工具，你可以花費 1 小時和 10 金幣價值的材料來製造一個微型發條裝置（AC 5，1 hp）。該裝置在 24 小時後停止運作（除非你花費 1 小時修理以保持裝置運作），或者當你使用動作將其拆解時；此時，你可以回收用於製造它的材料。你最多可以同時擁有三個這樣的啟動裝置。\n製作裝置時，你選擇下列選項之一：\n發條玩具。該玩具是個機械的動物、怪物或人，例如青蛙、老鼠、鳥、龍或者士兵。當被放在地上時，該玩具能在你的回合裡隨機向一個方向移動 5 尺。此外該玩具還會模仿所模擬生物發出聲響。\n打火機。該裝置會產生一小簇火焰，你可以用它來點燃蠟燭、火把或篝火。使用該裝置需要消耗你的動作。\n音樂盒。音樂盒打開時，將以適中的音量奏響固定的一首的歌曲。音樂播放完畢，或音樂盒被關閉時，音樂盒將停止發聲。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "侏儒(2014)-森林侏儒: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "敏捷 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "dex": 1
+      }
+    }
+  },
+  {
+    "name": "侏儒(2014)-森林侏儒: 天生幻術師",
+    "nameEn": "Natural Illusionist",
+    "description": "你知曉戲法次級幻象，施法屬性為智力。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "侏儒(2014)-森林侏儒: 小型野獸交談",
+    "nameEn": "Speak with Small Beasts",
+    "description": "你能用聲音和手勢與小型或更小的野獸進行簡單溝通。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "兔人-野兔敏銳",
+    "nameEn": "Hare-Trigger",
+    "description": "擲先攻時可加上熟練加值。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "兔人-野兔感官",
+    "nameEn": "Leporine Senses",
+    "description": "你擁有察覺熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "兔人-幸運步法",
+    "nameEn": "Lucky Footwork",
+    "description": "敏捷豁免失敗時可用反應加擲 1d4，可能轉為成功；速度為 0 或倒地時不能使用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "兔人-兔子跳",
+    "nameEn": "Rabbit Hop",
+    "description": "以附贈動作跳躍熟練加值 ×5 尺，不引發藉機攻擊；速度須大於 0。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "定製血統-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "從力量、敏捷、體質、智力、感知、魅力中任選1項，各 +2（自行調整）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "定製血統-專長",
+    "nameEn": "Feat",
+    "description": "獲得一個你符合先決條件的自選專長。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "定製血統-可選特徵",
+    "nameEn": "Variable Trait",
+    "description": "擇一：60 尺黑暗視覺，或一項自選技能熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "析米克混生體-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "體質 +2；另外從力量、敏捷、智力、感知、魅力中任選1項，各 +1（自行調整）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "con": 2
+      }
+    }
+  },
+  {
+    "name": "析米克混生體-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "析米克混生體-動物強化",
+    "nameEn": "Animal Enhancement",
+    "description": "1 級擇一，5 級再選一個。\n1 級選項：\n• 蝠鱝滑翔：未失能時墜落高度最多扣 100 尺計算傷害，每下降 1 尺可水平移動 2 尺。\n• 迅捷攀爬：獲得等同步行速度的攀爬速度。\n• 水下適應：可在空氣和水中呼吸，獲得等同步行速度的游泳速度。\n5 級可選上述未選的，或：\n• 擒抱附肢：多兩隻爪或觸手（天生武器），命中造成 1d6＋力量調整值鈍擊傷害，之後可用附贈動作擒抱；也能用一個動作嘗試擒抱。不能精細操作或持用裝備。\n• 甲殼：未著重甲時 AC +1。\n• 噴酸：以一個動作指定 30 尺內看得見的生物或物件，敏捷豁免（DC 8＋體質調整值＋熟練加值）失敗受 2d10 強酸傷害（11 級 3d10、17 級 4d10）。次數等同體質調整值（至少 1），完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "狗頭人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "狗頭人-龍吼",
+    "nameEn": "Draconic Cry",
+    "description": "以附贈動作向 10 尺內的敵人吼叫：直到你下回合開始前，你和盟友對聽得見你的敵人攻擊具有優勢。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "狗頭人-狗頭人遺贈",
+    "nameEn": "Kobold Legacy",
+    "description": "擇一：\n• 機智：從奧術、調查、醫術、巧手、求生中擇一獲得熟練。\n• 逆反：避免或結束恐慌狀態的豁免具有優勢。\n• 龍族術法：從術士法術列表習得一個戲法。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "幽邃盲族-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "力量 +2、魅力 -2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "str": 2,
+        "cha": -2
+      }
+    }
+  },
+  {
+    "name": "幽邃盲族-盲視",
+    "nameEn": "Blindsight",
+    "description": "你沒有眼睛，不會陷入目盲。你能感知 30 尺內的環境（耳聾時只有 10 尺），範圍外視為看不見。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "幽邃盲族-敏銳嗅聽覺",
+    "nameEn": "Keen Hearing and Smell",
+    "description": "依賴聽覺或嗅覺的感知（察覺）檢定具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "幽邃盲族-巖地偽裝",
+    "nameEn": "Stone Camouflage",
+    "description": "在岩地中躲藏的敏捷（隱匿）檢定具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "星界精靈-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是類人生物；需要精靈身分的先決條件或效果對你適用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "星界精靈-星界之火",
+    "nameEn": "Astral Fire",
+    "description": "從舞光術、光亮術、聖火術中擇一戲法習得。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "星界精靈-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "星界精靈-妖精血統",
+    "nameEn": "Fey Ancestry",
+    "description": "避免或結束魅惑狀態的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "星界精靈-敏銳感官",
+    "nameEn": "Keen Senses",
+    "description": "你擁有察覺熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "星界精靈-星光步",
+    "nameEn": "Starlight Step",
+    "description": "以附贈動作傳送到 30 尺內看得見的未被佔據空間。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "星界精靈-星界出神",
+    "nameEn": "Astral Trance",
+    "description": "你不需睡眠，魔法也無法使你入睡；花 4 小時清醒冥想即可完成長休。冥想結束時獲得一項自選技能熟練，以及一項自選武器或工具熟練（限玩家手冊所列），持續到下次長休完成。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "洛卡魚人-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "力量 +2、敏捷 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "str": 2,
+        "dex": 1
+      }
+    }
+  },
+  {
+    "name": "洛卡魚人-速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為30尺，游泳速度30尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "洛卡魚人-天生護甲",
+    "nameEn": "Natural Armor",
+    "description": "未著甲時 AC 為 12＋敏捷調整值；所穿護甲 AC 較低時也可改用此值。盾牌照常加值。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "洛卡魚人-敏銳&矯健",
+    "nameEn": "Observant & Athletic",
+    "description": "你擁有運動與察覺熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1,
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "洛卡魚人-利維坦意志",
+    "nameEn": "Leviathan Will",
+    "description": "抵抗魅惑、恐慌、麻痺、中毒、震懾或入睡的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "洛卡魚人-有限兩棲",
+    "nameEn": "Limited Amphibiousness",
+    "description": "你在空氣和水中都能呼吸，但至少每 4 小時要浸入水中一次，否則開始窒息。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "流漿體-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是泥怪。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "流漿體-無定形",
+    "nameEn": "Amorphous",
+    "description": "沒有攜帶或穿著任何東西時，可擠過窄至 1 寸的空間。發起或脫離擒抱的屬性檢定具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "流漿體-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "流漿體-屏息",
+    "nameEn": "Hold Breath",
+    "description": "你可以屏息 1 小時。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "流漿體-天生堅韌",
+    "nameEn": "Natural Resilience",
+    "description": "你具有強酸與毒素傷害抗性，抵抗中毒的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "流漿體-自我塑形",
+    "nameEn": "Shape Self",
+    "description": "以一個動作重塑身體（頭、1–2 手臂、1–2 腿與臨時手腳，或變回一團）；人形時可穿同體型類人生物的衣物護甲。以附贈動作可伸出或收回寬 6 寸、長 10 尺的偽足，並用它操縱物件、開關門或容器、撿放微型物件；偽足不能攻擊、啟動魔法物品或舉超過 10 磅。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "重生者(2014)-先祖傳承",
+    "nameEn": "Ancestral Legacy",
+    "description": "若你是從另一種族轉為此血統，可保留原本的技能熟練與攀爬、飛行、游泳速度；若沒有可保留的（或創角即選此血統），改為獲得兩項自選技能熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "重生者(2014)-亡靈本質",
+    "nameEn": "Deathless Nature",
+    "description": "• 抵抗疾病與中毒的豁免具有優勢，並具有毒素傷害抗性。\n• 死亡豁免具有優勢。\n• 不需飲食與呼吸。\n• 不需睡眠，魔法無法使你入睡；保持清醒靜止 4 小時即可完成長休。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "重生者(2014)-往昔學識",
+    "nameEn": "Knowledge from a Past Life",
+    "description": "使用技能的屬性檢定可在看到 d20 結果後加擲 1d6。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "哥布林(2014)-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是類人生物；需要類哥布林身分的先決條件或效果對你適用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "哥布林(2014)-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "哥布林(2014)-妖精血統",
+    "nameEn": "Fey Ancestry",
+    "description": "避免或結束魅惑狀態的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "哥布林(2014)-以小博大",
+    "nameEn": "Fury of the Small",
+    "description": "用攻擊或法術對體型比你大的生物造成傷害時，可追加等同熟練加值的傷害；每回合限一次。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "哥布林(2014)-迅捷逃逸",
+    "nameEn": "Nimble Escape",
+    "description": "你在自己的回合可以用附贈動作執行撤離或躲藏。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "哥布林（陰林）-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "敏捷 +2、感知 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "dex": 2,
+        "wis": 1
+      }
+    }
+  },
+  {
+    "name": "哥布林（陰林）-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "哥布林（陰林）-小型野獸交談",
+    "nameEn": "Speak with Small Beasts",
+    "description": "你能用聲音和手勢與小型或更小的野獸進行簡單溝通。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "哥布林（陰林）-迅捷逃逸",
+    "nameEn": "Nimble Escape",
+    "description": "你在自己的回合可以用附贈動作執行撤離或躲藏。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "格龍蛙人-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "敏捷 +2、體質 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "dex": 2,
+        "con": 1
+      }
+    }
+  },
+  {
+    "name": "格龍蛙人-速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為25尺，攀爬速度25尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "格龍蛙人-樹棲警覺",
+    "nameEn": "Arboreal Alertness",
+    "description": "你擁有察覺熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "格龍蛙人-水陸兩棲",
+    "nameEn": "Amphibious",
+    "description": "你在空氣和水中都能呼吸。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "格龍蛙人-中毒免疫",
+    "nameEn": "Poison Immunity",
+    "description": "你免疫毒素傷害與中毒狀態。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "格龍蛙人-毒性皮膚",
+    "nameEn": "Poisonous Skin",
+    "description": "擒抱你或直接接觸你皮膚的生物須通過 DC 12 體質豁免，否則中毒 1 分鐘；不再接觸你後，可在其每回合結束時重新豁免。你也能在用穿刺武器攻擊時塗毒：命中的目標須通過 DC 12 體質豁免，否則受到 2d4 毒素傷害。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "格龍蛙人-立定跳遠",
+    "nameEn": "Standing Leap",
+    "description": "無論是否助跑，你的跳遠可達 25 尺、跳高可達 15 尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "格龍蛙人-依賴水源",
+    "nameEn": "Water Dependency",
+    "description": "若一天內沒有泡在水中至少 1 小時，當天結束時獲得一級力竭；只能靠魔法或泡水 1 小時移除。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "海精靈-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是類人生物；需要精靈身分的先決條件或效果對你適用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "海精靈-速度",
+    "nameEn": "Speed",
+    "description": "你有等同步行速度（30 尺）的游泳速度。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "海精靈-海洋之子",
+    "nameEn": "Child of the Sea",
+    "description": "你在水中和空氣中都能呼吸，並具有寒冷傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "海精靈-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "海精靈-妖精血統",
+    "nameEn": "Fey Ancestry",
+    "description": "避免或結束魅惑狀態的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "海精靈-海洋之友",
+    "nameEn": "Friend of the Sea",
+    "description": "你能向有游泳速度的野獸傳達簡單想法；它們聽得懂，但你不一定明白其回應。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "海精靈-敏銳感官",
+    "nameEn": "Keen Senses",
+    "description": "你擁有察覺熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "海精靈-出神",
+    "nameEn": "Trance",
+    "description": "你不需睡眠，魔法也無法使你入睡；花 4 小時清醒冥想即可完成長休。冥想結束時獲得兩項你沒有的熟練（武器或工具，限玩家手冊所列），持續到下次長休完成。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "啵靈蛙-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "智力 -2、魅力 -2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "int": -2,
+        "cha": -2
+      }
+    }
+  },
+  {
+    "name": "啵靈蛙-速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為20尺，游泳速度40尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "啵靈蛙-水陸兩棲",
+    "nameEn": "Amphibious",
+    "description": "你在空氣和水中都能呼吸。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "啵靈蛙-蛙類交流",
+    "nameEn": "Speak with Frogs and Toads",
+    "description": "說啵靈蛙語時，你能和青蛙、蟾蜍交流簡單概念。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "啵靈蛙-沼澤偽裝",
+    "nameEn": "Swamp Camouflage",
+    "description": "在沼澤地形中進行敏捷（隱匿）檢定具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "啵靈蛙-立定跳遠",
+    "nameEn": "Standing Leap",
+    "description": "無論是否助跑，你的跳遠可達 20 尺、跳高可達 10 尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "寇濤-速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為30尺，游泳速度30尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "寇濤-水陸兩棲",
+    "nameEn": "Amphibious",
+    "description": "你在空氣和水中都能呼吸。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "寇濤-超凡察覺",
+    "nameEn": "Otherworldly Perception",
+    "description": "你能感知 30 尺內隱形或位於乙太位面的生物，並能精確定位正在移動的。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "寇濤-滑溜",
+    "nameEn": "Slippery",
+    "description": "為脫離擒抱而進行的屬性檢定與豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "寇濤-日照敏感",
+    "nameEn": "Sunlight Sensitivity",
+    "description": "身處日照下時，攻擊檢定與依賴視覺的感知（察覺）檢定具有劣勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "寇濤-增強黑暗視覺",
+    "nameEn": "Superior Darkvision",
+    "description": "你有 120 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "梟人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 120 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "梟人-飛行",
+    "nameEn": "Flight",
+    "description": "你有等同步行速度的飛行速度；穿著中甲或重甲時不能使用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "梟人-寂靜之羽",
+    "nameEn": "Silent Feathers",
+    "description": "你擁有隱匿熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "梭螺魚人-速度",
+    "nameEn": "Speed",
+    "description": "你有等同步行速度（30 尺）的游泳速度。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "梭螺魚人-水陸兩棲",
+    "nameEn": "Amphibious",
+    "description": "你在空氣和水中都能呼吸。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "梭螺魚人-控風操水",
+    "nameEn": "Control Air and Water",
+    "description": "可施展雲霧術，3 級起加上造風術，5 級起加上水上行走，各一次，完成長休後恢復；也能用對應環階的法術位施展。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "梭螺魚人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "梭螺魚人-海之使者",
+    "nameEn": "Emissary of the Sea",
+    "description": "你能向有游泳速度的野獸、元素或怪物傳達簡單想法；它們聽得懂，但你不一定明白其回應。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "梭螺魚人-海淵守衛",
+    "nameEn": "Guardian of the Depths",
+    "description": "你具有寒冷傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "蛇人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "蛇人-魔法抗性",
+    "nameEn": "Magic Resistance",
+    "description": "對抗法術的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "蛇人-毒素抗性",
+    "nameEn": "Poison Resilience",
+    "description": "避免或結束中毒狀態的豁免具有優勢，並具有毒素傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "蛇人-巨蛇法術",
+    "nameEn": "Serpentine Spellcasting",
+    "description": "你知曉戲法毒氣噴濺。可無限次施展化獸為友（僅限蛇）。3 級起可施展暗示術一次，完成長休後恢復；也能用 2 環以上法術位施展。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "鳥羽人-飛行",
+    "nameEn": "Flight",
+    "description": "你有等同步行速度的飛行速度；穿著中甲或重甲時不能使用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "鳥羽人-禽爪",
+    "nameEn": "Talons",
+    "description": "你的禽爪可用於徒手打擊，命中造成 1d6＋力量調整值揮砍傷害（取代原本的鈍擊傷害）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "鳥羽人-呼風者",
+    "nameEn": "Wind Caller",
+    "description": "3 級起可不需材料施展造風術，完成長休前限一次；也能用 2 環以上法術位施展。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "喪屍-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "力量 +1、體質 +2、智力 -6、感知 -4、魅力 -4。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "str": 1,
+        "con": 2,
+        "int": -6,
+        "wis": -4,
+        "cha": -4
+      }
+    }
+  },
+  {
+    "name": "喪屍-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是不死生物。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "喪屍-不死堅韌",
+    "nameEn": "Undead Fortitude",
+    "description": "傷害使生命值降到 0 時進行體質豁免（DC 5＋所受傷害），成功改為剩 1 點；光耀傷害或重擊除外。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "喪屍-亡靈本質",
+    "nameEn": "Undead Nature",
+    "description": "你免疫毒素傷害與中毒狀態；不需呼吸、飲食與睡眠。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "喪屍-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林(2014)-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "智力 +1、魅力 +2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "int": 1,
+        "cha": 2
+      }
+    }
+  },
+  {
+    "name": "提夫林(2014)-煉獄抗性",
+    "nameEn": "Hellish Resistance",
+    "description": "你對火焰傷害具有抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林(2014)-地獄遺贈",
+    "nameEn": "Infernal Legacy",
+    "description": "你習得戲法奇術。達到 3 級後，你可以用此特質免費施展一次 2 環版本的地獄斥責。完成一次長休後你重獲以此免費施展這個法術的權利。達到 5 級後，你也可以用此特質免費施展一次黑暗術。完成一次長休後你重獲以此免費施展這個法術的權利。這些法術的施法屬性均為魅力。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林(2014)-巴爾澤布提夫林: 馬拉多米尼之遺贈",
+    "nameEn": "Legacy of Maladomini",
+    "description": "你知曉戲法奇術。3 級起可施展 2 環的致病射線，5 級起可施展瘋狂冠冕，各一次，完成長休後恢復。施法屬性為魅力。（取代地獄遺贈）",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林(2014)-扎瑞爾提夫林: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "力量 +1、魅力 +2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "str": 1,
+        "cha": 2
+      }
+    }
+  },
+  {
+    "name": "提夫林(2014)-扎瑞爾提夫林: 阿弗納斯之遺贈",
+    "nameEn": "Legacy of Avernus",
+    "description": "你知曉戲法奇術。3 級起可施展 2 環的熾焰斬，5 級起可施展印記斬，各一次，完成長休後恢復。施法屬性為魅力。（取代地獄遺贈）",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林(2014)-地獄火提夫林: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "智力 +1；另外從敏捷、魅力中任選1項，各 +2（自行調整）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "int": 1
+      }
+    }
+  },
+  {
+    "name": "提夫林(2014)-地獄火提夫林: 地獄火",
+    "nameEn": "Hellfire",
+    "description": "你知曉戲法奇術。3 級起可施展 2 環的燃燒之手一次，5 級起可施展黑暗術一次，完成長休後恢復。施法屬性為魅力。（取代地獄遺贈）",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林(2014)-地獄遺贈提夫林: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "智力 +1；另外從敏捷、魅力中任選1項，各 +2（自行調整）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "int": 1
+      }
+    }
+  },
+  {
+    "name": "提夫林(2014)-迪斯帕特提夫林: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "敏捷 +1、魅力 +2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "dex": 1,
+        "cha": 2
+      }
+    }
+  },
+  {
+    "name": "提夫林(2014)-迪斯帕特提夫林: 迪斯之遺贈",
+    "nameEn": "Legacy of Dis",
+    "description": "你知曉戲法奇術。3 級起可施展易容術，5 級起可施展偵測思想，各一次，完成長休後恢復。施法屬性為魅力。（取代地獄遺贈）",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林(2014)-飛翼提夫林: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "智力 +1；另外從敏捷、魅力中任選1項，各 +2（自行調整）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "int": 1
+      }
+    }
+  },
+  {
+    "name": "提夫林(2014)-飛翼提夫林: 飛翼",
+    "nameEn": "Winged",
+    "description": "你有蝙蝠翼，未著重甲時擁有 30 尺飛行速度。（取代地獄遺贈）",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林(2014)-格萊西亞提夫林: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "敏捷 +1、魅力 +2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "dex": 1,
+        "cha": 2
+      }
+    }
+  },
+  {
+    "name": "提夫林(2014)-格萊西亞提夫林: 馬爾伯吉之遺贈",
+    "nameEn": "Legacy of Malbolge",
+    "description": "你知曉戲法次級幻象。3 級起可施展易容術，5 級起可施展隱形術，各一次，完成長休後恢復。施法屬性為魅力。（取代地獄遺贈）",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林(2014)-菲爾娜提夫林: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "感知 +1、魅力 +2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "wis": 1,
+        "cha": 2
+      }
+    }
+  },
+  {
+    "name": "提夫林(2014)-菲爾娜提夫林: 弗萊格索斯之遺贈",
+    "nameEn": "Legacy of Phlegethos",
+    "description": "你知曉戲法交友術。3 級起可施展 2 環的魅惑類人，5 級起可施展暗示術，各一次，完成長休後恢復。施法屬性為魅力。（取代地獄遺贈）",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林(2014)-萊維斯圖斯提夫林: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "體質 +1、魅力 +2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "con": 1,
+        "cha": 2
+      }
+    }
+  },
+  {
+    "name": "提夫林(2014)-萊維斯圖斯提夫林: 斯泰吉亞之遺贈",
+    "nameEn": "Legacy of Stygia",
+    "description": "你知曉戲法冷凍射線。3 級起可施展 2 環的黯冰獄鎧，5 級起可施展黑暗術，各一次，完成長休後恢復。施法屬性為魅力。（取代地獄遺贈）",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林(2014)-瑪門提夫林: 彌瑙洛斯之遺贈",
+    "nameEn": "Legacy of Minauros",
+    "description": "你知曉戲法法師之手。3 級起可施展譚森浮碟術一次，完成短休或長休後恢復；5 級起可不需材料施展秘法鎖一次，完成長休後恢復。施法屬性為魅力。（取代地獄遺贈）",
+    "source": "種族",
+    "recoveryType": "短休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林(2014)-墨菲斯托費利斯提夫林: 卡尼亞之遺贈",
+    "nameEn": "Legacy of Cania",
+    "description": "你知曉戲法法師之手。3 級起可施展 2 環的燃燒之手，5 級起可施展火焰刀，各一次，完成長休後恢復。施法屬性為魅力。（取代地獄遺贈）",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "提夫林(2014)-魔鬼之舌提夫林: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "智力 +1；另外從敏捷、魅力中任選1項，各 +2（自行調整）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "int": 1
+      }
+    }
+  },
+  {
+    "name": "提夫林(2014)-魔鬼之舌提夫林: 魔鬼之舌",
+    "nameEn": "Devil's Tongue",
+    "description": "你知曉戲法惡言相加。3 級起可施展 2 環的魅惑類人一次，5 級起可施展注目術一次，完成長休後恢復。施法屬性為魅力。（取代地獄遺贈）",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "斑貓人-速度",
+    "nameEn": "Speed",
+    "description": "你有等同步行速度（30 尺）的攀爬速度。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "斑貓人-貓之利爪",
+    "nameEn": "Cat's Claws",
+    "description": "你的爪子可用於徒手打擊，命中造成 1d6＋力量調整值揮砍傷害。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "斑貓人-貓之天性",
+    "nameEn": "Cat's Talent",
+    "description": "你擁有察覺與隱匿熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "察覺": 1,
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "斑貓人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "斑貓人-貓之迅捷",
+    "nameEn": "Feline Agility",
+    "description": "戰鬥中移動時可讓速度加倍直到回合結束；之後要在某個自己的回合移動 0 尺才能再用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "象族-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "體質 +2、感知 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "con": 2,
+        "wis": 1
+      }
+    }
+  },
+  {
+    "name": "象族-強力構築",
+    "nameEn": "Powerful Build",
+    "description": "計算載重和可推、拉、舉的重量時，你視為大一級體型。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "象族-象之寧靜",
+    "nameEn": "Loxodon Serenity",
+    "description": "抵抗魅惑、恐慌狀態的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "象族-天生護甲",
+    "nameEn": "Natural Armor",
+    "description": "未著甲時 AC 為 12＋體質調整值；所穿護甲 AC 較低時也可改用此值。盾牌照常加值，不能和其他 AC 算法疊加。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "象族-象鼻",
+    "nameEn": "Trunk",
+    "description": "象鼻觸及 5 尺，可舉起力量值 ×5 磅，也能當呼吸管。可用它抬起、放下、握住、推拉物件或生物，開關門或容器，擒抱或徒手打擊；不能用來持武器、盾牌、使用工具或魔法物品，或做姿勢成分。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "象族-敏銳嗅覺",
+    "nameEn": "Keen Smell",
+    "description": "依賴嗅覺的感知（察覺）、感知（求生）、智力（調查）檢定具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "費爾伯格人-費爾伯格人魔法",
+    "nameEn": "Firbolg Magic",
+    "description": "可施展偵測魔法和易容術各一次，完成長休後恢復；也能用對應環階的法術位施展。以此易容術可讓身高增減 3 尺。施法屬性為智力、感知或魅力（選擇種族時決定）。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "費爾伯格人-神隱步",
+    "nameEn": "Hidden Step",
+    "description": "以附贈動作隱形，直到你下回合開始，或你攻擊、擲傷害、迫使他人豁免為止。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "費爾伯格人-強力構築",
+    "nameEn": "Powerful Build",
+    "description": "計算載重和可推、拉、舉的重量時，你視為大一級體型。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "費爾伯格人-獸與葉之語",
+    "nameEn": "Speech of Beast and Leaf",
+    "description": "你能讓野獸和植物理解你的話（你不一定聽得懂回應），影響牠們的魅力檢定具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "雅靈-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是類人生物；需要精靈身分的先決條件或效果對你適用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "雅靈-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "雅靈-妖精血統",
+    "nameEn": "Fey Ancestry",
+    "description": "避免或結束魅惑狀態的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "雅靈-妖精步伐",
+    "nameEn": "Fey Step",
+    "description": "以附贈動作傳送到 30 尺內看得見的未被佔據空間。次數等同熟練加值，完成長休後恢復。3 級起依你當前的季節追加效果（豁免 DC 8＋熟練加值＋智力、感知或魅力調整值，選擇種族時決定）：\n• 秋：傳送後最多兩個 10 尺內看得見的生物進行感知豁免，失敗被你魅惑 1 分鐘（受到你或同伴傷害即結束）。\n• 冬：傳送前 5 尺內一個看得見的生物進行感知豁免，失敗恐慌到你下回合結束。\n• 春：觸碰 5 尺內一個自願生物，改由它傳送到你 30 尺內的位置。\n• 夏：傳送後你選擇的 5 尺內看得見的生物各受到等同熟練加值的火焰傷害。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "雅靈-敏銳感官",
+    "nameEn": "Keen Senses",
+    "description": "你擁有察覺熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "雅靈-出神",
+    "nameEn": "Trance",
+    "description": "你不需睡眠，魔法也無法使你入睡；花 4 小時清醒冥想即可完成長休。冥想結束時可更換季節，並獲得兩項你沒有的熟練（武器或工具，限玩家手冊所列），持續到下次長休完成。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "獅族-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "力量 +1、體質 +2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "str": 1,
+        "con": 2
+      }
+    }
+  },
+  {
+    "name": "獅族-速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為35尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "獅族-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "獅族-爪擊",
+    "nameEn": "Claws",
+    "description": "你的爪子可用於徒手打擊，命中造成 1d4＋力量調整值揮砍傷害。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "獅族-獵手本能",
+    "nameEn": "Hunter's Instincts",
+    "description": "從運動、威嚇、察覺、求生中擇一獲得熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "獅族-畏懼咆哮",
+    "nameEn": "Daunting Roar",
+    "description": "以附贈動作咆哮，指定 10 尺內聽得見你的生物進行感知豁免（DC 8＋熟練加值＋體質調整值），失敗恐慌到你下回合結束；完成短休或長休前限一次。",
+    "source": "種族",
+    "recoveryType": "短休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "矮人(2014)-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "體質 +2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "con": 2
+      }
+    }
+  },
+  {
+    "name": "矮人(2014)-速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為25尺。你的速度不會因穿著重甲而減慢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "矮人(2014)-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你習慣了地下生活，因而在黑暗和微光光照下有著良好的視力 。在微光光照下，你身邊 60 尺內可以視為等同於明亮光照。而在黑暗中，該範圍內可視為等同於微光光照。你無法在黑暗中分辨顏色，只能看到有灰度的黑白畫面。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "矮人(2014)-矮人戰鬥訓練",
+    "nameEn": "Dwarven Combat Training",
+    "description": "你具有戰斧、手斧、輕錘和戰錘的熟練項。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "矮人(2014)-工具熟練",
+    "nameEn": "Tool Proficiency",
+    "description": "你獲得自選一種工匠工具的熟練項：鐵匠工具、釀酒工具或石匠工具。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "矮人(2014)-石中精妙",
+    "nameEn": "Stonecunning",
+    "description": "每當你對一件石製品的起源做智力（歷史）檢定時，你視為具有歷史技能的熟練項，並可以在檢定中加上雙倍的熟練加值，而非你平時的熟練加值。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "矮人(2014)-山地矮人: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "力量 +2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "str": 2
+      }
+    }
+  },
+  {
+    "name": "矮人(2014)-山地矮人: 矮人護甲訓練",
+    "nameEn": "Dwarven Armor Training",
+    "description": "你擁有輕甲和中甲熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "矮人(2014)-丘陵矮人: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "感知 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "wis": 1
+      }
+    }
+  },
+  {
+    "name": "矮人(2014)-警戒龍紋矮人: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "智力 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "int": 1
+      }
+    }
+  },
+  {
+    "name": "矮人(2014)-警戒龍紋矮人: 御護直覺",
+    "nameEn": "Warder's Intuition",
+    "description": "智力（調查）檢定，或使用盜賊工具的屬性檢定，可加擲 1d4。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "矮人(2014)-警戒龍紋矮人: 緘守封護",
+    "nameEn": "Wards and Seals",
+    "description": "可施展警報術與法師護甲，3 級起加上秘法鎖，皆不需材料；施展其中任一個後，完成長休前不能再用此特性施展該法術。施法屬性為智力。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "矮人(2014)-警戒龍紋矮人: 龍紋法術",
+    "nameEn": "Spells of the Mark",
+    "description": "若你有施法或契約魔法特性，下列法術加入你的職業法術列表：\n1 環：警報術、黯冰獄鎧\n2 環：秘法鎖、敲擊術\n3 環：守衛刻文、防護法陣\n4 環：李歐蒙秘藏箱、魔鄧肯忠犬\n5 環：防活物護罩",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "詰弗人-速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為30尺，游泳速度等同步行速度。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "詰弗人-星界火花",
+    "nameEn": "Astral Spark",
+    "description": "用簡易或軍用武器命中時，可追加等同熟練加值的力場傷害；每回合限一次。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "詰弗人-槍械精通",
+    "nameEn": "Firearms Mastery",
+    "description": "你擁有所有槍械熟練，無視槍械的裝填屬性；用槍械攻擊超過常規射程（仍在最大射程內）的目標時沒有劣勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "詰弗人-河馬體格",
+    "nameEn": "Hippo Build",
+    "description": "力量屬性檢定與力量豁免具有優勢；計算載重和推、拉、抬的重量時視為大一級體型。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "歌利亞(2014)-小型巨人",
+    "nameEn": "Little Giant",
+    "description": "你擁有運動熟練；計算載重和可推、拉、舉的重量時視為大一級體型。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "運動": 1
+      }
+    }
+  },
+  {
+    "name": "歌利亞(2014)-生於高山",
+    "nameEn": "Mountain Born",
+    "description": "你具有寒冷傷害抗性，並天生適應高海拔（包括超過 20,000 尺）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "歌利亞(2014)-石之堅韌",
+    "nameEn": "Stone's Endurance",
+    "description": "受到傷害時可用反應擲 1d12＋體質調整值，減少等量傷害。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "熊哥布林-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是類人生物；需要類哥布林身分的先決條件或效果對你適用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "熊哥布林-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "熊哥布林-妖精血統",
+    "nameEn": "Fey Ancestry",
+    "description": "避免或結束魅惑狀態的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "熊哥布林-長肢",
+    "nameEn": "Long-Limbed",
+    "description": "你在自己回合進行近戰攻擊時，觸及距離增加 5 尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "熊哥布林-強力構築",
+    "nameEn": "Powerful Build",
+    "description": "計算載重和可推、拉、舉的重量時，你視為大一級體型。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "熊哥布林-隱秘",
+    "nameEn": "Sneaky",
+    "description": "你擁有隱匿熟練，並且不需擠身就能通過、停留在小型生物大小的空間。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "隱匿": 1
+      }
+    }
+  },
+  {
+    "name": "熊哥布林-突襲攻擊",
+    "nameEn": "Surprise Attack",
+    "description": "攻擊命中本場戰鬥中尚未行動過的生物時，該目標額外受到 2d6 傷害。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈(2014)-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "敏捷 +2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "dex": 2
+      }
+    }
+  },
+  {
+    "name": "精靈(2014)-敏銳感官",
+    "nameEn": "Keen Senses",
+    "description": "你擁有察覺技能的熟練項。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "精靈(2014)-木精靈: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "感知 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "wis": 1
+      }
+    }
+  },
+  {
+    "name": "精靈(2014)-木精靈: 精靈武器訓練",
+    "nameEn": "Elf Weapon Training",
+    "description": "你擁有長劍、短劍、短弓和長弓熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈(2014)-木精靈: 輕捷步伐",
+    "nameEn": "Fleet of Foot",
+    "description": "你的基礎步行速度為 35 尺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈(2014)-木精靈: 荒野隱蔽",
+    "nameEn": "Mask of the Wild",
+    "description": "只要被樹叢、大雨、落雪、霧氣等自然現象輕度遮蔽，就能嘗試躲藏。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈(2014)-卓爾精靈: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "魅力 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "cha": 1
+      }
+    }
+  },
+  {
+    "name": "精靈(2014)-卓爾精靈: 增強黑暗視覺",
+    "nameEn": "Superior Darkvision",
+    "description": "你有 120 尺黑暗視覺。（取代黑暗視覺）",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈(2014)-卓爾精靈: 日照敏感",
+    "nameEn": "Sunlight Sensitivity",
+    "description": "你、目標或要察覺的事物處於陽光直射下時，攻擊檢定與依賴視覺的感知（察覺）檢定具有劣勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈(2014)-卓爾精靈: 卓爾魔法",
+    "nameEn": "Drow Magic",
+    "description": "你知曉戲法舞光術。3 級起可施展妖火，5 級起可施展黑暗術，各一次，完成長休後恢復。施法屬性為魅力。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈(2014)-卓爾精靈: 卓爾武器訓練",
+    "nameEn": "Drow Weapon Training",
+    "description": "你擁有刺劍、短劍和手弩熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈(2014)-高等精靈: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "智力 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "int": 1
+      }
+    }
+  },
+  {
+    "name": "精靈(2014)-高等精靈: 精靈武器訓練",
+    "nameEn": "Elf Weapon Training",
+    "description": "你擁有長劍、短劍、短弓和長弓的熟練項。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈(2014)-高等精靈: 戲法",
+    "nameEn": "Cantrip",
+    "description": "你習得一個從法師法術列表中選擇的戲法。其施法屬性為智力。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈(2014)-高等精靈: 額外語言",
+    "nameEn": "Extra Language",
+    "description": "你能說、讀、寫一門額外的自選語言。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈(2014)-陰影龍紋精靈: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "魅力 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "cha": 1
+      }
+    }
+  },
+  {
+    "name": "精靈(2014)-陰影龍紋精靈: 狡黠直覺",
+    "nameEn": "Cunning Intuition",
+    "description": "魅力（表演）與敏捷（隱匿）檢定可加擲 1d4。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈(2014)-陰影龍紋精靈: 陰影塑形",
+    "nameEn": "Shape Shadows",
+    "description": "你知曉戲法次級幻象。3 級起可施展隱形術一次，完成長休後恢復。施法屬性為魅力。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈(2014)-陰影龍紋精靈: 龍紋法術",
+    "nameEn": "Spells of the Mark",
+    "description": "若你有施法或契約魔法特性，下列法術加入你的職業法術列表：\n1 環：易容術、無聲幻影\n2 環：黑暗術、行動無蹤\n3 環：鷹眼術、高等幻影\n4 環：高等隱形術、幻景\n5 環：假象術",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈(2014)-蒼白精靈: 屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "感知 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "wis": 1
+      }
+    }
+  },
+  {
+    "name": "精靈(2014)-蒼白精靈: 敏銳感官",
+    "nameEn": "Incisive Sense",
+    "description": "智力（調查）與感知（觀察）檢定具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "精靈(2014)-蒼白精靈: 織月者的祝福",
+    "nameEn": "Blessing of the Moon Weaver",
+    "description": "你知曉戲法光亮術。3 級起可施展睡眠術，5 級起可施展隱形術（僅限自身），各一次，完成長休後恢復，且不需材料。施法屬性為感知。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "維多肯-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "智力 +2、感知 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "int": 2,
+        "wis": 1
+      }
+    }
+  },
+  {
+    "name": "維多肯-維多肯式冷靜",
+    "nameEn": "Vedalken Dispassion",
+    "description": "你的智力、感知、魅力豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "維多肯-不倦精準",
+    "nameEn": "Tireless Precision",
+    "description": "從奧術、歷史、調查、醫術、表演、巧手中擇一技能熟練，並獲得一種自選工具熟練。使用這兩者做屬性檢定時加擲 1d4。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "維多肯-臨時兩棲",
+    "nameEn": "Partially Amphibious",
+    "description": "可透過皮膚在水下呼吸最多 1 小時；用滿時限後，完成長休前不能再用。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "蜥蜴人-速度",
+    "nameEn": "Speed",
+    "description": "你有等同步行速度（30 尺）的游泳速度。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "蜥蜴人-啃咬",
+    "nameEn": "Bite",
+    "description": "你的啃咬可用於徒手打擊，命中造成 1d6＋力量調整值揮砍傷害。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "蜥蜴人-屏息",
+    "nameEn": "Hold Breath",
+    "description": "你可以屏息最多 15 分鐘。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "蜥蜴人-飢渴之喉",
+    "nameEn": "Hungry Jaws",
+    "description": "以附贈動作發動一次特殊啃咬攻擊，命中時除正常傷害外你獲得等同熟練加值的臨時生命值。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "蜥蜴人-天生護甲",
+    "nameEn": "Natural Armor",
+    "description": "未著甲時 AC 為 13＋敏捷調整值；所穿護甲 AC 較低時也可改用此值。盾牌照常加值。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "蜥蜴人-自然直覺",
+    "nameEn": "Nature's Intuition",
+    "description": "從馴獸、醫術、自然、察覺、隱匿、求生中擇兩項獲得熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "影靈-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是類人生物；需要精靈身分的先決條件或效果對你適用。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "影靈-鴉後祝福",
+    "nameEn": "Blessing of the Raven Queen",
+    "description": "以附贈動作傳送到 30 尺內看得見的未被佔據空間；次數等同熟練加值，完成長休後恢復。3 級起傳送後到你下回合開始前呈半透明，並對所有傷害具有抗性。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "影靈-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "影靈-妖精血統",
+    "nameEn": "Fey Ancestry",
+    "description": "避免或結束魅惑狀態的豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "影靈-敏銳感官",
+    "nameEn": "Keen Senses",
+    "description": "你擁有察覺熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "skillProficiency": {
+        "察覺": 1
+      }
+    }
+  },
+  {
+    "name": "影靈-黯蝕抗性",
+    "nameEn": "Necrotic Resistance",
+    "description": "你具有黯蝕傷害抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "影靈-出神",
+    "nameEn": "Trance",
+    "description": "你不需睡眠，魔法也無法使你入睡；花 4 小時清醒冥想即可完成長休。冥想結束時獲得兩項你沒有的熟練（武器或工具，限玩家手冊所列），持續到下次長休完成。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "骷髏-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "敏捷 +2、智力 -4、魅力 -4。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "dex": 2,
+        "int": -4,
+        "cha": -4
+      }
+    }
+  },
+  {
+    "name": "骷髏-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是不死生物。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "骷髏-脆弱骨骼",
+    "nameEn": "Brittle Bones",
+    "description": "你對鈍擊傷害易傷。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "骷髏-亡靈本質",
+    "nameEn": "Undead Nature",
+    "description": "你免疫毒素傷害、力竭與中毒狀態；不需呼吸、飲食與睡眠。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "骷髏-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戰俑(2014)-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "體質 +2；另外從力量、敏捷、智力、感知、魅力中任選1項，各 +1（自行調整）。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "con": 2
+      }
+    }
+  },
+  {
+    "name": "戰俑(2014)-構裝堅韌",
+    "nameEn": "Constructed Resilience",
+    "description": "• 抵抗中毒的豁免具有優勢，並具有毒素傷害抗性。\n• 不需飲食與呼吸。\n• 免疫疾病。\n• 不需睡眠，魔法無法使你入睡。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "戰俑(2014)-內嵌防護",
+    "nameEn": "Integrated Protection",
+    "description": "• AC +1。\n• 只能穿你熟練的護甲；穿脫護甲（盾牌除外）各需 1 小時融入或分離，期間保持接觸，可同時休息。\n• 你活著時，融入的護甲無法違反你的意願被脫下。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "combatStats": {
+        "ac": 1
+      }
+    }
+  },
+  {
+    "name": "龍裔(2014)-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "力量 +2、魅力 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "str": 2,
+        "cha": 1
+      }
+    }
+  },
+  {
+    "name": "龍裔(2014)-龍族血統",
+    "nameEn": "Draconic Ancestry",
+    "description": "你有龍族血統。從龍族血統表中選擇一種類型的龍。並基於所選龍種，決定你吐息的形式和具有的傷害抗性。\n龍族血統\n龍｜傷害類型｜吐息武器\n黑｜強酸｜30 尺長 5 尺寬，線狀（敏捷豁免)\n藍｜閃電｜30 尺長 5 尺寬，線狀（敏捷豁免)\n黃銅｜火焰｜30 尺長 5 尺寬，線狀（敏捷豁免)\n青銅｜閃電｜30 尺長 5 尺寬，線狀（敏捷豁免)\n赤銅｜強酸｜30 尺長 5 尺寬，線狀（敏捷豁免)\n金｜火焰｜15 尺，錐狀（敏捷豁免）\n綠｜毒素｜15 尺，錐狀（體質豁免）\n紅｜火焰｜15 尺，錐狀（敏捷豁免）\n銀｜寒冷｜15 尺，錐狀（體質豁免）\n白｜寒冷｜15 尺，錐狀（體質豁免）",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔(2014)-吐息武器",
+    "nameEn": "Breath Weapon",
+    "description": "你可以使用動作呼出破壞性的能量。你的龍族血統決定了吐息的範圍、形狀以及其傷害類型。\n使用吐息時，你吐息範圍內的每個生物都必須進行一次豁免，其豁免類型取決於你的龍族血統。該豁免的 DC 等於 8＋你的體質調整值＋你的熟練加值。豁免失敗者將受到2d6點傷害。豁免成功則傷害減半。其傷害值在 6 級時增加到3d6，11 級增加到4d6，16 級增加到5d6。\n使用吐息武器後，你必須完成一次長休或短休後才能再次使用。",
+    "source": "種族",
+    "recoveryType": "短休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔（色彩）-色彩血統",
+    "nameEn": "Chromatic Ancestry",
+    "description": "擇一色彩龍血統，決定你其他特性的傷害類型：黑＝強酸、藍＝閃電、綠＝毒素、紅＝火焰、白＝寒冷。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔（色彩）-吐息武器",
+    "nameEn": "Breath Weapon",
+    "description": "攻擊動作中可將一次攻擊換成吐息：長 30 尺、寬 5 尺直線，範圍內生物進行敏捷豁免（DC 8＋體質調整值＋熟練加值），失敗受 1d10 你血統類型的傷害，成功減半。5／11／17 級時為 2d10／3d10／4d10。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔（色彩）-龍族抗性",
+    "nameEn": "Draconic Resistance",
+    "description": "你具有血統傷害類型的抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔（色彩）-色彩守護",
+    "nameEn": "Chromatic Warding",
+    "description": "5 級起，以一個動作獲得對血統傷害類型的免疫，持續 1 分鐘；完成長休前限一次。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔（金屬）-金屬血統",
+    "nameEn": "Metallic Ancestry",
+    "description": "擇一金屬龍血統，決定你其他特性的傷害類型：黃銅＝火焰、青銅＝閃電、赤銅＝強酸、金＝火焰、銀＝寒冷。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔（金屬）-吐息武器",
+    "nameEn": "Breath Weapon",
+    "description": "攻擊動作中可將一次攻擊換成 15 尺錐形吐息，範圍內生物進行敏捷豁免（DC 8＋體質調整值＋熟練加值），失敗受 1d10 你血統類型的傷害，成功減半。5／11／17 級時為 2d10／3d10／4d10。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔（金屬）-龍族抗性",
+    "nameEn": "Draconic Resistance",
+    "description": "你具有血統傷害類型的抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔（金屬）-金屬吐息武器",
+    "nameEn": "Metallic Breath Weapon",
+    "description": "5 級起獲得第二種吐息：攻擊動作中可將一次攻擊換成 15 尺錐形氣體（豁免 DC 8＋體質調整值＋熟練加值），擇一：\n• 衰弱吐息：體質豁免失敗者失能到你下回合開始。\n• 斥力吐息：力量豁免失敗者被推離 20 尺並倒地。\n完成長休前限一次。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔（寶石）-寶石血統",
+    "nameEn": "Gem Ancestry",
+    "description": "擇一寶石龍血統，決定你其他特性的傷害類型：紫水晶＝力場、水晶＝光耀、翡翠＝心靈、藍寶石＝雷鳴、黃玉＝黯蝕。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔（寶石）-吐息武器",
+    "nameEn": "Breath Weapon",
+    "description": "攻擊動作中可將一次攻擊換成 15 尺錐形吐息，範圍內生物進行敏捷豁免（DC 8＋體質調整值＋熟練加值），失敗受 1d10 你血統類型的傷害，成功減半。5／11／17 級時為 2d10／3d10／4d10。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔（寶石）-龍族抗性",
+    "nameEn": "Draconic Resistance",
+    "description": "你具有血統傷害類型的抗性。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔（寶石）-靈能心智",
+    "nameEn": "Psionic Mind",
+    "description": "你能與 30 尺內看得見的生物心靈傳訊；不需懂其語言，但對方至少要懂一種語言。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龍裔（寶石）-寶石之翼",
+    "nameEn": "Gem Flight",
+    "description": "5 級起，以附贈動作顯現幽光翅膀 1 分鐘，獲得等同步行速度的飛行速度並可懸浮；完成長休前限一次。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龜人-爪擊",
+    "nameEn": "Claws",
+    "description": "你的爪子可用於徒手打擊，命中造成 1d6＋力量調整值揮砍傷害。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龜人-屏息",
+    "nameEn": "Hold Breath",
+    "description": "你可以屏息最多 1 小時。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龜人-天生護甲",
+    "nameEn": "Natural Armor",
+    "description": "你的基礎 AC 為 17（不計敏捷調整值）。不能穿輕、中、重甲，但可用盾牌加值。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龜人-自然直覺",
+    "nameEn": "Nature's Intuition",
+    "description": "從馴獸、醫術、自然、察覺、隱匿、求生中擇一獲得熟練。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "龜人-龜殼防禦",
+    "nameEn": "Shell Defense",
+    "description": "以一個動作縮進殼內：AC +4，力量與體質豁免具有優勢；期間倒地、速度 0、敏捷豁免劣勢、不能用反應，唯一能做的是以附贈動作出殼。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "螳螂人-生物類型",
+    "nameEn": "Creature Type",
+    "description": "你是怪物。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "螳螂人-變色甲殼",
+    "nameEn": "Chameleon Carapace",
+    "description": "未著甲時 AC 為 13＋敏捷調整值。以一個動作改變甲殼顏色融入環境，在該環境躲藏的敏捷（隱匿）檢定具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "螳螂人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "螳螂人-副臂",
+    "nameEn": "Secondary Arms",
+    "description": "你有兩隻較小的副臂，可操縱物件、開關門或容器、撿放微型物件，或持用一把輕型武器。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "螳螂人-無眠",
+    "nameEn": "Sleepless",
+    "description": "你不需睡眠，長休時可保持清醒，但仍須避免劇烈活動才能獲得休息效益。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "螳螂人-螳螂人心靈感應",
+    "nameEn": "Thri-kreen Telepathy",
+    "description": "沒有魔法協助時你只能說斯里克林語，改以心靈感應傳達想法：對象為 120 尺內看得見的自願生物，不需共通語言但對方至少要懂一種語言。距離超過、任一方失能或主動切斷（無需動作）時結束。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "離夢人(2014)-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "感知 +2、魅力 +1。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "wis": 2,
+        "cha": 1
+      }
+    }
+  },
+  {
+    "name": "離夢人(2014)-雙重心靈",
+    "nameEn": "Dual Mind",
+    "description": "你的感知豁免具有優勢。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "離夢人(2014)-心靈連結",
+    "nameEn": "Mind Link",
+    "description": "你能和等級 ×10 尺內看得見的生物心靈傳訊，不需共通語言，但對方至少要懂一種語言。傳訊時可用一個動作讓它也能對你傳訊 1 小時（或用一個動作結束）；它須看得見你且在範圍內，同時只能賦予一個生物。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "離夢人(2014)-夢境隔絕",
+    "nameEn": "Severed from Dreams",
+    "description": "你睡覺時不作夢，因此免疫需要你作夢的法術和魔法效應（如託夢術）；仍會受睡眠術等使人入睡的效應影響。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "獸人(2014)-激昂衝鋒",
+    "nameEn": "Adrenaline Rush",
+    "description": "可用附贈動作疾走，並獲得等同熟練加值的臨時生命值。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "獸人(2014)-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "獸人(2014)-強力構築",
+    "nameEn": "Powerful Build",
+    "description": "計算載重和可推、拉、舉的重量時，你視為大一級體型。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "鼯猴人-速度",
+    "nameEn": "Speed",
+    "description": "你的步行速度為30尺，攀爬速度等同步行速度。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "鼯猴人-巧足",
+    "nameEn": "Dexterous Feet",
+    "description": "以附贈動作用腳操縱一個物件、開關門或容器，或撿起、放下微型物件。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "鼯猴人-滑翔",
+    "nameEn": "Glide",
+    "description": "從至少 10 尺高處墜落時，可用反應展開翼膜，朝任意方向水平滑行等同步行速度的距離，並且不受墜落傷害。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "鼯猴人-哈多茲閃避",
+    "nameEn": "Hadozee Dodge",
+    "description": "受到傷害時可用反應擲 1d6＋熟練加值，減少等量傷害（最低 0）。次數等同熟練加值，完成長休後恢復。",
+    "source": "種族",
+    "recoveryType": "長休",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "鬣狗人-屬性加值",
+    "nameEn": "Ability Score Increase",
+    "description": "力量 +2、智力 -2。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": true,
+    "statBonuses": {
+      "abilityScores": {
+        "str": 2,
+        "int": -2
+      }
+    }
+  },
+  {
+    "name": "鬣狗人-啃咬",
+    "nameEn": "Bite",
+    "description": "你的啃咬可用於徒手打擊，命中造成 1d4＋力量調整值穿刺傷害。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "鬣狗人-黑暗視覺",
+    "nameEn": "Darkvision",
+    "description": "你有 60 尺黑暗視覺。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
+  },
+  {
+    "name": "鬣狗人-橫行",
+    "nameEn": "Rampage",
+    "description": "在自己回合用近戰攻擊將一個生物的生命值降到 0 時，可用附贈動作移動至多一半速度並進行一次啃咬攻擊。",
+    "source": "種族",
+    "recoveryType": "常駐",
+    "affectsStats": false,
+    "statBonuses": {}
   }
 ]
