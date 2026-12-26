@@ -91,3 +91,14 @@ document.body.replaceChildren(box); JSON.stringify(found)
 | `tablecheck.cjs` | 表格條目逐格比對 `classTableGroups`（剩下的 DIFF 多半是寫法不同，逐一看） |
 
 `data/import/` 裡舊的 `update.txt`、`abilities.txt`、`build.cjs` 可能是改寫前的全文版本，不要套用或重跑；要用 `apply.cjs` 就寫新的 `update.txt`。
+
+## 自動學習用的欄位（使用者 2026-12-26）
+
+新增職業能力時一併填。app 在改職業／等級／子職業後依這些自動學會（`utils/autoLearn.ts`）。
+
+- 名稱格式 `職業: 能力 (N級)`、`職業-子職: 能力 (N級)`（2014 版加 `(2014)`）就是取得條件；格式不符的不會自動學。
+- `grantedBy`：名稱沒標等級的能力（魔獸）用它指定職業、子職、等級。選用替換特性和自選的祈喚／戰技不填。
+- `replaces`：取代掉的原職業能力名稱。
+- `uses`：有次數限制的能力必填。固定數字、`{byLevel}`、`{ability,min,mult?,plus?}`、`{proficiency:true}`、`{perLevel,plus?}`；
+  0 代表共用引導神力或法術位、沒有自己的次數。靈能骰這類短休只回一部分的標長休。
+

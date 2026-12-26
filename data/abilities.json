@@ -98,7 +98,18 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "cha",
+      "min": 1,
+      "plus": 1
+    },
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "黑鋒之誓",
+      "level": 1
+    },
+    "replaces": "聖騎士: 聖療 (1級)"
   },
   {
     "name": "死亡騎士-符文斬",
@@ -107,7 +118,14 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1,
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "黑鋒之誓",
+      "level": 2
+    },
+    "replaces": "聖騎士: 聖武斬 (2級)"
   },
   {
     "name": "死亡騎士-黑鋒之誓法術",
@@ -116,7 +134,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "黑鋒之誓",
+      "level": 3
+    }
   },
   {
     "name": "死亡騎士-符文鑄造",
@@ -125,7 +148,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "黑鋒之誓",
+      "level": 3
+    }
   },
   {
     "name": "死亡騎士-符能",
@@ -134,7 +162,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "黑鋒之誓",
+      "level": 3
+    }
   },
   {
     "name": "死亡騎士-信實坐騎",
@@ -143,7 +176,13 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1,
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "黑鋒之誓",
+      "level": 5
+    }
   },
   {
     "name": "死亡騎士-死亡耐力靈光",
@@ -152,7 +191,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "黑鋒之誓",
+      "level": 7
+    }
   },
   {
     "name": "死亡騎士-符文連擊",
@@ -161,7 +205,13 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "黑鋒之誓",
+      "level": 11
+    },
+    "replaces": "聖騎士: 光耀打擊 (11級)"
   },
   {
     "name": "死亡騎士-強化死亡纏繞",
@@ -170,7 +220,13 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "黑鋒之誓",
+      "level": 14
+    },
+    "replaces": "聖騎士: 復原之觸 (14級)"
   },
   {
     "name": "死亡騎士-符文大師",
@@ -179,7 +235,13 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1,
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "黑鋒之誓",
+      "level": 15
+    }
   },
   {
     "name": "死亡騎士-四騎士化身",
@@ -188,7 +250,13 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1,
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "黑鋒之誓",
+      "level": 20
+    }
   },
   {
     "name": "惡魔獵人-施法",
@@ -197,7 +265,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "遊俠",
+      "subclass": "惡魔獵人",
+      "level": 1
+    }
   },
   {
     "name": "惡魔獵人-熟練探險家",
@@ -206,7 +279,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "遊俠",
+      "subclass": "惡魔獵人",
+      "level": 2
+    }
   },
   {
     "name": "惡魔獵人-虛無戰士",
@@ -215,7 +293,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "遊俠",
+      "subclass": "惡魔獵人",
+      "level": 2
+    }
   },
   {
     "name": "惡魔獵人-惡魔獵人法術",
@@ -224,7 +307,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "遊俠",
+      "subclass": "惡魔獵人",
+      "level": 3
+    }
   },
   {
     "name": "惡魔獵人-靈魂碎片",
@@ -233,7 +321,20 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1,
+      "plus": {
+        "13": 1,
+        "17": 2
+      }
+    },
+    "grantedBy": {
+      "class": "遊俠",
+      "subclass": "惡魔獵人",
+      "level": 3
+    }
   },
   {
     "name": "惡魔獵人-靈視",
@@ -242,7 +343,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "遊俠",
+      "subclass": "惡魔獵人",
+      "level": 3
+    }
   },
   {
     "name": "惡魔獵人-折磨",
@@ -251,7 +357,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "遊俠",
+      "subclass": "惡魔獵人",
+      "level": 7
+    }
   },
   {
     "name": "惡魔獵人-伊利達瑞知識",
@@ -260,7 +371,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "遊俠",
+      "subclass": "惡魔獵人",
+      "level": 11
+    }
   },
   {
     "name": "惡魔獵人-靈魂破碎",
@@ -269,7 +385,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "遊俠",
+      "subclass": "惡魔獵人",
+      "level": 15
+    }
   },
   {
     "name": "惡魔獵人-強化靈視",
@@ -278,7 +399,13 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "遊俠",
+      "subclass": "惡魔獵人",
+      "level": 18
+    },
+    "replaces": "遊俠: 野性感官 (18級)"
   },
   {
     "name": "神釀武者-附贈熟練項",
@@ -291,6 +418,11 @@
       "skillProficiency": {
         "表演": 1
       }
+    },
+    "grantedBy": {
+      "class": "武僧",
+      "subclass": "神釀武者",
+      "level": 3
     }
   },
   {
@@ -300,7 +432,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "武僧",
+      "subclass": "神釀武者",
+      "level": 3
+    }
   },
   {
     "name": "神釀武者-醉態搖曳",
@@ -309,7 +446,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "武僧",
+      "subclass": "神釀武者",
+      "level": 6
+    }
   },
   {
     "name": "神釀武者-玄酒瓊漿",
@@ -318,7 +460,13 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1,
+    "grantedBy": {
+      "class": "武僧",
+      "subclass": "神釀武者",
+      "level": 6
+    }
   },
   {
     "name": "神釀武者-老練釀師",
@@ -327,7 +475,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "武僧",
+      "subclass": "神釀武者",
+      "level": 11
+    }
   },
   {
     "name": "神釀武者-酒道宗師",
@@ -336,7 +489,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "武僧",
+      "subclass": "神釀武者",
+      "level": 17
+    }
   },
   {
     "name": "神釀武者-酣醉若狂",
@@ -345,7 +503,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "武僧",
+      "subclass": "神釀武者",
+      "level": 17
+    }
   },
   {
     "name": "神聖之誓-神聖之誓法術",
@@ -354,7 +517,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "神聖之誓",
+      "level": 3
+    }
   },
   {
     "name": "神聖之誓-聖光信標",
@@ -363,7 +531,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "神聖之誓",
+      "level": 3
+    }
   },
   {
     "name": "神聖之誓-光明使者靈光",
@@ -372,7 +545,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "神聖之誓",
+      "level": 7
+    }
   },
   {
     "name": "神聖之誓-聖光灌注",
@@ -381,7 +559,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "神聖之誓",
+      "level": 15
+    }
   },
   {
     "name": "神聖之誓-神聖救贖",
@@ -390,7 +573,13 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1,
+    "grantedBy": {
+      "class": "聖騎士",
+      "subclass": "神聖之誓",
+      "level": 20
+    }
   },
   {
     "name": "戒律領域-戒律法術",
@@ -399,7 +588,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "牧師",
+      "subclass": "戒律領域",
+      "level": 3
+    }
   },
   {
     "name": "戒律領域-神聖箭",
@@ -408,7 +602,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "牧師",
+      "subclass": "戒律領域",
+      "level": 3
+    }
   },
   {
     "name": "戒律領域-贖罪",
@@ -417,7 +616,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "牧師",
+      "subclass": "戒律領域",
+      "level": 3
+    }
   },
   {
     "name": "戒律領域-光輝屏障",
@@ -426,7 +630,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "牧師",
+      "subclass": "戒律領域",
+      "level": 6
+    }
   },
   {
     "name": "戒律領域-終極懺罪",
@@ -435,7 +644,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "牧師",
+      "subclass": "戒律領域",
+      "level": 17
+    }
   },
   {
     "name": "暗影領域-暗影法術",
@@ -444,7 +658,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "牧師",
+      "subclass": "暗影領域",
+      "level": 3
+    }
   },
   {
     "name": "暗影領域-暗影形態",
@@ -453,7 +672,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "牧師",
+      "subclass": "暗影領域",
+      "level": 3
+    }
   },
   {
     "name": "暗影領域-噬靈瘟疫",
@@ -462,7 +686,16 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    },
+    "grantedBy": {
+      "class": "牧師",
+      "subclass": "暗影領域",
+      "level": 3
+    }
   },
   {
     "name": "暗影領域-影散",
@@ -471,7 +704,13 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1,
+    "grantedBy": {
+      "class": "牧師",
+      "subclass": "暗影領域",
+      "level": 6
+    }
   },
   {
     "name": "暗影領域-吸血鬼的擁抱",
@@ -480,7 +719,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "牧師",
+      "subclass": "暗影領域",
+      "level": 17
+    }
   },
   {
     "name": "遊蕩劍客-靈活步法",
@@ -489,7 +733,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "遊蕩者",
+      "subclass": "遊蕩劍客",
+      "level": 3
+    }
   },
   {
     "name": "遊蕩劍客-瀟灑無畏",
@@ -498,7 +747,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "遊蕩者",
+      "subclass": "遊蕩劍客",
+      "level": 3
+    }
   },
   {
     "name": "遊蕩劍客-瀟灑氣質",
@@ -507,7 +761,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "遊蕩者",
+      "subclass": "遊蕩劍客",
+      "level": 9
+    }
   },
   {
     "name": "遊蕩劍客-瀟灑打擊",
@@ -516,7 +775,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "遊蕩者",
+      "subclass": "遊蕩劍客",
+      "level": 13
+    }
   },
   {
     "name": "遊蕩劍客-決鬥大師",
@@ -525,7 +789,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "遊蕩者",
+      "subclass": "遊蕩劍客",
+      "level": 17
+    }
   },
   {
     "name": "薩滿-圖騰",
@@ -543,7 +812,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "野蠻人",
+      "subclass": "元素道途",
+      "level": 3
+    }
   },
   {
     "name": "元素道途-元素迴響",
@@ -552,7 +826,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "野蠻人",
+      "subclass": "元素道途",
+      "level": 6
+    }
   },
   {
     "name": "元素道途-原初連結",
@@ -561,7 +840,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "野蠻人",
+      "subclass": "元素道途",
+      "level": 10
+    }
   },
   {
     "name": "元素道途-元素超載",
@@ -570,7 +854,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "野蠻人",
+      "subclass": "元素道途",
+      "level": 14
+    }
   },
   {
     "name": "靈魂守護者-靈體守護者",
@@ -579,7 +868,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "野蠻人",
+      "subclass": "靈魂守護者道途",
+      "level": 3
+    }
   },
   {
     "name": "靈魂守護者-靈魂護盾",
@@ -588,7 +882,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "野蠻人",
+      "subclass": "靈魂守護者道途",
+      "level": 6
+    }
   },
   {
     "name": "靈魂守護者-徵詢諸靈",
@@ -597,7 +896,13 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1,
+    "grantedBy": {
+      "class": "野蠻人",
+      "subclass": "靈魂守護者道途",
+      "level": 10
+    }
   },
   {
     "name": "靈魂守護者-群靈之怒",
@@ -606,7 +911,12 @@
     "source": "職業",
     "recoveryType": "常駐",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "grantedBy": {
+      "class": "野蠻人",
+      "subclass": "靈魂守護者道途",
+      "level": 14
+    }
   },
   {
     "name": "喚能師-喚能師法術",
@@ -1388,7 +1698,16 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "1": 2,
+        "3": 3,
+        "6": 4,
+        "12": 5,
+        "17": 6
+      }
+    }
   },
   {
     "name": "野蠻人: 無甲防禦 (1級)",
@@ -1505,7 +1824,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "野蠻人: 強化兇蠻打擊 (17級)",
@@ -1668,7 +1988,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "野蠻人-荒野之心道途: 動物交談 (3級)",
@@ -1767,7 +2088,15 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "3": 4,
+        "6": 5,
+        "12": 6,
+        "17": 7
+      }
+    }
   },
   {
     "name": "野蠻人-狂熱者道途: 專心熾志 (6級)",
@@ -1785,7 +2114,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "野蠻人-狂熱者道途: 神之狂暴 (14級)",
@@ -1794,7 +2124,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "野蠻人(2014)-狂戰士道途: 狂怒 (3級)",
@@ -1938,7 +2269,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "野蠻人(2014)-祖靈守衛道途: 仇魂先祖 (14級)",
@@ -2046,7 +2378,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "野蠻人(2014)-野獸道途: 狩獵之喚 (14級)",
@@ -2055,7 +2390,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "野蠻人(2014)-狂野魔法道途: 魔法察覺 (3級)",
@@ -2064,7 +2402,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "野蠻人(2014)-狂野魔法道途: 狂野浪潮 (3級)",
@@ -2082,7 +2423,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "野蠻人(2014)-狂野魔法道途: 無常反衝 (10級)",
@@ -2276,7 +2620,14 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "1": 2,
+        "4": 3,
+        "10": 4
+      }
+    }
   },
   {
     "name": "戰士: 武器精通 (1級)",
@@ -2294,7 +2645,13 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "2": 1,
+        "17": 2
+      }
+    }
   },
   {
     "name": "戰士: 戰術思維 (2級)",
@@ -2330,7 +2687,14 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "9": 1,
+        "13": 2,
+        "17": 3
+      }
+    }
   },
   {
     "name": "戰士: 戰術主宰 (9級)",
@@ -2627,7 +2991,14 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "3": 4,
+        "7": 5,
+        "15": 6
+      }
+    }
   },
   {
     "name": "戰士-戰術大師: 戰爭學徒 (3級)",
@@ -2654,7 +3025,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "戰士-戰術大師: 精通卓越戰技 (10級)",
@@ -2760,9 +3132,18 @@
     "nameEn": "Psionic Power",
     "description": "獲得靈能骰（數量與大小見靈能骰表），用來驅動本子職的異能；骰子用完就不能使用需要消耗的異能。短休恢復 1 顆，長休全部恢復。",
     "source": "職業",
-    "recoveryType": "常駐",
+    "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "3": 4,
+        "5": 6,
+        "9": 8,
+        "13": 10,
+        "17": 12
+      }
+    }
   },
   {
     "name": "戰士-心靈武士: 庇護力場 (3級)",
@@ -2789,7 +3170,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "戰士-心靈武士: 靈力躍動 (7級)",
@@ -2798,7 +3180,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "戰士-心靈武士: 念力突刺 (7級)",
@@ -2825,7 +3208,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "戰士-心靈武士: 念力宗師 (18級)",
@@ -2834,7 +3218,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "戰士(2014)-心靈武士: 靈能力量 (3級)",
@@ -2888,7 +3273,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "戰士-紫龍騎士/旗手: 騎士使節 (3級)",
@@ -2987,7 +3373,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 2
   },
   {
     "name": "戰士(2014)-秘法弓箭手: 奧術射擊選項 (3級)",
@@ -3050,7 +3437,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "str",
+      "min": 1
+    }
   },
   {
     "name": "戰士(2014)-騎兵: 守護戰技 (7級)",
@@ -3059,7 +3450,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "con",
+      "min": 1
+    }
   },
   {
     "name": "戰士(2014)-騎兵: 堅守戰線 (10級)",
@@ -3104,7 +3499,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "con",
+      "min": 1
+    }
   },
   {
     "name": "戰士(2014)-回音騎士: 回音現身 (7級)",
@@ -3122,7 +3521,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "戰士(2014)-回音騎士: 回收潛能 (15級)",
@@ -3131,7 +3531,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "con",
+      "min": 1
+    }
   },
   {
     "name": "戰士(2014)-回音騎士: 一人成軍 (18級)",
@@ -3158,7 +3562,15 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "3": 2,
+        "7": 3,
+        "10": 4,
+        "15": 5
+      }
+    }
   },
   {
     "name": "戰士(2014)-符文騎士: 符文選項 (3級)",
@@ -3176,7 +3588,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "戰士(2014)-符文騎士: 符文之盾 (7級)",
@@ -3185,7 +3600,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "戰士(2014)-符文騎士: 奇偉身軀 (10級)",
@@ -3230,7 +3648,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 3
   },
   {
     "name": "戰士(2014)-武士: 雅臣 (7級)",
@@ -3266,7 +3685,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "法師: 豁免熟練",
@@ -3361,7 +3781,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "法師: 學者 (2級)",
@@ -3397,7 +3818,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 2
   },
   {
     "name": "法師(2014): 施法 (1級)",
@@ -3460,7 +3882,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "法師-防護學派: 投射守禦 (6級)",
@@ -3550,7 +3973,13 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "3": 2,
+        "14": 3
+      }
+    }
   },
   {
     "name": "法師-預言學派: 預言專家 (6級)",
@@ -3568,7 +3997,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "法師-預言學派: 高等預兆 (14級)",
@@ -3667,7 +4097,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "法師(2014)-塑能學派: 塑能學者 (2級)",
@@ -3739,7 +4170,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 2
   },
   {
     "name": "法師-幻術學派: 幻影化形 (10級)",
@@ -3748,7 +4180,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "法師-幻術學派: 亦真亦幻 (14級)",
@@ -3829,7 +4262,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "法師(2014)-咒法學派: 咒法專注 (10級)",
@@ -3865,7 +4299,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "法師(2014)-附魔學派: 直覺魅惑 (6級)",
@@ -3973,7 +4408,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "法師(2014)-變化學派: 變化宗師 (14級)",
@@ -3982,7 +4418,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "法師(2014)-戰爭魔法: 奧術偏斜 (2級)",
@@ -4009,7 +4446,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "int",
+      "min": 1
+    }
   },
   {
     "name": "法師(2014)-戰爭魔法: 耐久魔法 (10級)",
@@ -4036,7 +4477,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 2
   },
   {
     "name": "法師(2014)-時空魔法: 時序感知 (2級)",
@@ -4054,7 +4496,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "int",
+      "min": 1
+    }
   },
   {
     "name": "法師(2014)-時空魔法: 奧法暫滯 (10級)",
@@ -4063,7 +4509,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "法師(2014)-時空魔法: 收束未來 (14級)",
@@ -4099,7 +4546,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "int",
+      "min": 1
+    }
   },
   {
     "name": "法師(2014)-重力魔法: 事件視界 (14級)",
@@ -4108,7 +4559,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "法師-劍刃唱者: 劍歌 (3級)",
@@ -4117,7 +4569,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "int",
+      "min": 1
+    }
   },
   {
     "name": "法師-劍刃唱者: 戰歌訓練 (3級)",
@@ -4234,7 +4690,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "法師(2014)-抄寫員會: 大書士 (10級)",
@@ -4243,7 +4702,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "法師(2014)-抄寫員會: 一字同心 (14級)",
@@ -4252,7 +4712,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "牧師: 豁免熟練",
@@ -4347,7 +4808,14 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "2": 2,
+        "6": 3,
+        "18": 4
+      }
+    }
   },
   {
     "name": "牧師: 灼淨亡靈 (5級)",
@@ -4374,7 +4842,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "牧師: 精通受祝擊 (14級)",
@@ -4581,7 +5050,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "牧師-光明領域: 精通守禦之光 (6級)",
@@ -4599,7 +5072,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "牧師(2014)-光明領域: 光明領域法術 (1級)",
@@ -4779,7 +5256,11 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "牧師-戰爭領域: 導引打擊 (3級)",
@@ -4914,7 +5395,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "牧師(2014)-知識領域: 知識領域法術 (1級)",
@@ -5004,7 +5486,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "牧師(2014)-自然領域: 抑制元素 (6級)",
@@ -5058,7 +5541,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "牧師(2014)-風暴領域: 引導神力：毀滅狂怒 (2級)",
@@ -5067,7 +5554,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "牧師(2014)-風暴領域: 雷鳴打擊 (6級)",
@@ -5121,7 +5609,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "牧師(2014)-鍛造領域: 引導神力：鐵匠祝福 (2級)",
@@ -5130,7 +5619,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "牧師(2014)-鍛造領域: 鍛造之魂 (6級)",
@@ -5193,7 +5683,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "牧師(2014)-秩序領域: 律法化身 (6級)",
@@ -5202,7 +5693,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "牧師(2014)-秩序領域: 神聖打擊 (8級)",
@@ -5247,7 +5742,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "牧師(2014)-和平領域: 引導神力：和平撫慰 (2級)",
@@ -5256,7 +5754,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "牧師(2014)-和平領域: 保護聯結 (6級)",
@@ -5328,7 +5827,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "牧師(2014)-暮光領域: 午夜飛步 (6級)",
@@ -5391,7 +5891,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "牧師(2014)-死神領域: 命定毀傷 (6級)",
@@ -5445,7 +5946,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "牧師(2014)-墳墓領域: 引導神力：往墓之途 (2級)",
@@ -5454,7 +5959,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "牧師(2014)-墳墓領域: 死門哨衛 (6級)",
@@ -5463,7 +5969,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "牧師(2014)-墳墓領域: 強力施法 (8級)",
@@ -5508,7 +6018,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "牧師(2014)-秘法領域: 破法者 (6級)",
@@ -5743,7 +6254,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "遊蕩者(2014): 技能熟練",
@@ -5864,7 +6376,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "遊蕩者(2014)-奧術詭術師: 施法 (3級)",
@@ -6105,9 +6618,18 @@
     "nameEn": "Psionic Power",
     "description": "獲得靈能骰（見靈能骰表）驅動本子職異能；需要消耗而骰子用完時不能使用。短休恢復 1 顆，長休全部恢復。",
     "source": "職業",
-    "recoveryType": "常駐",
+    "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "3": 4,
+        "5": 6,
+        "9": 8,
+        "13": 10,
+        "17": 12
+      }
+    }
   },
   {
     "name": "遊蕩者-魂刃者: 靈振訣竅 (3級)",
@@ -6152,7 +6674,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "遊蕩者-魂刃者: 撕裂心智 (17級)",
@@ -6161,7 +6684,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "遊蕩者(2014)-魂刃者: 靈能力量 (3級)",
@@ -6215,7 +6739,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "int",
+      "min": 1
+    }
   },
   {
     "name": "遊蕩者-三神門徒: 恐懼效忠 (3級)",
@@ -6296,7 +6824,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "遊蕩者(2014)-審訊者: 伺隙銳瞳 (17級)",
@@ -6458,7 +6990,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "遊蕩者(2014)-幻影: 逝者遺物 (9級)",
@@ -6476,7 +7011,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "遊蕩者(2014)-幻影: 死亡之友 (17級)",
@@ -6571,7 +7107,16 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "1": 2,
+        "5": 3,
+        "9": 4,
+        "13": 5,
+        "17": 6
+      }
+    }
   },
   {
     "name": "遊俠: 武器精通 (1級)",
@@ -6634,7 +7179,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "遊俠: 永恆追獵 (13級)",
@@ -6652,7 +7201,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "遊俠: 致命獵殺 (17級)",
@@ -6994,7 +7547,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "遊俠-幽域追獵者: 幽域追蹤者法術 (3級)",
@@ -7138,7 +7695,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "遊俠-妖精流浪者: 霧行漫遊 (15級)",
@@ -7147,7 +7705,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "遊俠(2014)-妖精流浪者: 哀懼靈襲 (3級)",
@@ -7219,7 +7781,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "遊俠(2014)-地平線行者: 位面戰士 (3級)",
@@ -7237,7 +7800,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "遊俠(2014)-地平線行者: 閃現打擊 (11級)",
@@ -7273,7 +7837,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "遊俠(2014)-屠魔者: 狩獵開始 (3級)",
@@ -7300,7 +7868,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "遊俠(2014)-屠魔者: 殺手反制 (15級)",
@@ -7336,7 +7905,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "遊俠(2014)-群集守衛: 壯大集群 (11級)",
@@ -7354,7 +7926,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "遊俠(2014)-龍衛: 龍族贈禮 (3級)",
@@ -7372,7 +7947,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "遊俠(2014)-龍衛: 牙鱗之聯 (7級)",
@@ -7390,7 +7966,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "遊俠(2014)-龍衛: 完美聯結 (15級)",
@@ -7435,7 +8012,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "遊俠-凜冬行者: 寒心復仇 (11級)",
@@ -7444,7 +8022,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "遊俠-凜冬行者: 冰結惡靈 (15級)",
@@ -7453,7 +8035,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "聖騎士: 豁免熟練",
@@ -7530,7 +8113,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "perLevel": 5
+    }
   },
   {
     "name": "聖騎士: 施法 (1級)",
@@ -7566,7 +8152,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "聖騎士: 引導神力 (3級)",
@@ -7575,7 +8162,13 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "3": 2,
+        "11": 3
+      }
+    }
   },
   {
     "name": "聖騎士: 額外攻擊 (5級)",
@@ -7593,7 +8186,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "聖騎士: 守護靈光 (6級)",
@@ -7800,7 +8394,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "聖騎士(2014)-奉獻之誓: 奉獻之信條 (3級)",
@@ -7899,7 +8494,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "聖騎士-古老之誓: 上古鬥士 (20級)",
@@ -7908,7 +8504,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "聖騎士(2014)-古老之誓: 古賢之信條 (3級)",
@@ -8016,7 +8613,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "聖騎士(2014)-復仇之誓: 復仇之信條 (3級)",
@@ -8124,7 +8722,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "cha",
+      "min": 1
+    }
   },
   {
     "name": "聖騎士-榮耀之誓: 現世傳說 (20級)",
@@ -8133,7 +8735,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "聖騎士(2014)-榮耀之誓: 榮耀之信條 (3級)",
@@ -8223,7 +8826,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "聖騎士(2014)-征幕之誓: 引導神力：導引打擊 (3級)",
@@ -8232,7 +8836,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "聖騎士(2014)-征幕之誓: 征服靈光 (7級)",
@@ -8259,7 +8864,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "聖騎士(2014)-救贖之誓: 救贖之信條 (3級)",
@@ -8286,7 +8892,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "聖騎士(2014)-救贖之誓: 引導神力：叱喝暴力 (3級)",
@@ -8295,7 +8902,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "聖騎士(2014)-救贖之誓: 護衛靈光 (7級)",
@@ -8349,7 +8957,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "聖騎士(2014)-王冠之誓: 引導神力：扭轉局勢 (3級)",
@@ -8358,7 +8967,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "聖騎士(2014)-王冠之誓: 神聖誓忠 (7級)",
@@ -8385,7 +8995,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "聖騎士(2014)-守望者之誓: 守望之信條 (3級)",
@@ -8412,7 +9023,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "聖騎士(2014)-守望者之誓: 引導神力：驅散異域 (3級)",
@@ -8421,7 +9033,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "聖騎士(2014)-守望者之誓: 哨衛靈光 (7級)",
@@ -8448,7 +9061,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "聖騎士(2014)-棄誓者: 破誓者法術 (3級)",
@@ -8466,7 +9080,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "聖騎士(2014)-棄誓者: 引導神力：恐怖顯現 (3級)",
@@ -8475,7 +9090,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "聖騎士(2014)-棄誓者: 憎恨靈光 (7級)",
@@ -8502,7 +9118,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "聖騎士-巨靈貴族之誓: 巨靈聖誓法術 (3級)",
@@ -8547,7 +9164,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "cha",
+      "min": 1
+    }
   },
   {
     "name": "聖騎士-巨靈貴族之誓: 巨靈貴冑 (20級)",
@@ -8556,7 +9177,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "德魯伊: 豁免熟練",
@@ -8669,7 +9291,14 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "2": 2,
+        "6": 3,
+        "17": 4
+      }
+    }
   },
   {
     "name": "德魯伊: 荒野夥伴 (2級)",
@@ -8822,7 +9451,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "德魯伊-大地結社: 自然之護 (10級)",
@@ -8930,7 +9560,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "德魯伊-月亮結社: 月輝形態 (14級)",
@@ -9038,7 +9672,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "德魯伊-星辰結社: 星耀形態 (3級)",
@@ -9056,7 +9694,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "德魯伊-星辰結社: 閃耀星座 (10級)",
@@ -9128,7 +9770,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "perLevel": 1
+    }
   },
   {
     "name": "德魯伊(2014)-夢境結社: 月光陰影的爐心 (6級)",
@@ -9146,7 +9791,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "德魯伊(2014)-夢境結社: 夢境行者 (14級)",
@@ -9155,7 +9804,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "德魯伊(2014)-牧人結社: 林地之語 (2級)",
@@ -9173,7 +9823,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "德魯伊(2014)-牧人結社: 全能牧者 (6級)",
@@ -9200,7 +9851,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "德魯伊(2014)-孢子結社: 結社法術 (2級)",
@@ -9236,7 +9888,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "德魯伊(2014)-孢子結社: 擴散孢子 (10級)",
@@ -9290,7 +9946,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "德魯伊(2014)-星火結社: 熾烈回生 (14級)",
@@ -9299,7 +9958,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "吟遊詩人: 豁免熟練",
@@ -9376,7 +10036,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "cha",
+      "min": 1
+    }
   },
   {
     "name": "吟遊詩人: 施法 (1級)",
@@ -9691,7 +10355,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "吟遊詩人-華麗學院: 靈感織衣 (3級)",
@@ -9709,7 +10374,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "吟遊詩人-華麗學院: 不破威儀 (14級)",
@@ -9718,7 +10384,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "吟遊詩人(2014)-華麗學院: 靈感織衣 (3級)",
@@ -9844,7 +10511,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "吟遊詩人(2014)-呢喃學院: 低語光環 (6級)",
@@ -9853,7 +10521,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "吟遊詩人(2014)-呢喃學院: 陰暗學識 (14級)",
@@ -9862,7 +10531,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "吟遊詩人(2014)-劍刃學院: 附贈熟練 (3級)",
@@ -9925,7 +10595,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "吟遊詩人(2014)-創造學院: 活化表演 (6級)",
@@ -9934,7 +10605,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "吟遊詩人(2014)-創造學院: 漸強創音 (14級)",
@@ -9979,7 +10651,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "吟遊詩人(2014)-雄辯學院: 傳播鼓舞 (14級)",
@@ -9988,7 +10661,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "cha",
+      "min": 1
+    }
   },
   {
     "name": "吟遊詩人(2014)-精魂學院: 呢喃指引 (3級)",
@@ -10033,7 +10710,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "吟遊詩人(2014)-精魂學院: 神秘連接 (14級)",
@@ -10069,7 +10747,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "吟遊詩人-皓月學院: 暮色輝光 (14級)",
@@ -10164,7 +10843,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 2
   },
   {
     "name": "術士: 魔力泉湧 (2級)",
@@ -10173,7 +10853,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "perLevel": 1
+    }
   },
   {
     "name": "術士: 超魔法 (2級)",
@@ -10200,7 +10883,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "術士: 術法化身 (7級)",
@@ -10317,7 +11001,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "術士-巨龍魔術: 龍伴 (18級)",
@@ -10326,7 +11011,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "術士(2014)-巨龍魔術: 巨龍先祖 (1級)",
@@ -10425,7 +11111,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "術士(2014)-異端魔術: 靈能法術 (1級)",
@@ -10497,7 +11184,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "cha",
+      "min": 1
+    }
   },
   {
     "name": "術士-發條魔術: 律令之壁 (6級)",
@@ -10515,7 +11206,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "術士-發條魔術: 時械矩陣 (18級)",
@@ -10524,7 +11216,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "術士(2014)-發條魔術: 時械魔法 (1級)",
@@ -10596,7 +11289,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "術士-狂野魔術: 扭曲幸運 (6級)",
@@ -10623,7 +11317,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "術士(2014)-狂野魔術: 狂野魔法浪湧 (1級)",
@@ -10695,7 +11390,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "術士(2014)-神聖靈魂: 強效治療 (6級)",
@@ -10722,7 +11418,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "術士(2014)-月之魔術: 月之化身 (1級)",
@@ -10731,7 +11428,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "術士(2014)-月之魔術: 月火 (1級)",
@@ -10749,7 +11447,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "術士(2014)-月之魔術: 陰晴圓缺 (6級)",
@@ -10776,7 +11477,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "術士(2014)-暗影魔術: 幽暗之瞳 (1級)",
@@ -10794,7 +11496,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "術士(2014)-暗影魔術: 凶兆獵犬 (6級)",
@@ -10875,7 +11578,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "術士-咒火術法: 咒火爆發 (3級)",
@@ -10920,7 +11624,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "咒術師: 豁免熟練",
@@ -11006,7 +11711,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "咒術師: 秘法回流 (2級)",
@@ -11015,7 +11721,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "咒術師: 聯絡宗主 (9級)",
@@ -11024,7 +11731,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "咒術師: 玄奧秘法 (11級)",
@@ -11033,7 +11741,15 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "11": 1,
+        "13": 2,
+        "15": 3,
+        "17": 4
+      }
+    }
   },
   {
     "name": "咒術師: 魔能掌控 (20級)",
@@ -11114,7 +11830,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "cha",
+      "min": 1
+    }
   },
   {
     "name": "咒術師-至高妖精之契: 霧隱遁行 (6級)",
@@ -11132,7 +11852,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "咒術師-至高妖精之契: 醉心魔法 (14級)",
@@ -11213,7 +11934,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "cha",
+      "min": 1
+    }
   },
   {
     "name": "咒術師-邪魔之契: 邪魔體魄 (10級)",
@@ -11231,7 +11956,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "咒術師(2014)-邪魔之契: 邪魔擴展法術 (1級)",
@@ -11312,7 +12038,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "咒術師-大能古者之契: 駭異惡咒 (10級)",
@@ -11402,7 +12129,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "perLevel": 1,
+      "plus": 1
+    }
   },
   {
     "name": "咒術師-天界生物之契: 光耀之魂 (6級)",
@@ -11429,7 +12160,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "咒術師(2014)-天界生物之契: 天界擴展法術 (1級)",
@@ -11510,7 +12242,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "咒術師(2014)-不朽者之契: 不朽之理 (10級)",
@@ -11528,7 +12261,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "咒術師(2014)-淵海之契: 深海意志擴展法術 (1級)",
@@ -11546,7 +12280,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "咒術師(2014)-淵海之契: 海洋饋贈 (1級)",
@@ -11582,7 +12319,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "咒術師(2014)-淵海之契: 海淵傳送 (14級)",
@@ -11591,7 +12329,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "咒術師(2014)-巨靈之契: 巨靈擴展法術 (1級)",
@@ -11618,7 +12357,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "咒術師(2014)-巨靈之契: 器皿庇護所 (10級)",
@@ -11654,7 +12396,8 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "咒術師(2014)-咒劍/魔劍客之契: 巫咒戰士 (1級)",
@@ -11672,7 +12415,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "咒術師(2014)-咒劍/魔劍客之契: 巫咒盔甲 (10級)",
@@ -11708,7 +12452,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "咒術師(2014)-不死生物之契: 塚墓之觸 (6級)",
@@ -11726,7 +12473,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "咒術師(2014)-不死生物之契: 靈魂投射 (14級)",
@@ -11735,7 +12483,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "武僧: 豁免熟練",
@@ -11821,7 +12570,10 @@
     "source": "職業",
     "recoveryType": "短休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "perLevel": 1
+    }
   },
   {
     "name": "武僧: 無甲移動 (2級)",
@@ -11839,7 +12591,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "武僧: 撥擋攻擊 (3級)",
@@ -12195,7 +12948,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "武僧(2014)-慈悲武者: 操命本事 (3級)",
@@ -12402,7 +13156,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "wis",
+      "min": 1
+    }
   },
   {
     "name": "武僧-散手武者: 流星步 (11級)",
@@ -12474,7 +13232,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "武僧(2014)-昇龍之宗: 龍翼翱翔 (6級)",
@@ -12483,7 +13244,10 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "proficiency": true
+    }
   },
   {
     "name": "武僧(2014)-昇龍之宗: 古龍姿 (11級)",
@@ -12492,7 +13256,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "武僧(2014)-昇龍之宗: 神龍身 (17級)",
@@ -12776,7 +13541,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "int",
+      "min": 1
+    }
   },
   {
     "name": "奇械師: 仿製魔法物品 (2級)",
@@ -12785,7 +13554,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 0
   },
   {
     "name": "奇械師: 魔法物品方案表 (2級)",
@@ -12803,7 +13573,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 2
   },
   {
     "name": "奇械師: 靈光一閃 (7級)",
@@ -12812,7 +13583,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "int",
+      "min": 1
+    }
   },
   {
     "name": "奇械師: 魔法物品熟稔 (10級)",
@@ -12830,7 +13605,12 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "int",
+      "min": 2,
+      "mult": 2
+    }
   },
   {
     "name": "奇械師: 進階奇械術 (14級)",
@@ -13019,7 +13799,15 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "byLevel": {
+        "3": 2,
+        "5": 3,
+        "9": 4,
+        "15": 5
+      }
+    }
   },
   {
     "name": "奇械師-鍊金術師: 實驗性靈藥表 (3級)",
@@ -13046,7 +13834,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "int",
+      "min": 1
+    }
   },
   {
     "name": "奇械師-鍊金術師: 化學專家 (15級)",
@@ -13055,7 +13847,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "奇械師(2014)-鍊金術師: 鍊金術師法術 (3級)",
@@ -13163,7 +13956,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "int",
+      "min": 1
+    }
   },
   {
     "name": "奇械師(2014)-裝甲師: 奧能裝甲 (3級)",
@@ -13226,7 +14023,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "奇械師-火砲師: 奧術槍械 (5級)",
@@ -13343,7 +14141,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "int",
+      "min": 1
+    }
   },
   {
     "name": "奇械師-戰鬥鐵匠: 改良守衛 (15級)",
@@ -13406,7 +14208,11 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": {
+      "ability": "int",
+      "min": 1
+    }
   },
   {
     "name": "奇械師-製圖師: 精準導引 (5級)",
@@ -13433,7 +14239,8 @@
     "source": "職業",
     "recoveryType": "長休",
     "affectsStats": false,
-    "statBonuses": {}
+    "statBonuses": {},
+    "uses": 1
   },
   {
     "name": "演員",
