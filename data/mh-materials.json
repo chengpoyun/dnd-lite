@@ -2871,5 +2871,73 @@
     "source": "化鮫",
     "weaponDecoration": true,
     "armorDecoration": true
+  },
+  {
+    "name": "火龍的逆鱗",
+    "nameEn": "",
+    "rarity": "10",
+    "source": "火龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "火龍的堅殼",
+    "nameEn": "",
+    "rarity": "10",
+    "source": "火龍",
+    "armorDecoration": true
+  },
+  {
+    "name": "火龍的骨髓",
+    "nameEn": "",
+    "rarity": "10",
+    "source": "火龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "火龍的翼",
+    "nameEn": "",
+    "rarity": "10",
+    "source": "火龍",
+    "armorDecoration": true
+  },
+  {
+    "name": "火龍的紅玉",
+    "nameEn": "",
+    "rarity": "10",
+    "source": "火龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "火龍的翼膜",
+    "nameEn": "",
+    "rarity": "10",
+    "source": "火龍",
+    "armorDecoration": true
+  },
+  {
+    "name": "火龍-爆炎袋",
+    "nameEn": "",
+    "rarity": "10",
+    "source": "火龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "火龍的尾巴",
+    "nameEn": "",
+    "rarity": "10",
+    "source": "火龍",
+    "weaponDecoration": true,
+    "armorDecoration": true
+  },
+  {
+    "name": "火龍的鱗",
+    "nameEn": "",
+    "rarity": "10",
+    "source": "火龍",
+    "armorDecoration": true
   }
 ]
